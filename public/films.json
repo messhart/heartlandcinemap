@@ -15785,5 +15785,23 @@
   "poster_path": "/ArYdSuX3zY9fMsE4LqmBl7xJq5R.jpg",
   "backdrop_path": "/oq8HM9TOSbH54Xy0OBJGzYrtUC7.jpg",
   "url": "https://www.themoviedb.org/movie/11830"
+ },
+ "bonnie and clyde|1967": {
+  "title": "Bonnie and Clyde",
+  "year": 1967,
+  "overview": "In the 1930s, bored waitress Bonnie Parker falls in love with an ex-con named Clyde Barrow, and together they start a violent crime spree throughout the country, stealing cars and robbing banks.",
+  "runtime": 111,
+  "poster_path": "/sCSQFK9kMsprT4jgWqgw82dT6WI.jpg",
+  "backdrop_path": "/vmMC9rC2Z3iptDj2K5AiK0wlVAF.jpg",
+  "url": "https://www.themoviedb.org/movie/475"
+ },
+ "scrooge (1935)|1935": {
+  "title": "Scrooge",
+  "year": 1935,
+  "overview": "Ebenezer Scrooge, the ultimate Victorian miser, hasn't a good word for Christmas, though his impoverished clerk Cratchit and nephew Fred are full of holiday spirit. In the night, Scrooge is visited by spirits of the past, present, and future.",
+  "runtime": 78,
+  "poster_path": "/vqRuJyux0KEr4vojK9ytXIrEU46.jpg",
+  "backdrop_path": "/sF29zOqXnWUZ0I9mE5CXJpdt8oO.jpg",
+  "url": "https://www.themoviedb.org/movie/41118"
  }
 }
