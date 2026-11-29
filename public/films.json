@@ -13668,7 +13668,7 @@
  },
  "45 dreams: a love letter to community|2026": {
   "miss": true,
-  "checked": "2026-10-29"
+  "checked": "2026-11-29"
  },
  "nirvanna the band the show the movie the commentary track|2025": {
   "miss": true,
@@ -15803,5 +15803,14 @@
   "poster_path": "/vqRuJyux0KEr4vojK9ytXIrEU46.jpg",
   "backdrop_path": "/sF29zOqXnWUZ0I9mE5CXJpdt8oO.jpg",
   "url": "https://www.themoviedb.org/movie/41118"
+ },
+ "a touch of zen|1971": {
+  "title": "A Touch of Zen",
+  "year": 1970,
+  "overview": "Yang Hui-zhen, a mysterious princess on the run from corrupt government officials, is joined in her endeavors by skilled Buddhist monks and an unambitious painter named Gu Sheng-zhai.",
+  "runtime": 180,
+  "poster_path": "/pgveqayMFUIZbFqN87ghiKmmxt3.jpg",
+  "backdrop_path": "/8Owq1pLkjT7YiKahStSh8VIKU6C.jpg",
+  "url": "https://www.themoviedb.org/movie/44154"
  }
 }
