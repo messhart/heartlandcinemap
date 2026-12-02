@@ -4391,7 +4391,7 @@
  },
  "tape freaks|": {
   "miss": true,
-  "checked": "2026-11-01"
+  "checked": "2026-12-02"
  },
  "teenage mutant ninja turtles|": {
   "miss": true,
@@ -6625,7 +6625,7 @@
  },
  "8th annual holiday mystery movie|": {
   "miss": true,
-  "checked": "2026-11-01"
+  "checked": "2026-12-02"
  },
  "a mighty wind’ presented with let|": {
   "miss": true,
@@ -6896,7 +6896,7 @@
  },
  "christmas organ show|": {
   "miss": true,
-  "checked": "2026-11-01"
+  "checked": "2026-12-02"
  },
  "cinema columbus 2026 opening night: origins: shorts of ohio|": {
   "miss": true,
@@ -10650,7 +10650,7 @@
  },
  "ken russell's the devils|2026": {
   "miss": true,
-  "checked": "2026-10-29"
+  "checked": "2026-12-02"
  },
  "la bola negra|": {
   "title": "La bola negra",
@@ -13811,7 +13811,7 @@
  },
  "mystery member matinee|": {
   "miss": true,
-  "checked": "2026-11-01"
+  "checked": "2026-12-02"
  },
  "return to reason: four films by man ray|1923": {
   "title": "Return to Reason",
@@ -13981,11 +13981,11 @@
  },
  "nightcap noel: christmas after dark|": {
   "miss": true,
-  "checked": "2026-11-01"
+  "checked": "2026-12-02"
  },
  "the lord of the rings trilogy marathon|": {
   "miss": true,
-  "checked": "2026-11-01"
+  "checked": "2026-12-02"
  },
  "3 days in september|2026": {
   "title": "3 Days in September",
@@ -15933,5 +15933,166 @@
   "poster_path": "/lbctonEnewCYZ4FYoTZhs8cidAl.jpg",
   "backdrop_path": "/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
   "url": "https://www.themoviedb.org/movie/137106"
+ },
+ "a christmas story|": {
+  "title": "A Christmas Story",
+  "year": 1983,
+  "overview": "The comic mishaps and adventures of a young boy named Ralph, trying to convince his parents, teachers, and Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for the 1940s.",
+  "runtime": 93,
+  "poster_path": "/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
+  "backdrop_path": "/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
+  "url": "https://www.themoviedb.org/movie/850"
+ },
+ "avengers: doomsday|2026": {
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+  "runtime": 151,
+  "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+  "backdrop_path": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+  "url": "https://www.themoviedb.org/movie/1003596"
+ },
+ "blue heron|2025": {
+  "title": "Blue Heron",
+  "year": 2026,
+  "overview": "A family of six's fresh start on 1990s Vancouver Island unravels as their youngest child, Sasha, witnesses the increasingly dangerous behavior of her older brother, Jeremy.",
+  "runtime": 91,
+  "poster_path": "/4hfMbVbYc2gsMnSE1K8Oc9LQH4j.jpg",
+  "backdrop_path": "/t62n8FPCo4kJZYnsxkcLojgThJF.jpg",
+  "url": "https://www.themoviedb.org/movie/1184941"
+ },
+ "chicago film society presents: alice in the cities|1974": {
+  "title": "Alice in the Cities",
+  "year": 1974,
+  "overview": "German journalist Philip Winter has a case of writer’s block when trying to write an article about the United States. He decides to return to Germany, and while trying to book a flight, encounters a German woman and her nine year old daughter Alice doing the same. The three become friends (almost out of necessity) and while the mother asks Winter to mind Alice temporarily, it quickly becomes apparent that Alice will be his responsibility for longer than he expected.",
+  "runtime": 110,
+  "poster_path": "/lw22wORmENkTZHGXI6bKmAIHxjO.jpg",
+  "backdrop_path": "/gDibTI8sDBhFnczL3VqHhlnfq78.jpg",
+  "url": "https://www.themoviedb.org/movie/2204"
+ },
+ "do the right thing|1989": {
+  "title": "Do the Right Thing",
+  "year": 1989,
+  "overview": "Sal is the Italian owner of a pizzeria in Brooklyn. A neighborhood local, Buggin' Out, becomes upset when he sees that the pizzeria's Wall of Fame exhibits only Italian actors. Buggin' Out believes a pizzeria in a black neighborhood should showcase black actors, but Sal disagrees. The wall becomes a symbol of racism and hate to Buggin' Out and to other people in the neighborhood, and tensions rise.",
+  "runtime": 120,
+  "poster_path": "/63rmSDPahrH7C1gEFYzRuIBAN9W.jpg",
+  "backdrop_path": "/xnLh9CNRxkpkSNikVhi5qLwcfUG.jpg",
+  "url": "https://www.themoviedb.org/movie/925"
+ },
+ "elf|": {
+  "title": "Elf",
+  "year": 2003,
+  "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+  "runtime": 97,
+  "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+  "backdrop_path": "/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+  "url": "https://www.themoviedb.org/movie/10719"
+ },
+ "gremlins|": {
+  "title": "Gremlins",
+  "year": 1984,
+  "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+  "runtime": 106,
+  "poster_path": "/6m0F7fsXjQvUbCZrPWcJNrjvIui.jpg",
+  "backdrop_path": "/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+  "url": "https://www.themoviedb.org/movie/927"
+ },
+ "lovely, still|2008": {
+  "title": "Lovely, Still",
+  "year": 2009,
+  "overview": "A holiday fable that tells the story of an elderly man discovering love for the first time.",
+  "runtime": 92,
+  "poster_path": "/p5o2waFH3ioBOZuHKlx1kzk9Rdi.jpg",
+  "backdrop_path": "/avwnjFQMCsKG4aVTKXLhd368eza.jpg",
+  "url": "https://www.themoviedb.org/movie/51384"
+ },
+ "miracle on 19th street|2021": {
+  "title": "Miracle on 19th Street",
+  "year": 2021,
+  "overview": "Nothing captures the magic of Christmas like a visit to Santa Claus. This beloved NYC store Santa, after nearly 30 years, is heading to the North Pole, leaving behind an indelible mark on generations of children and families. To them, he is the real deal.",
+  "runtime": 33,
+  "poster_path": "/tX5a2bdoSAAJnYmHq9XRVVRms5W.jpg",
+  "backdrop_path": "/hrw2FT9midca7tYZabFQZEt5jUJ.jpg",
+  "url": "https://www.themoviedb.org/movie/929194"
+ },
+ "mouse|": {
+  "miss": true,
+  "checked": "2026-12-02"
+ },
+ "off center: another kuchar xmas|2004": {
+  "title": "Off-Center",
+  "year": 2026,
+  "overview": "Annie, a 35-year-old former dancer, plows through each day desperately wanting to be the best mother, wife and provider she can be - and she’s been successful. She’s removed dance from her life so completely that even in her dreams dance is pushed behind closed doors. When a rival from Annie’s past makes her confront her feelings, she must decide if she’ll continue to lock her dreams away or allow the deepest parts of herself to take the stage.",
+  "runtime": null,
+  "poster_path": "/wn8yuzezl2wagChjcOZnXTkk1nE.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1667836"
+ },
+ "once upon a time in america|1984": {
+  "title": "Once Upon a Time in America",
+  "year": 1984,
+  "overview": "A former Prohibition-era Jewish gangster returns to the Lower East Side of Manhattan over thirty years later, where he once again must confront the ghosts and regrets of his old life.",
+  "runtime": 139,
+  "poster_path": "/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg",
+  "backdrop_path": "/xlDUjb0Q5Dv6jPQRF5VE4IMjIy.jpg",
+  "url": "https://www.themoviedb.org/movie/311"
+ },
+ "one world international human rights film festival: if pigeons turned to gold|2026": {
+  "title": "If Pigeons Turned to Gold",
+  "year": 2026,
+  "overview": "Alcohol addiction is a constant in Pepa Lubojacki’s family. In an attempt to find a sisterly-brotherly way of dealing with it, text, long-term observation, beats and AI-animated photos are combined into an unflinching, yet loving form of disclosure.",
+  "runtime": 110,
+  "poster_path": "/foNTQytbZzMwzq00NYl4LAON1vR.jpg",
+  "backdrop_path": "/gkZGMcsuaG7NutjFTAkBraC1K2m.jpg",
+  "url": "https://www.themoviedb.org/movie/1616833"
+ },
+ "rate it x|": {
+  "title": "Rate It X",
+  "year": 1986,
+  "overview": "Rate It X is a bitingly funny and disarming journey through the landscape of American sexism. Men only are interviewed by the two filmmakers in a witty montage of free-wheeling encounters. Pornographers, corporate executives, a funeral parlor director and Santa Claus are among those who reveal more than they intended. A surprisingly candid view of men's feelings towards women 15 years after the birth of the women's movement.",
+  "runtime": 93,
+  "poster_path": "/pvQ7Ii7OEjvB1D7w0wgglpuHYbS.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/276786"
+ },
+ "sirât|2025": {
+  "miss": true,
+  "checked": "2026-12-02"
+ },
+ "the friend's house is here|": {
+  "title": "The Friend's House is Here",
+  "year": 2026,
+  "overview": "In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly but far removed from familiar portrayals of Iran, directors Maryam Ataei and Hossein Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
+  "runtime": 97,
+  "poster_path": "/zo4rofwJQqdQPrjzA3bA4UVXCIK.jpg",
+  "backdrop_path": "/7bzDjzSAXifVddAt2v85PtYQ7eg.jpg",
+  "url": "https://www.themoviedb.org/movie/1596282"
+ },
+ "the last picture show|1971": {
+  "title": "The Last Picture Show",
+  "year": 1971,
+  "overview": "High school seniors and best friends, Sonny and Duane, live in a dying Texas town. The handsome Duane is dating a local beauty, while Sonny is having an affair with the coach's wife. As graduation nears and both boys contemplate their futures, Duane eyes the army and Sonny takes over a local business. Each struggles to figure out if he can escape this dead-end town and build a better life somewhere else.",
+  "runtime": 119,
+  "poster_path": "/7NYePZc0lZrRomtmQsjOJMePTEb.jpg",
+  "backdrop_path": "/fvmbYtOzQJqj0Y60UwyIB9iAaMD.jpg",
+  "url": "https://www.themoviedb.org/movie/25188"
+ },
+ "the samurai and the prisoner - black and white edition|2026": {
+  "title": "The Samurai and the Prisoner",
+  "year": 2026,
+  "overview": "When Lord Murashige rises up against the tyrannical Oda, he finds himself besieged within the walls of his own castle. Isolated, he is confronted with a series of mysterious crimes that shatter the fragile order of his court, plunging the fortress into fear and suspicion. With Oda's army closing in and a traitor hiding among his ranks, Murashige is forced into an uneasy alliance with Kanbei, a brilliant and dangerous strategist held prisoner in the dungeon, as he must outwit his enemies and uncover the truth before time runs out.",
+  "runtime": 147,
+  "poster_path": "/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg",
+  "backdrop_path": "/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg",
+  "url": "https://www.themoviedb.org/movie/1620313"
+ },
+ "to all the books|": {
+  "title": "To All the Books",
+  "year": 2025,
+  "overview": "Part rock star, part literary icon, Josh Malerman is a creative force of nature. From penning the global sensation “Bird Box” (later adapted into the smash-hit Netflix movie starring Sandra Bullock) to writing the theme song for the Emmy-winning series “Shameless” and touring the world with his band, his life is as unpredictable and thrilling as one of his novels. But behind every writer’s success is the haunting presence of the blank page.  TO ALL THE BOOKS invites you to ride shotgun with Malerman as he wrestles with the creative process of his next novel, offering a rare, behind-the-scenes look at the highs, lows, and beautiful chaos of artistic life. Brimming with raw honesty and unfiltered passion, this fly-on-the-wall documentary is a must-see for readers, writers, and dreamers alike.",
+  "runtime": 91,
+  "poster_path": "/jY29i4EQp7OIHxENnAFrG1DA2AA.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1528113"
  }
 }
