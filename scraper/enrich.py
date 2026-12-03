@@ -12,6 +12,9 @@ Matching is deliberately conservative — a wrong synopsis is worse than none:
   production years, TMDb cites releases — Music Box says Female Trouble is
   1974, TMDb says 1976; true remakes are decades apart, so ±2 stays safe).
 Non-film events (trivia nights etc.) simply never match.
+- a year-less title that misses can borrow the match of the same title
+  listed WITH a current-release year at another venue in the same run (see
+  borrow_from_dated_siblings: new releases at title-only venues).
 
 Requires TMDB_API_KEY in the environment (GitHub Actions secret / local env).
 Misses are cached too and retried after RETRY_DAYS.
@@ -190,6 +193,38 @@ def _search_one(title: str, year, screen_year=None) -> dict | None:
     return None
 
 
+def borrow_from_dated_siblings(wanted: dict, films: dict) -> int:
+    """Resolve year-less misses from a dated screening of the same title.
+
+    Venues that give no film year (Kan-Kan, Veezi, Music Box) can't pass the
+    year-less vote-dominance rule for NEW releases: a 2026 "Behemoth!" has a
+    handful of TMDb votes next to older same-titled films. But when another
+    venue in the same run lists that exact title WITH a year, and that year
+    is a current release (within a year of the screening), the year-less
+    screening is almost surely the same film. The film is in circulation
+    right now. Borrow only if every such dated sibling resolved to the same
+    TMDb film; any disagreement leaves the miss alone. Applies to cached
+    misses too, so a fix doesn't wait for RETRY_DAYS. Returns borrow count.
+    """
+    dated: dict[str, list[tuple[int, str]]] = {}
+    for key, (title, year, _) in wanted.items():
+        entry = films.get(key)
+        if year and entry and not entry.get("miss"):
+            dated.setdefault(norm(title), []).append((year, key))
+
+    borrowed = 0
+    for key, (title, year, screen_year) in wanted.items():
+        entry = films.get(key)
+        if year or not (entry and entry.get("miss")):
+            continue
+        recent = [k for y, k in dated.get(norm(title), []) if y >= screen_year - 1]
+        urls = {films[k]["url"] for k in recent}
+        if len(urls) == 1:
+            films[key] = {**films[recent[0]], "via": recent[0]}
+            borrowed += 1
+    return borrowed
+
+
 def _film_entry(detail: dict) -> dict:
     return {
         "title": detail.get("title"),
@@ -253,6 +288,11 @@ def main() -> None:
             continue
         films[key] = _film_entry(tmdb(f"/movie/{match['id']}"))
         new += 1
+
+    # after the loop, so dated siblings matched this run are available
+    borrowed = borrow_from_dated_siblings(wanted, films)
+    if borrowed:
+        print(f"films.json: {borrowed} year-less misses resolved from dated siblings")
 
     FILMS.write_text(json.dumps(films, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     matched = sum(1 for v in films.values() if not v.get("miss"))
