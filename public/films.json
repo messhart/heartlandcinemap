@@ -7490,7 +7490,7 @@
  },
  "plan c|": {
   "miss": true,
-  "checked": "2026-08-31"
+  "checked": "2026-12-03"
  },
  "practical magic 2|2026": {
   "title": "Practical Magic 2",
@@ -9536,7 +9536,7 @@
  },
  "the forest of the wolf (ancines woods)|": {
   "miss": true,
-  "checked": "2026-09-10"
+  "checked": "2026-12-03"
  },
  "vampire circus|": {
   "title": "Vampire Circus",
@@ -11628,7 +11628,7 @@
  },
  "rose|": {
   "miss": true,
-  "checked": "2026-10-01"
+  "checked": "2026-12-03"
  },
  "scream - 30th-anniversary!|1996": {
   "title": "Scream",
@@ -11690,7 +11690,7 @@
  },
  "tender loving care|": {
   "miss": true,
-  "checked": "2026-10-01"
+  "checked": "2026-12-03"
  },
  "the beloved|": {
   "miss": true,
@@ -16141,6 +16141,153 @@
   "url": "https://www.themoviedb.org/movie/16991"
  },
  "the michigan theater's 99th birthday celebration | college w/ live organ|1927": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "all of a sudden|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "behemoth!|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "bitter christmas|": {
+  "title": "Bitter Christmas",
+  "year": 2026,
+  "overview": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
+  "runtime": 111,
+  "poster_path": "/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
+  "backdrop_path": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
+  "url": "https://www.themoviedb.org/movie/1088548"
+ },
+ "cameron winter at carnegie hall|": {
+  "title": "Cameron Winter at Carnegie Hall",
+  "year": 2026,
+  "overview": "A concert film documenting Cameron Winter's sold-out performance at Carnegie Hall.",
+  "runtime": 75,
+  "poster_path": "/2M76qcM9nL31pnQemARtd3P9tCH.jpg",
+  "backdrop_path": "/7wwJh55u7y5YoUJaABy5o47d14z.jpg",
+  "url": "https://www.themoviedb.org/movie/1597242"
+ },
+ "desperate living|": {
+  "title": "Desperate Living",
+  "year": 1977,
+  "overview": "After killing her husband, Peggy Gravel and her murderous maid Grizelda wind up in the crazy town of Mortville, where Queen Carlotta presides over a sleazy collection of misfits.",
+  "runtime": 91,
+  "poster_path": "/kqEZ1CbxtrXtpAT1jeYfo52um3s.jpg",
+  "backdrop_path": "/3HjVCwAnytrDfW6qiqgxJCsUav1.jpg",
+  "url": "https://www.themoviedb.org/movie/14262"
+ },
+ "heavy|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "holiday movie bar trivia|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "minotaur|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "movie music trivia|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "my undesirable friends: part ii — exile|2026": {
+  "title": "My Undesirable Friends: Part II - Exile",
+  "year": 2026,
+  "overview": "A group of Russian independent journalists flee the country and navigate life in exile after the invasion of Ukraine, focusing on their dispersed lives and ongoing struggle for truth across different nations. While Part I documented their lives in Moscow facing mounting pressure from the Putin regime, Part II chronicles their forced displacement and new realities in various countries, continuing their mission against authoritarianism.",
+  "runtime": 355,
+  "poster_path": "/zt2bViOzNGvq4C8al6ub7x87433.jpg",
+  "backdrop_path": "/5ZYB2wWVfQmSvpxY43bnPYNB0Lj.jpg",
+  "url": "https://www.themoviedb.org/movie/1594307"
+ },
+ "nirvanna the band the show the movie...the commentary track!|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "nirvanna the band the show...season one binge!|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "nirvanna the band the show...season two binge!|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "poor things w/ preshow trivia|2023": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "raise the red lantern|": {
+  "title": "Raise the Red Lantern",
+  "year": 1991,
+  "overview": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained.",
+  "runtime": 125,
+  "poster_path": "/j6MGZpg55cTqlHHwahBtzI2qQg1.jpg",
+  "backdrop_path": "/9UCHfC9tYojD4mMVBm0boyzYEQq.jpg",
+  "url": "https://www.themoviedb.org/movie/10404"
+ },
+ "steel magnolias|": {
+  "title": "Steel Magnolias",
+  "year": 1989,
+  "overview": "A young beautician, newly arrived in a small Louisiana town, finds work at the local salon, where a small group of women share a close bond of friendship and welcome her into the fold.",
+  "runtime": 117,
+  "poster_path": "/7ExUSN9s9gX9bhVM17zDLEizano.jpg",
+  "backdrop_path": "/nvrQW1NmhkQ7B4FjNik7uqMOldP.jpg",
+  "url": "https://www.themoviedb.org/movie/10860"
+ },
+ "the craft|": {
+  "title": "The Craft",
+  "year": 1996,
+  "overview": "A Catholic school newcomer falls in with a clique of teen witches who wield their powers against all who dare to cross them -- be they teachers, rivals or meddlesome parents.",
+  "runtime": 101,
+  "poster_path": "/8bW2RdRkloYtEPhbQZN4wcdmJP4.jpg",
+  "backdrop_path": "/4QG8uxp2ycntjMT0f5f94SpH7J8.jpg",
+  "url": "https://www.themoviedb.org/movie/9100"
+ },
+ "the debut|": {
+  "miss": true,
+  "checked": "2026-12-03"
+ },
+ "the shop around the corner|1940": {
+  "title": "The Shop Around the Corner",
+  "year": 1940,
+  "overview": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
+  "runtime": 99,
+  "poster_path": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
+  "backdrop_path": "/wqgZSvgoctaadgwUdPYVsksivxn.jpg",
+  "url": "https://www.themoviedb.org/movie/20334"
+ },
+ "uhf|1989": {
+  "title": "UHF",
+  "year": 1989,
+  "overview": "The eccentric new manager of a UHF television channel tries to save the station from financial ruin with an odd array of programming.",
+  "runtime": 97,
+  "poster_path": "/wxx5YQLKVH1WMSRXQAUnC76r4iY.jpg",
+  "backdrop_path": "/dAz8vPSI2daM4ZVrHSKnpNLUvDM.jpg",
+  "url": "https://www.themoviedb.org/movie/11959"
+ },
+ "werwulf|": {
+  "title": "Werwulf",
+  "year": 2026,
+  "overview": "A harrowing tale of devotion, damnation and the devil within.",
+  "runtime": 121,
+  "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+  "backdrop_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+  "url": "https://www.themoviedb.org/movie/1421903"
+ },
+ "wild at heart|": {
+  "title": "Wild at Heart",
+  "year": 1990,
+  "overview": "Young lovers Sailor and Lula hit the road to start a new life together away from the wrath of Lula’s deranged, disapproving mother, who has hired a team of hitmen to cut the lovers’ surreal honeymoon short.",
+  "runtime": 125,
+  "poster_path": "/uLUFI5sJIfWrBUWB2Y1dEuyvvVy.jpg",
+  "backdrop_path": "/gy4RzOcJsRpJXOnZ7bWJEbE9UZ2.jpg",
+  "url": "https://www.themoviedb.org/movie/483"
+ },
+ "zi|": {
   "miss": true,
   "checked": "2026-12-03"
  }
