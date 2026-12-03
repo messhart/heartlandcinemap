@@ -11,7 +11,7 @@ venues:
     lng: -86.1295101
     tz: America/Indiana/Indianapolis
     website: https://kankanindy.com
-    listings_url: https://kankanindy.com/all-upcoming-films/
+    listings_url: https://kankanindy.com/
     platform: elevent
     fetch_method: static_html
     adapter: wordpress_elevent
@@ -24,9 +24,11 @@ venues:
       - https://kankanindy.com/
       - https://www.visitindy.com/directory/kan-kan-cinema-bar/
     notes: >-
-      Operated by Indianapolis Film Project, Inc. (501c3). WordPress site that
-      SERVER-RENDERS listings — requests + BeautifulSoup works, no headless
-      needed. Events at /events/{slug}/. Checkout hands off to Elevent
+      Operated by Indianapolis Film Project, Inc. (501c3). Moved ~Oct 2026 from
+      WordPress to Elevent's Next.js site template (still SERVER-RENDERED —
+      requests + BeautifulSoup works, no headless needed). The homepage links
+      every upcoming event at /events/{SLUG}; /all-upcoming-films/ now just
+      redirects home. Checkout hands off to Elevent
       (goelevent.com/Kan-KanCinemaandBrasserie). EASY archetype; Elevent backs
       other Midwest venues so this adapter should amortize — check for an
       Elevent JSON search endpoint before hard-parsing HTML.
