@@ -78,9 +78,12 @@ candidates:
   - name: Alamo Drafthouse Wrigleyville
     city: Chicago
     state: IL
+    website: https://drafthouse.com/chicago
     platform: alamo
     adapter_status: new-adapter
-    note: Chain; real rep/movie-party programming. Alamo's own ticketing.
+    note: >-
+      Chain; real rep/movie-party programming. Alamo's own ticketing. Shares
+      an adapter with Alamo Indianapolis and City Foundry STL.
   - name: Wilmette Theatre
     city: Wilmette
     state: IL
@@ -96,13 +99,39 @@ candidates:
     platform: landmark
     adapter_status: new-adapter
     note: 7-screen Landmark; indie/foreign/doc. Chain.
-  - name: Public House Cinema
+  - name: Alamo Drafthouse Indianapolis
     city: Indianapolis
     state: IN
-    website: https://publichousecinema.com
-    platform: unknown
-    adapter_status: borderline
-    note: Aspirational/early-stage per report — verify it actually operates.
+    website: https://drafthouse.com/indianapolis
+    platform: alamo
+    adapter_status: new-adapter
+    note: >-
+      Probed 2026-12-03. Alamo's 13–14 screen Indianapolis location (3898
+      Lafayette Rd, former Georgetown Cinemas site) opened Nov 18, 2024. It's
+      mostly first-run, with Alamo's repertory and movie-party series on top.
+      Its page is a JS app (sspa.prod.aws.drafthouse.com) with an empty HTML
+      shell; robots.txt allows everything. One Alamo adapter, built on the
+      JSON schedule API behind the app, would also cover Wrigleyville and
+      City Foundry STL. Consider listing only the repertory/series showings
+      to stay in scope.
+  - name: Living Room Theaters Indianapolis
+    city: Indianapolis
+    state: IN
+    website: https://ind.livingroomtheaters.com/home/
+    platform: livingroom_custom
+    adapter_status: new-adapter
+    note: >-
+      Probed 2026-12-03. Living Room Theaters is a small boutique
+      cinema-and-dining chain (it started in Portland OR). Programming mixes
+      indie and first-run titles (e.g. Paper Tiger next to Hunger Games). It
+      runs its own platform (apiv2.livingroomtheaters.com). The /home/ page
+      server-renders TODAY's showtimes (title + times, linking to
+      /checkout/showing/{slug}/{id}/), but has no static links to other
+      days. Other days load through /graphql, which robots.txt disallows, as
+      it does /checkout. Next step: look for a robots-allowed multi-day
+      source, such as per-film pages or an advance-sales page
+      (/advanced-ticket-sales/). Without one, we could only list today's
+      shows.
   - name: IU Cinema
     city: Bloomington
     state: IN
@@ -112,6 +141,24 @@ candidates:
     note: >-
       Prestigious university arthouse (FIAF member), ~200 programs/yr. Sells
       via Ticketmaster (am.ticketmaster.com/iucinema) — one-off backend.
+  - name: Historic Artcraft Theatre
+    city: Franklin
+    state: IN
+    website: https://www.historicartcrafttheatre.org
+    platform: agile
+    adapter_status: new-adapter
+    note: >-
+      Probed 2026-12-03. A restored 1922 single-screen at 57 N Main St, run
+      by the nonprofit Franklin Heritage, about 20 mi south of Indianapolis.
+      It shows classic films (35mm preferred) a few weekends a month, plus a
+      senior series and a summer family series. The Weebly page
+      /movie-and-events-schedule.html is server-rendered: one block per
+      title with year, runtime and rating, the dates and times in free text
+      ("December 4, 5, and 6 / 2 & 7:30 p.m., Friday and Saturday"), and
+      one Agile link per show date (prod1.agileticketing.net ...
+      info.aspx?evtinfo=...&mdy=12/4/2026). Use the mdy dates from those
+      links as the ground truth and parse times from the text. Don't touch
+      Agile's websales directly (Incapsula, see filmscene_agile.py).
   - name: Buskirk-Chumley Theater
     city: Bloomington
     state: IN
@@ -203,12 +250,6 @@ candidates:
     note: >-
       Nonprofit community arthouse — but lost its fixed venue in 2023 and now
       pops up nomadically. Verify current home before adding.
-  - name: Main Art Theatre
-    city: Royal Oak
-    state: MI
-    platform: unknown
-    adapter_status: borderline
-    note: Historic arthouse; Landmark exited — verify it still operates.
   - name: Wealthy Theatre (GRCMC) / GR Film Society
     city: Grand Rapids
     state: MI
@@ -236,7 +277,12 @@ candidates:
     state: WI
     platform: unknown
     adapter_status: borderline
-    note: Independent single-screen rep/classics; verify current operating status.
+    note: >-
+      Independent single-screen at 5906 W Vliet St, now owned by Neighborhood
+      Theater Group. In Feb 2024 it dropped regular screenings for events
+      only; a return to a regular schedule was announced for Jan 2025.
+      Checked 2026-12-03 but its current status is unclear: verify before
+      building.
   - name: UW Cinematheque
     city: Madison
     state: WI
@@ -332,7 +378,12 @@ candidates:
     state: MO
     platform: unknown
     adapter_status: borderline
-    note: Longtime Westport Tivoli closed; brand may operate elsewhere. Verify.
+    website: https://nelson-atkins.org
+    note: >-
+      The Westport Tivoli closed Apr 2019 and reopened Oct 2019 as "Tivoli at
+      the Nelson-Atkins", in the museum's 500-seat Atkins Auditorium (checked
+      2026-12-03). Verify the current cadence and the schedule source on the
+      museum's site.
 
   # ---------- KANSAS ----------
   - name: Liberty Hall
@@ -401,9 +452,3 @@ candidates:
 
   # ---------- IOWA ----------
   # FilmScene (Iowa City) and Varsity (Des Moines) already added.
-  - name: Mindframe Theaters
-    city: Dubuque
-    state: IA
-    platform: unknown
-    adapter_status: borderline
-    note: Borderline indie per report; verify scope + platform.
