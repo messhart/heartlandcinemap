@@ -342,7 +342,7 @@ candidates:
   - name: Rosebud Cinema
     city: Wauwatosa
     state: WI
-    website: https://rosebudcinema.com
+    website: https://www.ntg-wi.com/rosebud
     platform: unknown
     adapter_status: borderline
     note: >-
@@ -351,7 +351,8 @@ candidates:
       Madame Web). A Sep 2026 BizTimes report says Rosebud and Times Cinema
       are being kept open while a new owner is sought. Scope is borderline
       (first-run), and ownership is in flux. Revisit once a buyer is named.
-      Website not verified.
+      Site lives on the Neighborhood Theater Group domain (ntg-wi.com), shared
+      with Times Cinema.
 
   # ---------- MINNESOTA ----------
   - name: MSP Film Society / The Main Cinema
