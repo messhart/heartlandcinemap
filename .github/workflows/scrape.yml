@@ -111,6 +111,13 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
+      # Also after deploy: a broken venue must never hold back everyone else's
+      # fresh data. Warns on any error/empty venue; fails the run (-> email)
+      # only when one has been failing for over 48 h.
+      - name: Check scrape health
+        if: github.event_name != 'push'
+        run: python scripts/check_health.py
+
       # The site is out the door by now; surface a swallowed commit failure so
       # a run that deployed stale data never reads as a clean success.
       - name: Fail if the refreshed data never landed
