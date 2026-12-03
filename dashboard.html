@@ -22,7 +22,7 @@
   tr:last-child td { border-bottom:none; }
   .ok    { color:var(--ok); font-weight:600; }
   .error, .empty { color:var(--err); font-weight:600; }
-  .skipped { color:var(--warn); }
+  .skipped, .idle { color:var(--warn); }
   td.num { font-variant-numeric:tabular-nums; text-align:right; }
   .err-text { color:var(--muted); font-size:0.85rem; max-width:22rem; }
   footer { margin-top:1.5rem; color:var(--muted); font-size:0.85rem; }
@@ -114,13 +114,13 @@ Promise.all([
     });
     tbody.appendChild(tr);
   }
-  const counts = { ok: 0, skipped: 0, error: 0, empty: 0 };
+  const counts = { ok: 0, skipped: 0, error: 0, empty: 0, idle: 0 };
   rows.forEach((r) => counts[r.status] !== undefined && counts[r.status]++);
   const ageMin = Math.round((Date.now() - new Date(report.run_at)) / 60000);
   document.getElementById("summary").textContent =
     `Run ${report.run_at} (${ageMin} min ago) · ${total} showtimes · ` +
     `${counts.ok} ok / ${counts.skipped} skipped / ${counts.error} error / ` +
-    `${counts.empty} empty · ` +
+    `${counts.empty} empty / ${counts.idle} idle · ` +
     `${report.dropped_records} records dropped by validation`;
   document.getElementById("tbl").hidden = false;
 }).catch((e) => {

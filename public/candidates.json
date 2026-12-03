@@ -9,15 +9,6 @@
     "note": "Nonprofit, 40+ yrs. Showtimes on facets.org/calendar/ but JS-rendered (opaque to curl) — needs headless or a JSON-island probe."
   },
   {
-    "name": "Doc Films",
-    "city": "Chicago",
-    "state": "IL",
-    "website": "https://docfilms.org",
-    "platform": "docfilms_custom",
-    "adapter_status": "new-adapter",
-    "note": "Probed 2026-12-03. Doc Films is a student-run repertory society at UChicago (1212 E 59th St, Ida Noyes Hall), the longest-running student film society in the US, with screenings nightly during the academic quarters. Its hand-built PHP site is easy to scrape: /calendar/ lists the quarter's series, each at /calendar/{2026fall}/{series}. Every screening is a server-rendered div.screening: h2 \"Title (Year)\", h3 \"Director · 123m · DCP\", h3 \"Wednesday, September 30\" plus the time in an <a>. Dates carry no year; take it from the quarter slug in the URL. Ticket links go to tickets.uchicago.edu (AudienceView) but have EMPTY performance_ids, so link the series page plus a #screening-N anchor instead. robots.txt sets Crawl-delay: 10, so the adapter must slow down: ~12 series pages take ~2 min per run. Expect gaps between quarters and over summer."
-  },
-  {
     "name": "Chicago Filmmakers",
     "city": "Chicago",
     "state": "IL",
