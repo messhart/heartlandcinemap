@@ -62,6 +62,15 @@
     "note": "Community/independent north suburb; verify scope + platform."
   },
   {
+    "name": "Normal Theater",
+    "city": "Normal",
+    "state": "IL",
+    "website": "https://normaltheater.com",
+    "platform": "agile",
+    "adapter_status": "new-adapter",
+    "note": "Probed 2026-12-03. A restored 1937 single-screen owned and run by the Town of Normal (209 North St), showing classics, repertory and indie films plus community screenings. Active in 2026. Its site runs on the town's CivicPlus CMS, with an Agile link for tickets. The homepage has no showtimes in the HTML; \"Upcoming Screenings\" is filled in by script (/Assets/Scripts/APIClient.js). Next step: find the CivicPlus calendar/API feed. Avoid Agile websales (Incapsula)."
+  },
+  {
     "name": "Landmark Keystone Art Cinema",
     "city": "Indianapolis",
     "state": "IN",
@@ -86,7 +95,7 @@
     "website": "https://ind.livingroomtheaters.com/home/",
     "platform": "livingroom_custom",
     "adapter_status": "new-adapter",
-    "note": "Probed 2026-12-03. Living Room Theaters is a small boutique cinema-and-dining chain (it started in Portland OR). Programming mixes indie and first-run titles (e.g. Paper Tiger next to Hunger Games). It runs its own platform (apiv2.livingroomtheaters.com). The /home/ page server-renders TODAY's showtimes (title + times, linking to /checkout/showing/{slug}/{id}/), but has no static links to other days. Other days load through /graphql, which robots.txt disallows, as it does /checkout. Next step: look for a robots-allowed multi-day source, such as per-film pages or an advance-sales page (/advanced-ticket-sales/). Without one, we could only list today's shows."
+    "note": "Probed 2026-12-03. Living Room Theaters is a small boutique cinema-and-dining chain (it started in Portland OR). Programming mixes indie and first-run titles (e.g. Paper Tiger next to Hunger Games). It runs its own platform (apiv2.livingroomtheaters.com). The /home/ page server-renders TODAY's showtimes (title + times, linking to /checkout/showing/{slug}/{id}/), but has no static links to other days. Other days load through /graphql, which robots.txt disallows, as it does /checkout. Next step: look for a robots-allowed multi-day source, such as per-film pages or an advance-sales page (/advanced-ticket-sales/). Without one, we could only list today's shows. Cleveland's Capitol Theatre appears to run on the same platform (identical robots.txt), so one adapter would cover both."
   },
   {
     "name": "IU Cinema",
@@ -194,6 +203,15 @@
     "note": "Nonprofit single-screen (est. 1929); first-run indie/foreign/doc."
   },
   {
+    "name": "Capitol Theatre",
+    "city": "Cleveland",
+    "state": "OH",
+    "website": "https://capitoltheatrecleveland.com",
+    "platform": "livingroom_custom",
+    "adapter_status": "new-adapter",
+    "note": "Probed 2026-12-03. A historic 3-screen cinema in Gordon Square (1390 W 65th St), owned by a neighborhood CDC. On Jul 31, 2026 operation passed from Cleveland Cinemas to Arthouse Management LLC (Atlanta's Plaza and Tara), which promises indie and international films alongside mainstream releases. The site is a JS app shell (\"Loading...\") with robots.txt IDENTICAL to Living Room Theaters' (/ahoy, /graphql, /checkout disallowed), so it is very likely the same ticketing platform. One adapter could serve both; solve them together."
+  },
+  {
     "name": "Detroit Film Theatre (Detroit Institute of Arts)",
     "city": "Detroit",
     "state": "MI",
@@ -243,7 +261,7 @@
     "state": "WI",
     "platform": "unknown",
     "adapter_status": "borderline",
-    "note": "Independent single-screen at 5906 W Vliet St, now owned by Neighborhood Theater Group. In Feb 2024 it dropped regular screenings for events only; a return to a regular schedule was announced for Jan 2025. Checked 2026-12-03 but its current status is unclear: verify before building."
+    "note": "Independent single-screen at 5906 W Vliet St, now owned by Neighborhood Theater Group. In Feb 2024 it dropped regular screenings for events only; a return to a regular schedule was announced for Jan 2025. A Sep 2026 BizTimes report says Times and Rosebud are being kept open while a new owner is sought. Checked 2026-12-03 but current programming is unclear: verify before building."
   },
   {
     "name": "UW Cinematheque",
@@ -270,6 +288,15 @@
     "platform": "unknown",
     "adapter_status": "borderline",
     "note": "Historic venue w/ occasional rep/event screenings. Borderline scope."
+  },
+  {
+    "name": "Rosebud Cinema",
+    "city": "Wauwatosa",
+    "state": "WI",
+    "website": "https://rosebudcinema.com",
+    "platform": "unknown",
+    "adapter_status": "borderline",
+    "note": "Checked 2026-12-03. A 1931 single-screen drafthouse at 6823 W North Ave. Closed in 2020 and reopened Feb 2024, mostly first-run (it reopened with Madame Web). A Sep 2026 BizTimes report says Rosebud and Times Cinema are being kept open while a new owner is sought. Scope is borderline (first-run), and ownership is in flux. Revisit once a buyer is named. Website not verified."
   },
   {
     "name": "MSP Film Society / The Main Cinema",
@@ -359,6 +386,24 @@
     "adapter_status": "borderline",
     "website": "https://nelson-atkins.org",
     "note": "The Westport Tivoli closed Apr 2019 and reopened Oct 2019 as \"Tivoli at the Nelson-Atkins\", in the museum's 500-seat Atkins Auditorium (checked 2026-12-03). Verify the current cadence and the schedule source on the museum's site."
+  },
+  {
+    "name": "Ragtag Cinema",
+    "city": "Columbia",
+    "state": "MO",
+    "website": "https://ragtagcinema.org",
+    "platform": "agile",
+    "adapter_status": "new-adapter",
+    "note": "Probed 2026-12-03. A nonprofit 2-screen arthouse at 10 Hitt St, run by Ragtag Film Society, which also runs the True/False Film Fest. A strong fit: indie, documentary and repertory, with 35mm series. WordPress plus Agile (prod5), but NOT the FilmScene markup. The /showtimes/ link redirects to a stale 2021 post. The live schedule is on the /film/{slug}/ pages linked from the homepage's Now Showing / Coming Soon lists, each with Agile info.aspx links carrying mdy=M/D/YYYY. Next step: confirm the film pages list every showtime, and check /wp-json for a film/showtime post type."
+  },
+  {
+    "name": "Moxie Cinema",
+    "city": "Springfield",
+    "state": "MO",
+    "website": "https://moxiecinema.com",
+    "platform": "craftcms_custom",
+    "adapter_status": "new-adapter",
+    "note": "Probed 2026-12-03. A nonprofit arthouse at 305 S Campbell (20 years in 2025). First-run indie plus the Essential Arthouse, Big Screen Classics and Mondo Moxie series. Craft CMS. The homepage and /showtimes server-render one day's showtimes; other dates come from a JS date form (/static/js/main.js). Film pages live at /films/{slug}. Next step: check whether film pages list all their dates or whether the date form calls a JSON endpoint. robots.txt only disallows /cpresources/."
   },
   {
     "name": "Liberty Hall",
