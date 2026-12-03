@@ -1,8 +1,9 @@
 """Polite HTTP fetching shared by all adapters.
 
 One session per run: identifies the project + contact in the User-Agent,
-enforces a minimum delay between requests, and refuses to fetch URLs that a
-site's robots.txt disallows.
+enforces a minimum delay between requests, honors each site's robots.txt
+Crawl-delay (per origin, e.g. Doc Films asks for 10 s), and refuses to fetch
+URLs that a site's robots.txt disallows.
 """
 
 from __future__ import annotations
@@ -32,6 +33,7 @@ class PoliteSession:
         self._session.headers["User-Agent"] = USER_AGENT
         self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}
         self._last_request = 0.0
+        self._last_by_origin: dict[str, float] = {}
 
     def _robots_for(self, url: str) -> urllib.robotparser.RobotFileParser:
         # Fetch robots.txt with OUR session (honest UA) instead of rp.read():
@@ -57,12 +59,19 @@ class PoliteSession:
         return self._robots[origin]
 
     def _throttled(self, method: str, url: str, **kwargs) -> requests.Response:
-        if not self._robots_for(url).can_fetch(USER_AGENT, url):
+        robots = self._robots_for(url)
+        if not robots.can_fetch(USER_AGENT, url):
             raise RobotsDisallowed(f"robots.txt disallows {url}")
-        wait = MIN_DELAY_S - (time.monotonic() - self._last_request)
+        origin = "{0.scheme}://{0.netloc}".format(urlparse(url))
+        crawl_delay = float(robots.crawl_delay(USER_AGENT) or 0)
+        now = time.monotonic()
+        wait = max(
+            MIN_DELAY_S - (now - self._last_request),
+            crawl_delay - (now - self._last_by_origin.get(origin, float("-inf"))),
+        )
         if wait > 0:
             time.sleep(wait)
-        self._last_request = time.monotonic()
+        self._last_request = self._last_by_origin[origin] = time.monotonic()
         resp = self._session.request(method, url, timeout=TIMEOUT_S, **kwargs)
         resp.raise_for_status()
         return resp

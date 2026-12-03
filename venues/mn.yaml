@@ -71,20 +71,23 @@ venues:
     coords: geocoded
     tz: America/Chicago
     website: https://heightstheater.com
-    listings_url: https://ticketing.useast.veezi.com/sessions/?siteToken=3408r7zh5fyw2jpcrakzvh6mp0
-    platform: veezi
+    listings_url: https://heightstheater.com/calendar
+    platform: drupal_nicer
     fetch_method: static_html
-    adapter: veezi
+    adapter: heights_drupal
     nonprofit: false
     screens: 1
     programming: [repertory, classic, arthouse]
     status: verified
-    last_verified: 2026-07-24
+    last_verified: 2026-12-03
     source_urls:
       - https://heightstheater.com/
-      - https://ticketing.useast.veezi.com/sessions/?siteToken=3408r7zh5fyw2jpcrakzvh6mp0
+      - https://heightstheater.com/calendar
     notes: >-
       Restored 1926 single-screen with a Wurlitzer pipe organ; 35mm/70mm
-      repertory and arthouse. Veezi ticketing; server-rendered sessions page is
-      the listings source. Title-only TMDb matching. Added 2026-07-24 via the
-      new veezi adapter — verify the first scrape.
+      repertory and arthouse. Added 2026-07-24 on Veezi; around Aug 2026 it
+      moved to its own Drupal site (built by Nicer Collaborative) with
+      in-house ticketing. The Veezi sessions page now reads "No shows
+      currently scheduled". The heights_drupal adapter gathers film links from
+      /calendar, /now-showing and /coming-soon, then reads each film page
+      (year, format, series, <time datetime> showtimes).

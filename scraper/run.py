@@ -10,7 +10,9 @@ A venue failing NEVER crashes the run: it's logged in the report and skipped.
 
 Report statuses: ok, error (adapter raised), empty (adapter ran but found 0
 showtimes — almost always a site redesign the parser no longer understands,
-which is how Kan-Kan went dark unnoticed Oct–Dec 2026), skipped (no adapter
+which is how Kan-Kan went dark unnoticed Oct–Dec 2026), idle (0 showtimes
+at a venue marked `seasonal: true` in its YAML, e.g. Doc Films between
+quarters — not a failure), skipped (no adapter
 or not configured). Each entry also carries `failing_since`: when the venue
 first went error/empty in its current streak (carried over from the previous
 run_report.json), null when healthy. scripts/check_health.py turns long
@@ -71,10 +73,17 @@ def scrape_venue(venue: dict, session: PoliteSession, scraped_at: str) -> dict:
         entry["status"] = "error"
         entry["error"] = f"{type(exc).__name__}: {exc}"
     else:
-        entry["status"] = "ok" if records else "empty"
         entry["showtimes"] = len(records)
         entry["records"] = records
-        if not records:
+        if records:
+            entry["status"] = "ok"
+        elif venue.get("seasonal"):
+            # between quarters/seasons, 0 is the truth; adapters for seasonal
+            # venues raise on structural breakage, so that still alerts
+            entry["status"] = "idle"
+            entry["error"] = "0 showtimes (seasonal venue between programs)"
+        else:
+            entry["status"] = "empty"
             entry["error"] = "adapter ran but found 0 showtimes (site layout changed?)"
     entry["duration_s"] = round(time.monotonic() - started, 1)
     return entry

@@ -64,3 +64,41 @@ venues:
       Calendar View — one month at a time (grid overflow covers the first
       days of the next month; the cron keeps coverage rolling). Detail
       pages give "year, director, country, mins". Coords approx — verify.
+
+  - id: doc-films-chicago
+    name: Doc Films
+    city: Chicago
+    state: IL
+    address: 1212 E. 59th St. (Ida Noyes Hall, Max Palevsky Cinema)
+    zip: "60637"
+    lat: 41.7883006
+    lng: -87.5955840
+    coords: geocoded
+    tz: America/Chicago
+    website: https://docfilms.org
+    listings_url: https://docfilms.org/calendar/
+    platform: wordpress_custom
+    fetch_method: static_html
+    adapter: docfilms_custom
+    nonprofit: true
+    screens: 1
+    seasonal: true
+    programming: [repertory, classic, foreign, university]
+    status: verified
+    last_verified: 2026-12-03
+    source_urls:
+      - https://docfilms.org/
+      - https://docfilms.org/calendar/
+    notes: >-
+      Student-run repertory society at the University of Chicago, the
+      longest-running student film society in the US. Nightly themed series
+      during the academic quarters, with gaps between quarters and over the
+      summer. A hand-built PHP site (not WordPress; `platform` is the
+      closest schema value). /calendar/ links the quarter's series pages
+      /calendar/{2026fall}/{slug}. Each div.screening has "Title (Year)",
+      "Director · 123m · DCP", and "Weekday, Month D" + times. The year comes
+      from the quarter slug plus a weekday check. Box-office links
+      (tickets.uchicago.edu, AudienceView) have empty performance ids, so
+      the ticket link is the series page's #screening-N anchor. robots.txt
+      Crawl-delay: 10 is honored by PoliteSession (~2 min per run).
+      Geocoded via Nominatim to Max Palevsky Cinema.

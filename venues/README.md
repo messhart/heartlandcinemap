@@ -35,6 +35,7 @@ across *all* state files (they're the join key for showtimes).
 | `graphql_site_id`, `graphql_circuit_id` | | filmbot_graphql only: the public tenant ids the venue's own SPA sends with every request (capture once from its network traffic). |
 | `nonprofit`    |     | true/false if known. |
 | `screens`      |     | integer if known. |
+| `seasonal`     |     | `true` for venues with planned dark stretches (academic quarters, summer-only series). A run with 0 showtimes then reports `idle` instead of `empty`, so scripts/check_health.py won't fail on it. The adapter must still raise on structural breakage. |
 | `programming`  |     | tags: arthouse, repertory, foreign, documentary, first-run-indie, cult, classic, university, microcinema, mixed. |
 | `status`       | ✓   | `verified` \| `needs_verification` \| `draft`. |
 | `last_verified`|     | ISO date of last human/updater confirmation. Used by the updater to prioritize re-checks. |
