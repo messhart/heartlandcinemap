@@ -14291,7 +14291,7 @@
  },
  "die kleine bushaltestelle (gerüstbau)|2012": {
   "miss": true,
-  "checked": "2026-11-02"
+  "checked": "2026-12-03"
  },
  "winters, nebraska|": {
   "title": "Winters, Nebraska",
@@ -16094,5 +16094,54 @@
   "poster_path": "/jY29i4EQp7OIHxENnAFrG1DA2AA.jpg",
   "backdrop_path": null,
   "url": "https://www.themoviedb.org/movie/1528113"
+ },
+ "as tears go by|1988": {
+  "title": "As Tears Go By",
+  "year": 1988,
+  "overview": "Mid-level gangster Wah falls in love with his beautiful cousin, but must also continue to protect his volatile partner-in-crime and friend, Fly.",
+  "runtime": 98,
+  "poster_path": "/5xMtbxqRXOMO0ovvhAyU4y4JI1E.jpg",
+  "backdrop_path": "/tEqeyPPBJfyDJl0lO08YiqefYqd.jpg",
+  "url": "https://www.themoviedb.org/movie/24163"
+ },
+ "dune: part three - 70mm|2026": {
+  "title": "Dune: Part Three",
+  "year": 2026,
+  "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+  "runtime": 150,
+  "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+  "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+  "url": "https://www.themoviedb.org/movie/1170608"
+ },
+ "holiday classics 2026: hundreds of beavers: a northwoods christmas|2024": {
+  "title": "Hundreds of Beavers",
+  "year": 2024,
+  "overview": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers.",
+  "runtime": 108,
+  "poster_path": "/jBg64OA2QEWL0zaOFMoAGipeGjJ.jpg",
+  "backdrop_path": "/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
+  "url": "https://www.themoviedb.org/movie/1019939"
+ },
+ "ink|2026": {
+  "title": "Ink",
+  "year": 2026,
+  "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+  "runtime": 116,
+  "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+  "backdrop_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+  "url": "https://www.themoviedb.org/movie/1532610"
+ },
+ "observe and report|2009": {
+  "title": "Observe and Report",
+  "year": 2009,
+  "overview": "Mall security guard Ronnie Barnhardt is called into action to stop a flasher from turning shopper's paradise into his personal peep show. But when Barnhardt can't bring the culprit to justice, a surly police detective is recruited to close the case.",
+  "runtime": 86,
+  "poster_path": "/zHuouWUKlRK0SeIjzTlmtoPLrFA.jpg",
+  "backdrop_path": "/aMUBgI9LyeX4QJ5Y1cizPFPpAYD.jpg",
+  "url": "https://www.themoviedb.org/movie/16991"
+ },
+ "the michigan theater's 99th birthday celebration | college w/ live organ|1927": {
+  "miss": true,
+  "checked": "2026-12-03"
  }
 }
