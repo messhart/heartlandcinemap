@@ -1,41 +1,41 @@
 {
-  "run_at": "2026-12-03T22:08:55+00:00",
+  "run_at": "2026-12-03T22:35:15+00:00",
   "dropped_records": 0,
   "venues": [
     {
       "venue_id": "varsity-cinema-des-moines",
       "status": "ok",
       "showtimes": 55,
-      "duration_s": 2.3,
+      "duration_s": 2.5,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "filmscene-iowa-city",
       "status": "ok",
       "showtimes": 135,
-      "duration_s": 26.0,
+      "duration_s": 25.9,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "music-box-chicago",
       "status": "ok",
       "showtimes": 179,
-      "duration_s": 82.6,
+      "duration_s": 78.7,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "gene-siskel-film-center-chicago",
       "status": "ok",
       "showtimes": 133,
-      "duration_s": 29.3,
+      "duration_s": 29.2,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
@@ -44,16 +44,16 @@
       "showtimes": 8,
       "duration_s": 121.2,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "kan-kan-indianapolis",
       "status": "ok",
       "showtimes": 140,
-      "duration_s": 48.9,
+      "duration_s": 49.0,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
@@ -62,43 +62,43 @@
       "showtimes": 28,
       "duration_s": 3.9,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "michigan-theater-ann-arbor",
       "status": "ok",
       "showtimes": 26,
-      "duration_s": 7.3,
+      "duration_s": 6.5,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "state-theatre-ann-arbor",
       "status": "ok",
       "showtimes": 39,
-      "duration_s": 5.5,
+      "duration_s": 5.8,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "redford-theatre-detroit",
       "status": "ok",
       "showtimes": 43,
-      "duration_s": 0.4,
+      "duration_s": 0.8,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "trylon-minneapolis",
       "status": "ok",
       "showtimes": 53,
-      "duration_s": 21.6,
+      "duration_s": 16.7,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
@@ -107,43 +107,43 @@
       "showtimes": 62,
       "duration_s": 0.9,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "heights-theater-columbia-heights",
       "status": "ok",
       "showtimes": 67,
-      "duration_s": 21.6,
+      "duration_s": 21.3,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "hi-pointe-theatre-st-louis",
       "status": "ok",
       "showtimes": 64,
-      "duration_s": 4.0,
+      "duration_s": 2.7,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "film-streams-ruth-sokolof-omaha",
       "status": "ok",
       "showtimes": 71,
-      "duration_s": 25.8,
+      "duration_s": 25.4,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "film-streams-dundee-omaha",
       "status": "ok",
       "showtimes": 52,
-      "duration_s": 20.1,
+      "duration_s": 20.2,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
@@ -152,7 +152,7 @@
       "showtimes": 166,
       "duration_s": 4.0,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
@@ -161,25 +161,25 @@
       "showtimes": 0,
       "duration_s": 0.0,
       "error": "no adapter for 'unknown'",
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "cia-cinematheque-cleveland",
       "status": "ok",
       "showtimes": 100,
-      "duration_s": 3.0,
+      "duration_s": 5.0,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
       "venue_id": "oriental-theatre-milwaukee",
       "status": "ok",
       "showtimes": 65,
-      "duration_s": 4.0,
+      "duration_s": 3.9,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     },
     {
@@ -188,7 +188,7 @@
       "showtimes": 30,
       "duration_s": 4.0,
       "error": null,
-      "scraped_at": "2026-12-03T22:08:55+00:00",
+      "scraped_at": "2026-12-03T22:35:15+00:00",
       "failing_since": null
     }
   ]
