@@ -16,6 +16,7 @@ venues:
     platform: filmbot
     fetch_method: api
     adapter: filmbot
+    hide_studio_first_run: true
     nonprofit: true
     screens: 7
     programming: [arthouse, foreign, documentary, repertory, first-run-indie, cult]
@@ -107,6 +108,7 @@ venues:
     fetch_method: static_html
     adapter: indy_systems
     hide_studio_first_run: true
+    mixed_programming: true
     nonprofit: false
     screens: 3
     programming: [mixed, first-run-indie, foreign]

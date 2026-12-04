@@ -20,3 +20,7 @@
 # Disney Animation's Hexed (2026). Title-only venues (Alamo, Living Room) miss
 # it because several films share the title. Confirmed on TMDb 2026-12-04.
 "hexed|": 1538497
+# Josephine (2026, Beth de Araújo). Title-only venues matched the 2013 French
+# comedy by vote count; this corrects the cached wrong match. Confirmed
+# 2026-12-04.
+"josephine|": 1299329

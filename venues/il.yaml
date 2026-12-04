@@ -120,6 +120,7 @@ venues:
     adapter: alamo
     venue_match: wrigleyville
     hide_studio_first_run: true
+    mixed_programming: true
     nonprofit: false
     programming: [mixed, repertory, cult, first-run-indie]
     status: verified

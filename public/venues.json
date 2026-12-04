@@ -178,6 +178,7 @@
     "adapter": "alamo",
     "venue_match": "wrigleyville",
     "hide_studio_first_run": true,
+    "mixed_programming": true,
     "nonprofit": false,
     "programming": [
       "mixed",
@@ -277,6 +278,7 @@
     "adapter": "alamo",
     "venue_match": "indianapolis",
     "hide_studio_first_run": true,
+    "mixed_programming": true,
     "nonprofit": false,
     "programming": [
       "mixed",
@@ -309,6 +311,7 @@
     "fetch_method": "static_html",
     "adapter": "indy_systems",
     "hide_studio_first_run": true,
+    "mixed_programming": true,
     "nonprofit": false,
     "screens": 9,
     "programming": [
@@ -468,6 +471,7 @@
     "platform": "veezi",
     "fetch_method": "static_html",
     "adapter": "veezi",
+    "hide_studio_first_run": true,
     "nonprofit": false,
     "screens": 1,
     "programming": [
@@ -629,6 +633,7 @@
     "platform": "filmbot",
     "fetch_method": "api",
     "adapter": "filmbot",
+    "hide_studio_first_run": true,
     "nonprofit": true,
     "screens": 7,
     "programming": [
@@ -727,6 +732,7 @@
     "fetch_method": "static_html",
     "adapter": "indy_systems",
     "hide_studio_first_run": true,
+    "mixed_programming": true,
     "nonprofit": false,
     "screens": 3,
     "programming": [

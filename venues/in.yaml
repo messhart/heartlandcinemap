@@ -83,6 +83,7 @@ venues:
     adapter: alamo
     venue_match: indianapolis
     hide_studio_first_run: true
+    mixed_programming: true
     nonprofit: false
     programming: [mixed, repertory, cult, first-run-indie]
     status: verified
@@ -112,6 +113,7 @@ venues:
     fetch_method: static_html
     adapter: indy_systems
     hide_studio_first_run: true
+    mixed_programming: true
     nonprofit: false
     screens: 9
     programming: [mixed, first-run-indie]

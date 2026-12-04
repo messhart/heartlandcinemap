@@ -46,6 +46,7 @@ venues:
     platform: veezi
     fetch_method: static_html
     adapter: veezi
+    hide_studio_first_run: true
     nonprofit: false
     screens: 1
     programming: [repertory, classic, first-run-indie]
