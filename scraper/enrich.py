@@ -16,6 +16,10 @@ Non-film events (trivia nights etc.) simply never match.
   listed WITH a current-release year at another venue in the same run (see
   borrow_from_dated_siblings: new releases at title-only venues).
 
+Each matched recent film also gets `studio_release` (major-studio production
+company or a $100M+ budget), which curate.py uses to drop mainstream
+first-run at venues flagged `hide_studio_first_run`.
+
 Requires TMDB_API_KEY in the environment (GitHub Actions secret / local env).
 Misses are cached too and retried after RETRY_DAYS.
 
@@ -225,6 +229,29 @@ def borrow_from_dated_siblings(wanted: dict, films: dict) -> int:
     return borrowed
 
 
+# Major-studio production companies (TMDb names, casefolded). A current
+# release from one of these is the mainstream first-run that venues flagged
+# `hide_studio_first_run` drop (see curate.py). Deliberately NOT listed: the
+# majors' specialty labels (Focus Features, Searchlight Pictures, Sony
+# Pictures Classics) and indie distributors (A24, Neon, Mubi, IFC...), whose
+# releases are the first-run indies we keep.
+MAJOR_STUDIOS = {s.casefold() for s in (
+    "Marvel Studios", "Walt Disney Pictures", "Walt Disney Animation Studios",
+    "Pixar", "Lucasfilm Ltd.", "20th Century Studios", "Warner Bros. Pictures",
+    "Warner Bros. Pictures Animation", "New Line Cinema", "DC Studios",
+    "Legendary Pictures", "Universal Pictures", "Illumination",
+    "DreamWorks Animation", "Columbia Pictures", "Sony Pictures Animation",
+    "Paramount Pictures", "Paramount Animation", "Skydance", "Lionsgate",
+    "Summit Entertainment", "Amazon MGM Studios", "Metro-Goldwyn-Mayer",
+)}
+BLOCKBUSTER_BUDGET = 100_000_000
+
+
+def is_studio_release(detail: dict) -> bool:
+    companies = {c.get("name", "").casefold() for c in detail.get("production_companies") or []}
+    return bool(companies & MAJOR_STUDIOS) or (detail.get("budget") or 0) >= BLOCKBUSTER_BUDGET
+
+
 def _film_entry(detail: dict) -> dict:
     return {
         "title": detail.get("title"),
@@ -234,7 +261,33 @@ def _film_entry(detail: dict) -> dict:
         "poster_path": detail.get("poster_path"),  # film-card posters
         "backdrop_path": detail.get("backdrop_path"),  # calendar strips
         "url": f"https://www.themoviedb.org/movie/{detail['id']}",
+        "studio_release": is_studio_release(detail),
     }
+
+
+def backfill_studio_flags(wanted: dict, films: dict) -> int:
+    """Add studio_release to matched entries cached before the flag existed.
+
+    Only recent films need it (the filter only touches current releases),
+    so older cached entries are left alone. One TMDb detail call each, a
+    one-time cost. Borrowed entries (via) copy their sibling's flag.
+    """
+    recent_cutoff = date.today().year - 2
+    done = 0
+    for key in wanted:
+        entry = films.get(key)
+        if not entry or entry.get("miss") or "studio_release" in entry:
+            continue
+        if (entry.get("year") or 0) < recent_cutoff:
+            continue
+        via = films.get(entry.get("via") or "")
+        if via and "studio_release" in via:
+            entry["studio_release"] = via["studio_release"]
+        else:
+            tmdb_id = entry["url"].rstrip("/").rsplit("/", 1)[-1]
+            entry["studio_release"] = is_studio_release(tmdb(f"/movie/{tmdb_id}"))
+            done += 1
+    return done
 
 
 def main() -> None:
@@ -293,6 +346,9 @@ def main() -> None:
     borrowed = borrow_from_dated_siblings(wanted, films)
     if borrowed:
         print(f"films.json: {borrowed} year-less misses resolved from dated siblings")
+    backfilled = backfill_studio_flags(wanted, films)
+    if backfilled:
+        print(f"films.json: studio_release backfilled for {backfilled} recent films")
 
     FILMS.write_text(json.dumps(films, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     matched = sum(1 for v in films.values() if not v.get("miss"))

@@ -35,6 +35,7 @@ across *all* state files (they're the join key for showtimes).
 | `graphql_site_id`, `graphql_circuit_id` | | filmbot_graphql only: the public tenant ids the venue's own SPA sends with every request (capture once from its network traffic). |
 | `nonprofit`    |     | true/false if known. |
 | `screens`      |     | integer if known. |
+| `hide_studio_first_run` |  | `true` at mixed venues (Alamo, Living Room, Capitol) to drop mainstream first-run: TMDb-matched current releases from a major studio or with a $100M+ budget (scraper/curate.py). Repertory, first-run indies and unmatched titles are kept. |
 | `seasonal`     |     | `true` for venues with planned dark stretches (academic quarters, summer-only series). A run with 0 showtimes then reports `idle` instead of `empty`, so scripts/check_health.py won't fail on it. The adapter must still raise on structural breakage. |
 | `programming`  |     | tags: arthouse, repertory, foreign, documentary, first-run-indie, cult, classic, university, microcinema, mixed. |
 | `status`       | ✓   | `verified` \| `needs_verification` \| `draft`. |

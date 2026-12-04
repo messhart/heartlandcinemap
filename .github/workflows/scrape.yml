@@ -63,6 +63,7 @@ jobs:
           python scripts/build_venues.py
           python scraper/run.py
           python scraper/enrich.py
+          python scraper/curate.py
 
       # A scrape takes ~10 min, and main can move under us in that window (a
       # push, or a sibling run). A bare `git push` then loses the whole scrape,
