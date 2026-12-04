@@ -177,6 +177,7 @@
     "fetch_method": "api",
     "adapter": "alamo",
     "venue_match": "wrigleyville",
+    "hide_studio_first_run": true,
     "nonprofit": false,
     "programming": [
       "mixed",
@@ -275,6 +276,7 @@
     "fetch_method": "api",
     "adapter": "alamo",
     "venue_match": "indianapolis",
+    "hide_studio_first_run": true,
     "nonprofit": false,
     "programming": [
       "mixed",
@@ -306,6 +308,7 @@
     "platform": "indy_systems",
     "fetch_method": "static_html",
     "adapter": "indy_systems",
+    "hide_studio_first_run": true,
     "nonprofit": false,
     "screens": 9,
     "programming": [
@@ -723,6 +726,7 @@
     "platform": "indy_systems",
     "fetch_method": "static_html",
     "adapter": "indy_systems",
+    "hide_studio_first_run": true,
     "nonprofit": false,
     "screens": 3,
     "programming": [

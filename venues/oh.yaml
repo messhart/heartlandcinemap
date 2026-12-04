@@ -106,6 +106,7 @@ venues:
     platform: indy_systems
     fetch_method: static_html
     adapter: indy_systems
+    hide_studio_first_run: true
     nonprofit: false
     screens: 3
     programming: [mixed, first-run-indie, foreign]

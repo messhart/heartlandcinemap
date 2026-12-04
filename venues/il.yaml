@@ -119,6 +119,7 @@ venues:
     fetch_method: api
     adapter: alamo
     venue_match: wrigleyville
+    hide_studio_first_run: true
     nonprofit: false
     programming: [mixed, repertory, cult, first-run-indie]
     status: verified
