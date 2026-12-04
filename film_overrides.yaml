@@ -14,3 +14,9 @@
 # Tsai Ming-liang's The Hole — Gene Siskel dates it 1998 (TMDb says 1999).
 # Pin the id AND the year so it lists as 1998, and correct the wrong auto-match.
 "the hole|1998": { id: 47060, year: 1998 }
+# Alamo lists Spider-Man: Brand New Day as 'Spider-Man "Brand New" Brand New Day'
+# (Alamo's own title data); same film other venues match as 969681.
+'spider-man "brand new" brand new day|': 969681
+# Disney Animation's Hexed (2026). Title-only venues (Alamo, Living Room) miss
+# it because several films share the title. Confirmed on TMDb 2026-12-04.
+"hexed|": 1538497
