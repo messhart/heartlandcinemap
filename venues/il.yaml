@@ -102,3 +102,34 @@ venues:
       the ticket link is the series page's #screening-N anchor. robots.txt
       Crawl-delay: 10 is honored by PoliteSession (~2 min per run).
       Geocoded via Nominatim to Max Palevsky Cinema.
+
+  - id: alamo-drafthouse-wrigleyville
+    name: Alamo Drafthouse Wrigleyville
+    city: Chicago
+    state: IL
+    address: 3519 N. Clark St.
+    zip: "60657"
+    lat: 41.9461752
+    lng: -87.6554372
+    coords: geocoded
+    tz: America/Chicago
+    website: https://drafthouse.com/chicago/theater/wrigleyville
+    listings_url: https://drafthouse.com/s/mother/v2/schedule/market/chicago
+    platform: alamo
+    fetch_method: api
+    adapter: alamo
+    venue_match: wrigleyville
+    nonprofit: false
+    programming: [mixed, repertory, cult, first-run-indie]
+    status: verified
+    last_verified: 2026-12-04
+    source_urls:
+      - https://drafthouse.com/chicago
+      - https://drafthouse.com/s/mother/v2/schedule/market/chicago
+    notes: >-
+      Alamo chain. Mostly first-run, plus "Only at the Alamo" repertory and
+      Movie Parties. The JS app loads the whole market schedule as one JSON
+      document (listings_url); robots.txt allows all. Alamo's API reports this
+      cinema at Denver coordinates (39.58, -105.03), so the coords here are
+      geocoded via Nominatim to the building. Ticket links use the app's
+      /chicago/ticketing/{cinemaId}/{sessionId} route.

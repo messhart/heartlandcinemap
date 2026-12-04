@@ -63,7 +63,64 @@ venues:
       "Spectator Lounge" in event data. Address/coords from research report —
       re-verify against their visit page.
 
-  # Nearby to verify from the research report: Living Room Theaters
-  # (Indianapolis, 745 E 9th St), IU Cinema (Bloomington, university,
-  # Ticketmaster), Landmark Keystone (chain), YES Cinema (Columbus IN),
-  # Browning Cinema (Notre Dame, South Bend).
+  # The remaining Indiana backlog (IU Cinema, Landmark Keystone, Artcraft,
+  # YES Cinema, Browning) lives in venues/candidates.yaml.
+
+  - id: alamo-drafthouse-indianapolis
+    name: Alamo Drafthouse Indianapolis
+    city: Indianapolis
+    state: IN
+    address: 3898 Lafayette Rd.
+    zip: "46254"
+    lat: 39.8272666
+    lng: -86.2393957
+    coords: geocoded
+    tz: America/Indiana/Indianapolis
+    website: https://drafthouse.com/indianapolis
+    listings_url: https://drafthouse.com/s/mother/v2/schedule/market/indianapolis
+    platform: alamo
+    fetch_method: api
+    adapter: alamo
+    venue_match: indianapolis
+    nonprofit: false
+    programming: [mixed, repertory, cult, first-run-indie]
+    status: verified
+    last_verified: 2026-12-04
+    source_urls:
+      - https://drafthouse.com/indianapolis
+      - https://drafthouse.com/s/mother/v2/schedule/market/indianapolis
+    notes: >-
+      Alamo's first Indiana location, opened Nov 18, 2024 on the former
+      Georgetown Cinemas site. Mostly first-run, plus "Only at the Alamo"
+      repertory (occasional 35mm/70mm). Same alamo adapter as Wrigleyville.
+      Coords match Alamo's own and Nominatim.
+
+  - id: living-room-theaters-indianapolis
+    name: Living Room Theaters
+    city: Indianapolis
+    state: IN
+    address: 745 E. 9th St., Suite 810
+    zip: "46202"
+    lat: 39.7795842
+    lng: -86.1442443
+    coords: venue_stated
+    tz: America/Indiana/Indianapolis
+    website: https://ind.livingroomtheaters.com/home/
+    listings_url: https://ind.livingroomtheaters.com/sitemap.xml
+    platform: indy_systems
+    fetch_method: static_html
+    adapter: indy_systems
+    nonprofit: false
+    screens: 9
+    programming: [mixed, first-run-indie]
+    status: verified
+    last_verified: 2026-12-04
+    source_urls:
+      - https://ind.livingroomtheaters.com/home/
+      - https://ind.livingroomtheaters.com/sitemap.xml
+    notes: >-
+      Boutique cinema-and-dining chain (it started in Portland OR); indie
+      titles alongside first-run. Indy Systems platform: the sitemap lists
+      /movie/{slug}/ pages whose JSON-LD carries one ScreeningEvent per
+      showing. /graphql and /checkout are disallowed by robots.txt and never
+      fetched. Coords are from the venue's own JSON-LD.
