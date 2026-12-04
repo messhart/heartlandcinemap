@@ -90,3 +90,33 @@ venues:
       challenge, but the cinematheque lives on its own WordPress at
       cinematheque.cia.edu with the standard Filmbot REST route (theater_id
       348) — same adapter as Gateway/Varsity/Hi-Pointe.
+
+  - id: capitol-theatre-cleveland
+    name: Capitol Theatre
+    city: Cleveland
+    state: OH
+    address: 1390 W. 65th St.
+    zip: "44102"
+    lat: 41.4843881
+    lng: -81.7304843
+    coords: venue_stated
+    tz: America/New_York
+    website: https://capitoltheatrecleveland.com
+    listings_url: https://capitoltheatrecleveland.com/sitemap.xml
+    platform: indy_systems
+    fetch_method: static_html
+    adapter: indy_systems
+    nonprofit: false
+    screens: 3
+    programming: [mixed, first-run-indie, foreign]
+    status: verified
+    last_verified: 2026-12-04
+    source_urls:
+      - https://capitoltheatrecleveland.com
+      - https://capitoltheatrecleveland.com/sitemap.xml
+    notes: >-
+      Historic Gordon Square cinema, owned by a neighborhood CDC. Operation
+      passed from Cleveland Cinemas to Arthouse Management LLC (Atlanta's
+      Plaza and Tara) on Jul 31, 2026, with indie and international films
+      alongside mainstream releases. Same Indy Systems platform and adapter
+      as Living Room Theaters. Coords are from the venue's own JSON-LD.

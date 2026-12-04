@@ -24,14 +24,14 @@ across *all* state files (they're the join key for showtimes).
 | `city`,`state` | ✓   | `state` = 2-letter USPS code (matches the filename). |
 | `address`      |     | street only (no city/state). |
 | `zip`          |     | 5-digit, quoted string. |
-| `lat`,`lng`    | ✓*  | decimal degrees. *Required for the distance filter — the point of the site. Mark `coords: approx` if guessed. |
+| `lat`,`lng`    | ✓*  | decimal degrees. *Required for the distance filter — the point of the site. Mark `coords: approx` if guessed, `geocoded` if from Nominatim, `venue_stated` if from the venue's own structured data (JSON-LD). |
 | `tz`           | ✓   | IANA timezone (e.g. `America/Chicago`, `America/Indiana/Indianapolis`). The scraper localizes naive showtimes with this — Midwest spans Central/Eastern, and Indiana is its own adventure. |
 | `website`      |     | official homepage. |
 | `listings_url` |     | page the scraper actually hits for showtimes (often calendar/now-showing, not homepage). |
-| `platform`     |     | ticketing/CMS backend → drives adapter choice. One of: `elevent` `veezi` `agile` `eventive` `filmbot` `audienceview` `etix` `wordpress_custom` `custom_js` `unknown`. |
+| `platform`     |     | ticketing/CMS backend → drives adapter choice. One of: `elevent` `veezi` `agile` `eventive` `filmbot` `audienceview` `etix` `wordpress_custom` `custom_js` `indy_systems` `alamo` `unknown`. |
 | `fetch_method` |     | `static_html` \| `headless` \| `api` \| `ical` \| `jsonld` \| `unknown`. |
 | `adapter`      |     | scraper module that handles it; usually == platform. Group by adapter, not venue. |
-| `venue_match`  |     | eventive only: case-insensitive substring of the event's venue name, for orgs running several cinemas on one Eventive bucket (e.g. Milwaukee Film). Omit to take every event. |
+| `venue_match`  |     | Picks one building/cinema out of a shared source. eventive, filmstreams_blackbaud, headless_agile: case-insensitive substring of the event's venue name (e.g. Milwaukee Film). alamo: the cinema slug within the market (e.g. `wrigleyville`). Omit to take everything (alamo: the market must then have exactly one cinema). |
 | `graphql_site_id`, `graphql_circuit_id` | | filmbot_graphql only: the public tenant ids the venue's own SPA sends with every request (capture once from its network traffic). |
 | `nonprofit`    |     | true/false if known. |
 | `screens`      |     | integer if known. |

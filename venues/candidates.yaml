@@ -56,15 +56,6 @@ candidates:
     platform: unknown
     adapter_status: borderline
     note: Independent historic; repertory/throwback + sub-run. Platform unverified.
-  - name: Alamo Drafthouse Wrigleyville
-    city: Chicago
-    state: IL
-    website: https://drafthouse.com/chicago
-    platform: alamo
-    adapter_status: new-adapter
-    note: >-
-      Chain; real rep/movie-party programming. Alamo's own ticketing. Shares
-      an adapter with Alamo Indianapolis and City Foundry STL.
   - name: Wilmette Theatre
     city: Wilmette
     state: IL
@@ -95,40 +86,6 @@ candidates:
     platform: landmark
     adapter_status: new-adapter
     note: 7-screen Landmark; indie/foreign/doc. Chain.
-  - name: Alamo Drafthouse Indianapolis
-    city: Indianapolis
-    state: IN
-    website: https://drafthouse.com/indianapolis
-    platform: alamo
-    adapter_status: new-adapter
-    note: >-
-      Probed 2026-12-03. Alamo's 13–14 screen Indianapolis location (3898
-      Lafayette Rd, former Georgetown Cinemas site) opened Nov 18, 2024. It's
-      mostly first-run, with Alamo's repertory and movie-party series on top.
-      Its page is a JS app (sspa.prod.aws.drafthouse.com) with an empty HTML
-      shell; robots.txt allows everything. One Alamo adapter, built on the
-      JSON schedule API behind the app, would also cover Wrigleyville and
-      City Foundry STL. Consider listing only the repertory/series showings
-      to stay in scope.
-  - name: Living Room Theaters Indianapolis
-    city: Indianapolis
-    state: IN
-    website: https://ind.livingroomtheaters.com/home/
-    platform: livingroom_custom
-    adapter_status: new-adapter
-    note: >-
-      Probed 2026-12-03. Living Room Theaters is a small boutique
-      cinema-and-dining chain (it started in Portland OR). Programming mixes
-      indie and first-run titles (e.g. Paper Tiger next to Hunger Games). It
-      runs its own platform (apiv2.livingroomtheaters.com). The /home/ page
-      server-renders TODAY's showtimes (title + times, linking to
-      /checkout/showing/{slug}/{id}/), but has no static links to other
-      days. Other days load through /graphql, which robots.txt disallows, as
-      it does /checkout. Next step: look for a robots-allowed multi-day
-      source, such as per-film pages or an advance-sales page
-      (/advanced-ticket-sales/). Without one, we could only list today's
-      shows. Cleveland's Capitol Theatre appears to run on the same platform
-      (identical robots.txt), so one adapter would cover both.
   - name: IU Cinema
     city: Bloomington
     state: IN
@@ -226,21 +183,6 @@ candidates:
     adapter_status: borderline
     note: Nonprofit single-screen (est. 1929); first-run indie/foreign/doc.
 
-  - name: Capitol Theatre
-    city: Cleveland
-    state: OH
-    website: https://capitoltheatrecleveland.com
-    platform: livingroom_custom
-    adapter_status: new-adapter
-    note: >-
-      Probed 2026-12-03. A historic 3-screen cinema in Gordon Square (1390 W
-      65th St), owned by a neighborhood CDC. On Jul 31, 2026 operation passed
-      from Cleveland Cinemas to Arthouse Management LLC (Atlanta's Plaza and
-      Tara), which promises indie and international films alongside
-      mainstream releases. The site is a JS app shell ("Loading...") with
-      robots.txt IDENTICAL to Living Room Theaters' (/ahoy, /graphql,
-      /checkout disallowed), so it is very likely the same ticketing
-      platform. One adapter could serve both; solve them together.
 
   # ---------- MICHIGAN ----------
   # Michigan Theater + State Theatre (Ann Arbor) are already in venues/mi.yaml
