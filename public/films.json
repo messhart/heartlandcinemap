@@ -15970,12 +15970,13 @@
  },
  "josephine|": {
   "title": "Josephine",
-  "year": 2013,
-  "overview": "Josephine doesn't like her job and keeps on having relationships without a future. Her sister and parents keep pushing her to find a good husband. To shut them up, she creates a handsome Brazilian millionaire but her little white lie has a flip side - she loses everything to find the love of her life.",
-  "runtime": 88,
-  "poster_path": "/iXu2U7KUdMwahA0Wwuk83cbHZCs.jpg",
-  "backdrop_path": "/k9AUmz39HUiwrLcRrUQkq5a8tIe.jpg",
-  "url": "https://www.themoviedb.org/movie/199661"
+  "year": 2026,
+  "overview": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
+  "runtime": 120,
+  "poster_path": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+  "backdrop_path": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+  "url": "https://www.themoviedb.org/movie/1299329",
+  "studio_release": false
  },
  "nirvanna the band the show: season 1 episode 1-4|2017": {
   "miss": true,
@@ -16894,8 +16895,14 @@
   "studio_release": false
  },
  "hexed|": {
-  "miss": true,
-  "checked": "2026-12-04"
+  "title": "Hexed",
+  "year": 2026,
+  "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+  "runtime": 103,
+  "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+  "backdrop_path": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+  "url": "https://www.themoviedb.org/movie/1538497",
+  "studio_release": true
  },
  "hunger games: sunrise on the reaping|": {
   "title": "The Hunger Games: Sunrise on the Reaping",
@@ -17132,8 +17139,14 @@
   "studio_release": true
  },
  "spider-man \"brand new\" brand new day|": {
-  "miss": true,
-  "checked": "2026-12-04"
+  "title": "Spider-Man: Brand New Day",
+  "year": 2026,
+  "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+  "runtime": 145,
+  "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+  "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+  "url": "https://www.themoviedb.org/movie/969681",
+  "studio_release": true
  },
  "star trek ii: the wrath of khan|": {
   "title": "Star Trek II: The Wrath of Khan",
