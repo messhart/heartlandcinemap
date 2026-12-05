@@ -17533,5 +17533,36 @@
   "backdrop_path": "/505LZxTJd2o7BqpispO427M9bPI.jpg",
   "url": "https://www.themoviedb.org/movie/9349",
   "studio_release": false
+ },
+ "it's a wonderful life (80th anniversary) - special $3 screenings|1946": {
+  "title": "It's a Wonderful Life",
+  "year": 1946,
+  "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
+  "runtime": 131,
+  "poster_path": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+  "backdrop_path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+  "url": "https://www.themoviedb.org/movie/1585",
+  "studio_release": false
+ },
+ "nuisance bear|": {
+  "title": "Nuisance Bear",
+  "year": 2026,
+  "overview": "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who truly belongs in this shared landscape.",
+  "runtime": 89,
+  "poster_path": "/An1QdmHWNxX2V03kq3akOCid69r.jpg",
+  "backdrop_path": "/hqDiQteXWMoyezEmbPy0nRYdUST.jpg",
+  "url": "https://www.themoviedb.org/movie/1595210",
+  "studio_release": false,
+  "via": "nuisance bear|2026"
+ },
+ "tokyo godfathers - subbed|2003": {
+  "title": "Tokyo Godfathers",
+  "year": 2003,
+  "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+  "runtime": 92,
+  "poster_path": "/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+  "backdrop_path": "/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
+  "url": "https://www.themoviedb.org/movie/13398",
+  "studio_release": false
  }
 }
