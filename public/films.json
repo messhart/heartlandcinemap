@@ -4308,7 +4308,7 @@
  },
  "local filmmaker mixer|": {
   "miss": true,
-  "checked": "2026-08-31"
+  "checked": "2026-12-05"
  },
  "mother|": {
   "miss": true,
@@ -17291,5 +17291,247 @@
   "backdrop_path": "/f6axPiSzkPa2ErTtTxBUGfCLFPd.jpg",
   "url": "https://www.themoviedb.org/movie/11004",
   "studio_release": true
+ },
+ "advance screening: the debut - early access|": {
+  "miss": true,
+  "checked": "2026-12-05"
+ },
+ "airplane!|": {
+  "title": "Airplane!",
+  "year": 1980,
+  "overview": "An ex-fighter pilot is forced to take over the controls of an airliner when the flight crew succumbs to food poisoning.",
+  "runtime": 88,
+  "poster_path": "/7Q3efxd3AF1vQjlSxnlerSA7RzN.jpg",
+  "backdrop_path": "/wQyvrsNSTzFVEGgarZbFkFyIciy.jpg",
+  "url": "https://www.themoviedb.org/movie/813",
+  "studio_release": true
+ },
+ "beauty and the beast|1991": {
+  "title": "Beauty and the Beast",
+  "year": 1991,
+  "overview": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within.",
+  "runtime": 84,
+  "poster_path": "/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+  "backdrop_path": "/fW4ZCoEZRBqLAJGFQ2g5AdAfPQR.jpg",
+  "url": "https://www.themoviedb.org/movie/10020",
+  "studio_release": true
+ },
+ "breakin|1984": {
+  "title": "Breakin'",
+  "year": 1984,
+  "overview": "A struggling young dancer joins forces with two breakdancers and together they become a street sensation.",
+  "runtime": 86,
+  "poster_path": "/kwIqaI4yXKDlRurc9zTrgavMrFF.jpg",
+  "backdrop_path": "/1b3GHjn2ecFvYxFd0rXo0uYlwP8.jpg",
+  "url": "https://www.themoviedb.org/movie/15259",
+  "studio_release": true
+ },
+ "coffy|1973": {
+  "title": "Coffy",
+  "year": 1973,
+  "overview": "After her younger sister gets involved in drugs and is severely injured by contaminated heroin, a nurse sets out on a mission of vengeance and vigilante justice, killing drug dealers, pimps, and mobsters who cross her path.",
+  "runtime": 90,
+  "poster_path": "/sN00Cvlahl6JLC2TAUBL0jZOqD3.jpg",
+  "backdrop_path": "/jztSvvmOUEP8V85xadxMRoE5e2O.jpg",
+  "url": "https://www.themoviedb.org/movie/22021",
+  "studio_release": false
+ },
+ "company|1970": {
+  "title": "Company of Killers",
+  "year": 1970,
+  "overview": "A gunman working for a crime ring is hunted by both the police and his employers after a cop is murdered.",
+  "runtime": 84,
+  "poster_path": "/3K9A9xDdFfMkpDCFKtqs5kkvGWL.jpg",
+  "backdrop_path": "/8UtC6ea5m7eJW2648xmBYg3LdPD.jpg",
+  "url": "https://www.themoviedb.org/movie/111863",
+  "studio_release": false
+ },
+ "deep red|": {
+  "title": "Deep Red",
+  "year": 1975,
+  "overview": "An English pianist living in Rome witnesses the brutal murder of his psychic neighbor. With the help of a tenacious young reporter, he tries to discover the killer using very unconventional methods. The two are soon drawn into a shocking web of dementia and violence.",
+  "runtime": 127,
+  "poster_path": "/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg",
+  "backdrop_path": "/3hvygFCUYB0A4Q1uu6DJ5M1GmpU.jpg",
+  "url": "https://www.themoviedb.org/movie/20126",
+  "studio_release": false
+ },
+ "delirium: photo of gioia|": {
+  "title": "Delirium: Photo of Gioia",
+  "year": 1987,
+  "overview": "Gioia is a buxom centerfold working for Pussycat magazine. In such a profession, having an admirer or two is expected, but Gioia's admirer is a vicious killer! He murders her fellow magazine models one at a time, using a variety of twisted implements of death. Gioia is the lucky recipient of a collection of photos, each with murdered bodies arranged around posters of her.",
+  "runtime": 94,
+  "poster_path": "/zLlnOkp9othRluCi2WGIkynVozX.jpg",
+  "backdrop_path": "/jh0xmnqv2nIuPBjEzoUfnxLFsKi.jpg",
+  "url": "https://www.themoviedb.org/movie/28327",
+  "studio_release": false
+ },
+ "dire duplicity|": {
+  "title": "Dire Duplicity",
+  "year": null,
+  "overview": "A tormented secret agent with emotional and psychological problems attempts to stop an international cyber attack. This dark emotional mystery intensifies as he is betrayed by those he trusts and loves.",
+  "runtime": 93,
+  "poster_path": "/eWEu2SyxOVB8Cg7gjSzhNlClpoX.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1410939",
+  "studio_release": false
+ },
+ "freaked|1993": {
+  "title": "Freaked",
+  "year": 1993,
+  "overview": "A vain actor, his best friend, and an activist end up at a mutant freak farm run by a weirdo scientist.",
+  "runtime": 80,
+  "poster_path": "/9RhmWMfveujXQ3NQZImRodXb1de.jpg",
+  "backdrop_path": "/zbOx1BEGobE1WN9v1gh2DHWydHe.jpg",
+  "url": "https://www.themoviedb.org/movie/17796",
+  "studio_release": false
+ },
+ "ghost world|": {
+  "title": "Ghost World",
+  "year": 2001,
+  "overview": "Two quirky and cynical teenage girls try to figure out what to do with their lives following high school graduation. After they play a prank on an eccentric, middle-aged record collector, one of them befriends him, which causes a rift in the girls’ friendship.",
+  "runtime": 111,
+  "poster_path": "/uwKqnUPE4dSM0kKuMW0vXpURh2T.jpg",
+  "backdrop_path": "/6zIOO1NrTehQkDaNfvga4luSRQc.jpg",
+  "url": "https://www.themoviedb.org/movie/1548",
+  "studio_release": false
+ },
+ "knife+heart|": {
+  "title": "Knife+Heart",
+  "year": 2018,
+  "overview": "In the summer of 1979, gay porn producer Anne sets out to film her most ambitious film yet, but her actors are picked off, one by one, by a mysterious killer.",
+  "runtime": 102,
+  "poster_path": "/Aodlp3TH6FBti9igUCt8f5KS7Nb.jpg",
+  "backdrop_path": "/o6rSSDdXkQRGCYKTkwiFjWG7qov.jpg",
+  "url": "https://www.themoviedb.org/movie/475930",
+  "studio_release": false
+ },
+ "kung fu panda|2008": {
+  "title": "Kung Fu Panda",
+  "year": 2008,
+  "overview": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
+  "runtime": 90,
+  "poster_path": "/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+  "backdrop_path": "/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+  "url": "https://www.themoviedb.org/movie/9502",
+  "studio_release": true
+ },
+ "lady and the tramp|1955": {
+  "title": "Lady and the Tramp",
+  "year": 1955,
+  "overview": "Lady, a golden cocker spaniel, meets up with a mongrel dog who calls himself the Tramp. He is obviously from the wrong side of town, but happenings at Lady's home make her decide to travel with him for a while.",
+  "runtime": 76,
+  "poster_path": "/340NcWz9SQXWQyf4oicMxjbrLOb.jpg",
+  "backdrop_path": "/yGgEg4yimYQJLZrZg3Qhogp2raQ.jpg",
+  "url": "https://www.themoviedb.org/movie/10340",
+  "studio_release": false
+ },
+ "mary poppins|1964": {
+  "title": "Mary Poppins",
+  "year": 1964,
+  "overview": "In turn of the century London, a magical nanny employs music and adventure to help two neglected children become closer to their father.",
+  "runtime": 139,
+  "poster_path": "/o4Wsby4ydIXhWmtmfvb451D5Np1.jpg",
+  "backdrop_path": "/nMXLizoHhVTeh3GjFyUOfNx3b7i.jpg",
+  "url": "https://www.themoviedb.org/movie/433",
+  "studio_release": false
+ },
+ "miss congeniality|": {
+  "title": "Miss Congeniality",
+  "year": 2000,
+  "overview": "When the local FBI office receives a letter from a terrorist known only as 'The Citizen', it's quickly determined that he's planning his next act at the Miss America beauty pageant. Because tough-as-nails Gracie Hart is the only female agent at the office, she's chosen to go undercover as the contestant from New Jersey.",
+  "runtime": 110,
+  "poster_path": "/pat3vKaRlB70he4ghwTMydR4TvP.jpg",
+  "backdrop_path": "/zcAcdUkb4u3JGYd9xcpXJfCRyV1.jpg",
+  "url": "https://www.themoviedb.org/movie/1493",
+  "studio_release": false
+ },
+ "one another|2026": {
+  "title": "One Another",
+  "year": 2026,
+  "overview": "As three of the filmmaker's loved ones confront the possible end of close friendships, One Another follows their life changes, heartaches, and attempts to reconnect as they find a way forward.",
+  "runtime": 95,
+  "poster_path": "/lvR9vB1NFc8edQaUEUnKSCYFIqL.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1629363",
+  "studio_release": false
+ },
+ "professor o’s producing festival #7 - one day film challenge|": {
+  "miss": true,
+  "checked": "2026-12-05"
+ },
+ "sátántangó|1994": {
+  "title": "Satantango",
+  "year": 1994,
+  "overview": "Inhabitants of a small village in Hungary deal with the effects of the fall of Communism. The town's source of revenue, a factory, has closed, and the locals, who include a doctor and three couples, await a cash payment offered in the wake of the shuttering. Irimias, a villager thought to be dead, returns and, unbeknownst to the locals, is a police informant. In a scheme, he persuades the villagers to form a commune with him.",
+  "runtime": 432,
+  "poster_path": "/hySy5g6xncM3U1iRsdPgYyahXM0.jpg",
+  "backdrop_path": "/5a4Gmk2HNeefI4Rmwdmbyoy79oy.jpg",
+  "url": "https://www.themoviedb.org/movie/31414",
+  "studio_release": false
+ },
+ "the bitter tears of petra von kant|": {
+  "title": "The Bitter Tears of Petra von Kant",
+  "year": 1972,
+  "overview": "Petra von Kant is a successful fashion designer -- arrogant, caustic, and self-satisfied. She mistreats Marlene (her secretary, maid, and co-designer). Enter Karin, a 23-year-old beauty who wants to be a model. Petra falls in love with Karin and invites her to move in.",
+  "runtime": 124,
+  "poster_path": "/bkxrRfXaoTvZObG1Gd91x2mnmFX.jpg",
+  "backdrop_path": "/kyVtVCs493JAL3lxfSC8UrGbrwS.jpg",
+  "url": "https://www.themoviedb.org/movie/10310",
+  "studio_release": false
+ },
+ "the brood|1979": {
+  "title": "The Brood",
+  "year": 1979,
+  "overview": "A man tries to uncover an unconventional psychologist's therapy techniques on his institutionalised wife, amidst a series of brutal murders.",
+  "runtime": 92,
+  "poster_path": "/zSEt4QXRI4Gypd9xvzvucOmPNl5.jpg",
+  "backdrop_path": "/mDr6XaqC9IKA2j35c24cGdc5a0W.jpg",
+  "url": "https://www.themoviedb.org/movie/28942",
+  "studio_release": false
+ },
+ "the greasy strangler|2016": {
+  "title": "The Greasy Strangler",
+  "year": 2016,
+  "overview": "Ronnie runs a Disco walking tour with his son, Brayden. When a sexy woman takes the tour, it begins a competition between father and son for her love. It also signals the arrival of an oily strangler who stalks the streets at night.",
+  "runtime": 93,
+  "poster_path": "/lsIJ8iTA2DK12SNTKf0vLKh1BGm.jpg",
+  "backdrop_path": "/flz1hSZTUl5wNs2i4nmcyX8Tg7n.jpg",
+  "url": "https://www.themoviedb.org/movie/320413",
+  "studio_release": false
+ },
+ "the lady eve|1941": {
+  "title": "The Lady Eve",
+  "year": 1941,
+  "overview": "It's no accident when wealthy Charles falls for Jean. Jean is a con artist with her sights set on Charles' fortune. Matters complicate when Jean starts falling for her mark. When Charles suspects Jean is a gold digger, he dumps her. Jean, fixated on revenge and still pining for the millionaire, devises a plan to get back in Charles' life. With love and payback on her mind, she re-introduces herself to Charles, this time as an aristocrat named Lady Eve Sidwich.",
+  "runtime": 97,
+  "poster_path": "/lJYD3CMgKtv12hazSHc7xt3i2uq.jpg",
+  "backdrop_path": "/7nL4SLErtTIU9lO1ZZMNIJYH0XD.jpg",
+  "url": "https://www.themoviedb.org/movie/3086",
+  "studio_release": true
+ },
+ "the legend of hell house|1973": {
+  "title": "The Legend of Hell House",
+  "year": 1973,
+  "overview": "A team consisting of a physicist, his wife, a young female psychic, and the only survivor of the previous visit are sent to the notorious Hell House to prove or disprove survival after death. Previous visitors have either been killed or gone mad, and it is up to the team to survive a full week in isolation, and solve the mystery of the Hell House.",
+  "runtime": 95,
+  "poster_path": "/zfTWQD3UWJNlv44VLljjLcU3hWA.jpg",
+  "backdrop_path": "/nuDpIsAWww6MhBLE0LKlbeyb5J9.jpg",
+  "url": "https://www.themoviedb.org/movie/16180",
+  "studio_release": false
+ },
+ "the texas chainsaw massacre ii|1986": {
+  "miss": true,
+  "checked": "2026-12-05"
+ },
+ "universal soldier|1992": {
+  "title": "Universal Soldier",
+  "year": 1992,
+  "overview": "An American soldier who had been killed during the Vietnam War is revived 25 years later by the military as a semi-android, UniSols, a high-tech soldier of the future. After the failure of the initiative to erase all the soldier's memories, he begins to experience flashbacks that are forcing him to recall his past.",
+  "runtime": 102,
+  "poster_path": "/fp0mWrHl1SW9PhP8QcsgYPoVYFc.jpg",
+  "backdrop_path": "/505LZxTJd2o7BqpispO427M9bPI.jpg",
+  "url": "https://www.themoviedb.org/movie/9349",
+  "studio_release": false
  }
 }
