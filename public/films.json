@@ -14441,7 +14441,7 @@
  },
  "the eye opener 2026|2026": {
   "miss": true,
-  "checked": "2026-11-05"
+  "checked": "2026-12-06"
  },
  "the lady from shanghai|1947": {
   "title": "The Lady from Shanghai",
@@ -14454,11 +14454,11 @@
  },
  "lord of the rings trilogy|": {
   "miss": true,
-  "checked": "2026-11-05"
+  "checked": "2026-12-06"
  },
  "the michigan theater community film club - holiday nostalgia|": {
   "miss": true,
-  "checked": "2026-11-05"
+  "checked": "2026-12-06"
  },
  "down by the riverside|2023": {
   "title": "Down By The Riverside",
@@ -17573,6 +17573,76 @@
   "poster_path": "/j64I3u1wwgPct3stvvKU2ikl14w.jpg",
   "backdrop_path": "/rwr038BaQBqRQbnP8yps4hXp5Dp.jpg",
   "url": "https://www.themoviedb.org/movie/426814",
+  "studio_release": false
+ },
+ "autism society of iowa screening: the rescuers|1977": {
+  "title": "The Rescuers",
+  "year": 1977,
+  "overview": "Two agents of the mouse-run International Rescue Aid Society search for a little orphan girl kidnapped by sinister treasure hunters.",
+  "runtime": 78,
+  "poster_path": "/9jpDjrRyvv9Nw0piXOpHHQTfxw9.jpg",
+  "backdrop_path": "/dSlofjxxcTSLmnH6602WsSSELU5.jpg",
+  "url": "https://www.themoviedb.org/movie/11319",
+  "studio_release": false
+ },
+ "fear and desire|1952": {
+  "title": "Fear and Desire",
+  "year": 1953,
+  "overview": "After their airplane crashes behind enemy lines, four soldiers must survive and try to find a way back to their battalion. However, when they come across a local peasant girl the horrors of war quickly become apparent.",
+  "runtime": 62,
+  "poster_path": "/mj7CDh6d5nJDDmEhd0ft6s3L8CM.jpg",
+  "backdrop_path": "/kpVJVahswdWXA3GtCl2zniKSFvI.jpg",
+  "url": "https://www.themoviedb.org/movie/10165",
+  "studio_release": false
+ },
+ "home alone 2: lost in new york|1992": {
+  "title": "Home Alone 2: Lost in New York",
+  "year": 1992,
+  "overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+  "runtime": 120,
+  "poster_path": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+  "backdrop_path": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+  "url": "https://www.themoviedb.org/movie/772",
+  "studio_release": false
+ },
+ "the angry birds movie 3|": {
+  "title": "The Angry Birds Movie 3",
+  "year": 2026,
+  "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+  "runtime": 96,
+  "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+  "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+  "url": "https://www.themoviedb.org/movie/1300926",
+  "studio_release": false
+ },
+ "the rescuers|1977": {
+  "title": "The Rescuers",
+  "year": 1977,
+  "overview": "Two agents of the mouse-run International Rescue Aid Society search for a little orphan girl kidnapped by sinister treasure hunters.",
+  "runtime": 78,
+  "poster_path": "/9jpDjrRyvv9Nw0piXOpHHQTfxw9.jpg",
+  "backdrop_path": "/dSlofjxxcTSLmnH6602WsSSELU5.jpg",
+  "url": "https://www.themoviedb.org/movie/11319",
+  "studio_release": false
+ },
+ "tokyo godfathers - dubbed|2003": {
+  "title": "Tokyo Godfathers",
+  "year": 2003,
+  "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+  "runtime": 92,
+  "poster_path": "/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+  "backdrop_path": "/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
+  "url": "https://www.themoviedb.org/movie/13398",
+  "studio_release": false
+ },
+ "wmse presents friday night freak show: black christmas|1974": {
+  "title": "Black Christmas",
+  "year": 1974,
+  "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
+  "runtime": 98,
+  "poster_path": "/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
+  "backdrop_path": "/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
+  "url": "https://www.themoviedb.org/movie/16938",
   "studio_release": false
  }
 }
