@@ -17744,5 +17744,99 @@
   "backdrop_path": "/b7g3wiSml2NoyGhfTf66Rvv1Dlh.jpg",
   "url": "https://www.themoviedb.org/movie/72214",
   "studio_release": false
+ },
+ "a few good men|1992": {
+  "title": "A Few Good Men",
+  "year": 1992,
+  "overview": "When cocky military lawyer Lt. Daniel Kaffee and his co-counsel, Lt. Cmdr. JoAnne Galloway, are assigned to a murder case, they uncover a hazing ritual that could implicate high-ranking officials such as shady Col. Nathan Jessep.",
+  "runtime": 138,
+  "poster_path": "/rLOk4z9zL1tTukIYV56P94aZXKk.jpg",
+  "backdrop_path": "/8UOdqhVP28OcnzNL6DnQf0GDLvR.jpg",
+  "url": "https://www.themoviedb.org/movie/881",
+  "studio_release": false
+ },
+ "dreamscape|": {
+  "title": "Dreamscape",
+  "year": 1984,
+  "overview": "In order to diagnose the psychic traumas suffered by his patients, Dr. Paul Novotny gets young Alex Gardner to enter their dreams.",
+  "runtime": 99,
+  "poster_path": "/gRLhwWhXS9asnE4c1mt84t1iEER.jpg",
+  "backdrop_path": "/qtdLpv0Qtqv1QMnmmnyRP0hf2Ek.jpg",
+  "url": "https://www.themoviedb.org/movie/24099",
+  "studio_release": false
+ },
+ "electric dreams|": {
+  "title": "Electric Dreams",
+  "year": 1984,
+  "overview": "Miles Harding buys a state-of-the-art computer that starts expressing conscious thought and emotion after an interaction with spilled champagne. Things begin getting out of hand when both Miles and Edgar, the computer, fall in love with beautiful neighbor Madeline Robistat.",
+  "runtime": 96,
+  "poster_path": "/2XWmN9EXYrHSRDvkAV9VhvngHGn.jpg",
+  "backdrop_path": "/bMLQAoEtRMi36wq66qXyJ17yVQd.jpg",
+  "url": "https://www.themoviedb.org/movie/19596",
+  "studio_release": false
+ },
+ "pacific rim|2013": {
+  "title": "Pacific Rim",
+  "year": 2013,
+  "overview": "Using massive piloted robots to combat the alien threat, Earth's survivors take the fight to the invading alien force lurking in the depths of the Pacific Ocean. Nearly defenseless in the face of the relentless enemy, the forces of mankind have no choice but to turn to two unlikely heroes who now stand as Earth's final hope against the mounting apocalypse.",
+  "runtime": 131,
+  "poster_path": "/mmznhaQDwlHWpUwKuNxtQiubbmM.jpg",
+  "backdrop_path": "/9X7Im1YuBhyHYVD8r7CAONPJR5k.jpg",
+  "url": "https://www.themoviedb.org/movie/68726",
+  "studio_release": true
+ },
+ "phenomena|": {
+  "title": "Phenomena",
+  "year": 1985,
+  "overview": "A young girl, with an amazing ability to communicate with insects, is transferred to an exclusive Swiss boarding school, where her unusual capability might help solve a string of murders.",
+  "runtime": 115,
+  "poster_path": "/dhk14s8ogQkbf6re3HLKV2UBHjx.jpg",
+  "backdrop_path": "/wUZYXiPwHrHY4BKulqLZYru4Qee.jpg",
+  "url": "https://www.themoviedb.org/movie/29161",
+  "studio_release": false
+ },
+ "tenebrae|": {
+  "miss": true,
+  "checked": "2026-12-07"
+ },
+ "the chill factor|1993": {
+  "title": "The Chill Factor",
+  "year": 1993,
+  "overview": "A group of snowmobilers become trapped on a lake, and hole up in an abandoned camp once used by a satanic cult for its rituals.",
+  "runtime": 90,
+  "poster_path": "/iKa5SAv2yxRDPsEAl051nbh8pQr.jpg",
+  "backdrop_path": "/yXJ20pKVuhqYjyAQ3gGlrDoH6Jx.jpg",
+  "url": "https://www.themoviedb.org/movie/124668",
+  "studio_release": false
+ },
+ "the holiday (20th anniversary)|2006": {
+  "title": "The Holiday",
+  "year": 2006,
+  "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
+  "runtime": 136,
+  "poster_path": "/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
+  "backdrop_path": "/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+  "url": "https://www.themoviedb.org/movie/1581",
+  "studio_release": true
+ },
+ "the miracle of morgan's creek|1944": {
+  "title": "The Miracle of Morgan's Creek",
+  "year": 1944,
+  "overview": "A small-town girl with a soft spot for American soldiers wakes up the morning after a wild farewell party for the troops to find that she married someone she can't remember.",
+  "runtime": 98,
+  "poster_path": "/rf2OgScEs3zsJL0Gp4ZMsR2ScdN.jpg",
+  "backdrop_path": "/vamzfTPDFBdXukywhbcONqvPgGH.jpg",
+  "url": "https://www.themoviedb.org/movie/42879",
+  "studio_release": true
+ },
+ "wild style|": {
+  "title": "Wild Style",
+  "year": 1982,
+  "overview": "Legendary New York graffiti artist Lee Quinones plays the part of Zoro, the city's hottest and most elusive graffiti writer. The actual story of the movie concerns the tension between Zoro's passion for his art and his personal life, particularly his strained relationship with fellow artist Rose.",
+  "runtime": 82,
+  "poster_path": "/9BxKXiQfjapwJoQgA0QmcdPSBoL.jpg",
+  "backdrop_path": "/rVSMDp4LvwaUuys5EvAsyC2wBJR.jpg",
+  "url": "https://www.themoviedb.org/movie/14243",
+  "studio_release": false
  }
 }
