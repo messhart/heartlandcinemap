@@ -547,7 +547,8 @@
   "runtime": 172,
   "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
   "url": "https://www.themoviedb.org/movie/1368337",
-  "backdrop_path": "/tYuC9kUwqhpDQ3pv1kLMqyMF1Jw.jpg"
+  "backdrop_path": "/tYuC9kUwqhpDQ3pv1kLMqyMF1Jw.jpg",
+  "studio_release": true
  },
  "the perks of being a wallflower|": {
   "title": "The Perks of Being a Wallflower",
@@ -6167,7 +6168,8 @@
   "runtime": 93,
   "poster_path": "/u169hcLX3OsM9eRs4wtIzi0ymGZ.jpg",
   "backdrop_path": "/hcPbtkReett3egrOnQRII2PqqvK.jpg",
-  "url": "https://www.themoviedb.org/movie/1517123"
+  "url": "https://www.themoviedb.org/movie/1517123",
+  "studio_release": false
  },
  "out of print|2014": {
   "title": "Out of Print",
@@ -9496,7 +9498,8 @@
   "runtime": 101,
   "poster_path": "/geoYKcLBlTHfuFLyQy9GHH8M9Hh.jpg",
   "backdrop_path": "/2QWJHuCeYyFvDRY5CGJ4nlmaqYn.jpg",
-  "url": "https://www.themoviedb.org/movie/1596296"
+  "url": "https://www.themoviedb.org/movie/1596296",
+  "studio_release": false
  },
  "cemetery man|": {
   "title": "Cemetery Man",
@@ -17837,6 +17840,154 @@
   "poster_path": "/9BxKXiQfjapwJoQgA0QmcdPSBoL.jpg",
   "backdrop_path": "/rVSMDp4LvwaUuys5EvAsyC2wBJR.jpg",
   "url": "https://www.themoviedb.org/movie/14243",
+  "studio_release": false
+ },
+ "bucks harbor|2026": {
+  "title": "Bucks Harbor",
+  "year": 2026,
+  "overview": "Boys in Downeast Maine are shaped by the brutal winters, their harvesting of the ocean’s bounty and the rigid codes of their fathers. Bucks Harbor explores growing up in a community where a man’s worth is often defined by the strength of his back.",
+  "runtime": 98,
+  "poster_path": "/5XYh1GjxJMrs9MvjEp9ueUxsfDu.jpg",
+  "backdrop_path": "/5BCG8hAghyaYKOl5jwuwIQQXK5D.jpg",
+  "url": "https://www.themoviedb.org/movie/1599770",
+  "studio_release": false
+ },
+ "chronovisor|": {
+  "title": "Chronovisor",
+  "year": 2026,
+  "overview": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks.",
+  "runtime": 99,
+  "poster_path": "/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+  "backdrop_path": "/fpv7UeON9GgkOIjCHQV2LdY3J99.jpg",
+  "url": "https://www.themoviedb.org/movie/1599181",
+  "studio_release": false
+ },
+ "cold eyes of fear|1971": {
+  "title": "Cold Eyes of Fear",
+  "year": 1971,
+  "overview": "Against a backdrop of Swingin' 60s London a young playboy type \"steals\" a beautiful Italian girl from her elderly date and suggests she comes back to his place for some good times. \"His place\" being owned by his father, a rich and respected solicitor. Unfortunately a couple of criminals have plans of their own, one for money, the other for revenge, and the lovers end up prisoners in a tense siege situation",
+  "runtime": 92,
+  "poster_path": "/i14mciipGBf8vcztgH7DufC0te3.jpg",
+  "backdrop_path": "/fcFkgpMyRzXQWq0X57csfYRBvCH.jpg",
+  "url": "https://www.themoviedb.org/movie/105085",
+  "studio_release": false
+ },
+ "dune: part two|": {
+  "title": "Dune: Part Two",
+  "year": 2024,
+  "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+  "runtime": 167,
+  "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+  "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+  "url": "https://www.themoviedb.org/movie/693134",
+  "studio_release": true
+ },
+ "dune|2021": {
+  "title": "Dune",
+  "year": 2021,
+  "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+  "runtime": 155,
+  "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+  "backdrop_path": "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+  "url": "https://www.themoviedb.org/movie/438631",
+  "studio_release": true
+ },
+ "godzilla minus zero/minus color|": {
+  "miss": true,
+  "checked": "2026-12-08"
+ },
+ "it's a wonderful life 80th anniversary|1946": {
+  "miss": true,
+  "checked": "2026-12-08"
+ },
+ "live music: levi pickett|": {
+  "title": "Live Music",
+  "year": 2009,
+  "overview": "A crowdsourced animated musical about a rock n' roll guitar that falls in love to the wrong song but ends up with the violin of his dreams.",
+  "runtime": 6,
+  "poster_path": "/oXJyr7zNgHTwlAQfMjx7ZlMCyWg.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/98096",
+  "studio_release": false
+ },
+ "minions & monsters|2026": {
+  "title": "Minions & Monsters",
+  "year": 2026,
+  "overview": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created.",
+  "runtime": 90,
+  "poster_path": "/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+  "backdrop_path": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+  "url": "https://www.themoviedb.org/movie/1315772",
+  "studio_release": true
+ },
+ "obsession: a taste for fear|1987": {
+  "title": "Obsession: A Taste for Fear",
+  "year": 1988,
+  "overview": "A photographer's model is found murdered, sparking a police investigation that targets her ex-boyfriend. As more models die and murder videos surface, the true identity of the killer becomes uncertain.",
+  "runtime": 89,
+  "poster_path": "/hO5sHD7uGaFt49zgwAtSroGGqs5.jpg",
+  "backdrop_path": "/esOcsQ83tPxQ9N21iffnCD2anNn.jpg",
+  "url": "https://www.themoviedb.org/movie/29189",
+  "studio_release": false
+ },
+ "project hail mary|": {
+  "title": "Project Hail Mary",
+  "year": 2026,
+  "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+  "runtime": 157,
+  "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+  "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+  "url": "https://www.themoviedb.org/movie/687163",
+  "studio_release": true
+ },
+ "the glass ceiling|1971": {
+  "title": "The Glass Ceiling",
+  "year": 1971,
+  "overview": "A lonely housewife hears a man’s footsteps in the apartment above her late at night. The upstairs neighbor insists it is her husband who has returned from business but her explanations are soon contradicted. The woman begins to think her neighbor has murdered her husband.",
+  "runtime": 92,
+  "poster_path": "/A1ZUmdJrvmx9UOgrNqt0VSQcvv6.jpg",
+  "backdrop_path": "/kjEMDWPOV4dYAptok037IYJVP3h.jpg",
+  "url": "https://www.themoviedb.org/movie/105093",
+  "studio_release": false
+ },
+ "the hunger games: sunrise on the reaping (spanish dubbed)|": {
+  "title": "The Hunger Games",
+  "year": 2012,
+  "overview": "In a dystopian society where the Capitol forces each district to send two young tributes to fight to the death in a televised spectacle, a girl volunteers to take her sister’s place, setting the stage for a struggle of survival and defiance.",
+  "runtime": 142,
+  "poster_path": "/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
+  "backdrop_path": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+  "url": "https://www.themoviedb.org/movie/70160",
+  "studio_release": true
+ },
+ "the matrix|": {
+  "title": "The Matrix",
+  "year": 1999,
+  "overview": "The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+  "runtime": 136,
+  "poster_path": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+  "backdrop_path": "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+  "url": "https://www.themoviedb.org/movie/603",
+  "studio_release": true
+ },
+ "the stendhal syndrome|1996": {
+  "title": "The Stendhal Syndrome",
+  "year": 1996,
+  "overview": "A young policewoman slowly goes insane while tracking down an elusive serial rapist/killer through Italy when she herself becomes a victim of the brutal man's obsession.",
+  "runtime": 120,
+  "poster_path": "/ttgMlgv76nbh3vwRl91P4JkgroA.jpg",
+  "backdrop_path": "/aC9vrtufiL9UCLCMIzOcjWLIWFS.jpg",
+  "url": "https://www.themoviedb.org/movie/39434",
+  "studio_release": false
+ },
+ "zero a.d.: the birth of christ|": {
+  "title": "Zero A.D.: The Birth of Christ",
+  "year": 2026,
+  "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+  "runtime": 115,
+  "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+  "backdrop_path": "/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+  "url": "https://www.themoviedb.org/movie/1408207",
   "studio_release": false
  }
 }
