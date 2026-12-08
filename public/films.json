@@ -349,7 +349,8 @@
   "runtime": 96,
   "poster_path": "/mxVTarvl5OLoU9YWIYygby6R0KI.jpg",
   "url": "https://www.themoviedb.org/movie/1465557",
-  "backdrop_path": "/wcXcAI1S9N9DG7SvjNTGGCxVlsF.jpg"
+  "backdrop_path": "/wcXcAI1S9N9DG7SvjNTGGCxVlsF.jpg",
+  "studio_release": false
  },
  "piggy duster|": {
   "title": "Piggy Duster",
@@ -14422,7 +14423,8 @@
   "runtime": 156,
   "poster_path": "/hYfGOJlr1WTJU1IRA5Sb7a14Xba.jpg",
   "backdrop_path": "/cuFQW97i7EycBYSIcZqAktJs5uj.jpg",
-  "url": "https://www.themoviedb.org/movie/1723978"
+  "url": "https://www.themoviedb.org/movie/1723978",
+  "studio_release": false
  },
  "jason goes to hell: the final friday|1993": {
   "title": "Jason Goes to Hell: The Final Friday",
@@ -17981,6 +17983,96 @@
   "studio_release": false
  },
  "zero a.d.: the birth of christ|": {
+  "title": "Zero A.D.: The Birth of Christ",
+  "year": 2026,
+  "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
+  "runtime": 115,
+  "poster_path": "/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+  "backdrop_path": "/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
+  "url": "https://www.themoviedb.org/movie/1408207",
+  "studio_release": false
+ },
+ "always lalisa|": {
+  "title": "Always Lalisa",
+  "year": 2026,
+  "overview": "Documentary following global superstar LISA during a transformative year away from BLACKPINK, the K-pop phenomenon that made her one of the world's most recognizable performers. Documenting a year of risk, reinvention, and self-discovery as LISA begins to define her next chapter.",
+  "runtime": 98,
+  "poster_path": "/1iEBScwr7ZWYo51ZXC27heV9pHk.jpg",
+  "backdrop_path": "/wJwTuwy1ZajIA6ivGjoe0Ee08XN.jpg",
+  "url": "https://www.themoviedb.org/movie/1489932",
+  "studio_release": false
+ },
+ "george michael: the faith tour|": {
+  "title": "George Michael: The Faith Tour",
+  "year": 2026,
+  "overview": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
+  "runtime": 113,
+  "poster_path": "/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+  "backdrop_path": "/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
+  "url": "https://www.themoviedb.org/movie/1649403",
+  "studio_release": false
+ },
+ "matilda|1996": {
+  "title": "Matilda",
+  "year": 1996,
+  "overview": "Matilda Wormwood is an brilliant and intelligent little girl. Unfortunately, her parents, Harry and Zinnia, fail to see that fact. As time passes, she finally starts school and has a kind teacher, loyal friends, and a terrifying, sadistic headmistress. As she becomes fed up with the constant cruelty, she discovers she has a special gift that she just might be able to use to outwit the unruly adults around her.",
+  "runtime": 98,
+  "poster_path": "/wYoDpWInsBEVSmWStnRH06ddoyk.jpg",
+  "backdrop_path": "/t3HVA7XdVnQneMjI5hYjEhXmHY3.jpg",
+  "url": "https://www.themoviedb.org/movie/10830",
+  "studio_release": false
+ },
+ "mr. irrelevant|": {
+  "miss": true,
+  "checked": "2026-12-08"
+ },
+ "professor o’s producing festival #8 - first time feature filmmaker - jennifer reeder and signature move|2017": {
+  "miss": true,
+  "checked": "2026-12-08"
+ },
+ "terror tuesday: noroi: the curse|": {
+  "title": "The Curse",
+  "year": 1987,
+  "overview": "Nathan Hayes is a religious man trying to hold onto his farm and keep his family in line. A real estate developer is trying to buy most of the farm property in the area, including Mr. Hayes’ family farm, in the hope that the Tennesse Valley Authority will choose the town for the site of a new dam and recreational area. The night of a terrible storm, an unidentified, glowing object crashes on the Hayes farm and with it comes a horrible curse for the family and other members of the community.",
+  "runtime": 92,
+  "poster_path": "/zTvk4P1JJLE7amgXSFse8sIBT6s.jpg",
+  "backdrop_path": "/8f3tYue2JR2NIUarLW82Ny4pddp.jpg",
+  "url": "https://www.themoviedb.org/movie/74747",
+  "studio_release": false
+ },
+ "the holiday 20th anniversary|": {
+  "miss": true,
+  "checked": "2026-12-08"
+ },
+ "the napa boys|": {
+  "title": "The Napa Boys",
+  "year": 2026,
+  "overview": "Jack Jr, Miles Jr and the whole gang are back for one last wine-soaked journey prompted by the mysterious \"Sommelier.\" Joined this time by Puck, a fan of The Napa Boys comics, the group will learn about love, loss, friendship and viticulture.",
+  "runtime": 92,
+  "poster_path": "/l1tuVJGyEgyjKH71ySIG5zJas4S.jpg",
+  "backdrop_path": "/2UO0hFKCrSMvYFF7R6TB4pBan9g.jpg",
+  "url": "https://www.themoviedb.org/movie/1517305",
+  "studio_release": false
+ },
+ "the spiral|": {
+  "miss": true,
+  "checked": "2026-12-08"
+ },
+ "until now: the journey to promise land as proving ground|": {
+  "miss": true,
+  "checked": "2026-12-08"
+ },
+ "weird wednesday: psychomania|": {
+  "title": "Psychomania",
+  "year": 1973,
+  "overview": "A gang of young people call themselves the Living Dead. They terrorize the population from their small town. After an agreement with the devil, if they kill themselves firmly believing in it, they will survive and gain eternal life. Following their leader, they commit suicide one after the other, but things don't necessarily turn out as expected...",
+  "runtime": 90,
+  "poster_path": "/698hIkRSMmZzY2trCADbgzvpVXx.jpg",
+  "backdrop_path": "/aVMo2axHMp1Nl07C9RKGTXqYVv9.jpg",
+  "url": "https://www.themoviedb.org/movie/48350",
+  "studio_release": false
+ },
+ "zero a.d. the birth of christ|": {
   "title": "Zero A.D.: The Birth of Christ",
   "year": 2026,
   "overview": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
