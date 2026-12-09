@@ -18081,5 +18081,139 @@
   "backdrop_path": "/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
   "url": "https://www.themoviedb.org/movie/1408207",
   "studio_release": false
+ },
+ "alien|": {
+  "title": "Alien",
+  "year": 1979,
+  "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+  "runtime": 117,
+  "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+  "backdrop_path": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+  "url": "https://www.themoviedb.org/movie/348",
+  "studio_release": false
+ },
+ "extreme prejudice|": {
+  "title": "Extreme Prejudice",
+  "year": 1987,
+  "overview": "Lean, mean Texas Ranger Jack Benteen locks horns with a former friend, Cash Bailey, now a ruthless drug kingpin. Though they're on opposite sides of the law, they share a love interest in the sensual Sarita. When a crew of rogue soldiers descends upon the border town for an off-the-books mission, all roads lead to a bloody, to-the-death showdown, as loyalties shift and the lines between good and evil are blurred.",
+  "runtime": 105,
+  "poster_path": "/fqN3duCLrjcsF8dfiP1XCCtlWZC.jpg",
+  "backdrop_path": "/l48O8fatTpS1nccR2MtJnh4EqRb.jpg",
+  "url": "https://www.themoviedb.org/movie/20287",
+  "studio_release": false
+ },
+ "gozu|": {
+  "title": "Gozu",
+  "year": 2003,
+  "overview": "Minami mistakenly kills a gangster associate of his named Brother. Almost as soon as the murder takes place, the body of the deceased man is gone, prompting Minami to conduct a search. While looking, he finds a mysterious isolated hotel where he decides to take a rest. Not only are the front desk clerks a bit strange, but even the ambiance feels unusual. Minami soon realizes he may have gotten more than he bargained for.",
+  "runtime": 130,
+  "poster_path": "/mo5L0XzMYmLhdsvgA40qlYiHhAF.jpg",
+  "backdrop_path": "/wrV17pXZjFnnUtdGYZaz9q7mslR.jpg",
+  "url": "https://www.themoviedb.org/movie/12487",
+  "studio_release": false
+ },
+ "hard times|": {
+  "title": "Hard Times",
+  "year": 1975,
+  "overview": "In the depression, Chaney, a strong silent streetfighter, joins with Speed, a promoter of no-holds-barred street boxing bouts. They go to New Orleans where Speed borrows money to set up fights for Chaney, but Speed gambles away any winnings.",
+  "runtime": 93,
+  "poster_path": "/yWIh8cMGd9XubkdhJB2TJ7buGy3.jpg",
+  "backdrop_path": "/cjA8bxjXcw3I63DlO3qa6uFwrH4.jpg",
+  "url": "https://www.themoviedb.org/movie/22094",
+  "studio_release": true
+ },
+ "johnny handsome|": {
+  "title": "Johnny Handsome",
+  "year": 1989,
+  "overview": "A career criminal who has been deformed since birth is given a new face by a kindly doctor and paroled from prison. It appears that he has gone straight, but he is really planning his revenge on the man who killed his mentor and sent him to prison.",
+  "runtime": 94,
+  "poster_path": "/hHilmOkEJzsDHsXBoY8fWiMuDqo.jpg",
+  "backdrop_path": "/lrYxokCEeuyDdAyp7wV9xNGLK9.jpg",
+  "url": "https://www.themoviedb.org/movie/505",
+  "studio_release": false
+ },
+ "red heat|": {
+  "title": "Red Heat",
+  "year": 1988,
+  "overview": "A tough Russian policeman is forced to partner up with a cocky Chicago police detective when he is sent to Chicago to apprehend a Georgian drug lord who killed his partner and fled the country.",
+  "runtime": 104,
+  "poster_path": "/AoJTHXmO01EZgT0p1YTsGBEQxLj.jpg",
+  "backdrop_path": "/ziva4O2Zcur37MPkvwyKTVWEgrO.jpg",
+  "url": "https://www.themoviedb.org/movie/9604",
+  "studio_release": false
+ },
+ "southern comfort|": {
+  "title": "Southern Comfort",
+  "year": 1981,
+  "overview": "A squad of National Guards on an isolated weekend exercise in the Louisiana swamp must fight for their lives when they anger local Cajuns by stealing their canoes. Without live ammunition and in a strange country, their experience begins to mirror the Vietnam experience.",
+  "runtime": 106,
+  "poster_path": "/nBPOcxiqc0PsG7Hz58JxSUN5BF0.jpg",
+  "backdrop_path": "/1pXco8EiCGtYyBZuNSQIu6980lf.jpg",
+  "url": "https://www.themoviedb.org/movie/12528",
+  "studio_release": false
+ },
+ "streets of fire|": {
+  "title": "Streets of Fire",
+  "year": 1984,
+  "overview": "Raven Shaddock and his gang of merciless biker friends kidnap rock singer Ellen Aim. Ellen's former lover, soldier-for-hire Tom Cody, happens to be passing through town on a visit. In an attempt to save his star act, Ellen's manager hires Tom to rescue her. Along with a former soldier, they battle through dangerous cityscapes, determined to get Ellen back.",
+  "runtime": 93,
+  "poster_path": "/tmYHBKCZkbmiUfhfOQKgfh0jvXK.jpg",
+  "backdrop_path": "/7rE6SyTySkcpnHSuBMkOOTivOxg.jpg",
+  "url": "https://www.themoviedb.org/movie/14746",
+  "studio_release": true
+ },
+ "tales from the crypt marathon|": {
+  "miss": true,
+  "checked": "2026-12-09"
+ },
+ "the driver|": {
+  "title": "The Driver",
+  "year": 1978,
+  "overview": "The Driver specializes in driving getaway cars for robberies. His exceptional talent has prevented him from being caught yet. After another successful flight from the police a self-assured detective makes it his primary goal to catch the Driver. He promises pardons to a gang if they help to convict him in a set-up robbery. The Driver seeks help from The Player to mislead the detective.",
+  "runtime": 91,
+  "poster_path": "/zSpk2OH4MCgLGB06XDv4YUfBTv6.jpg",
+  "backdrop_path": "/zpEaWvV60jjg58DUx812JItoqfW.jpg",
+  "url": "https://www.themoviedb.org/movie/2153",
+  "studio_release": false
+ },
+ "the getaway|1972": {
+  "title": "The Getaway",
+  "year": 1972,
+  "overview": "A recently released ex-convict and his loyal wife go on the run after a heist goes wrong.",
+  "runtime": 123,
+  "poster_path": "/8SvnGUJsr16zUJ2CN7ONX1ZWtZ8.jpg",
+  "backdrop_path": "/3zoxrDh1XDr83M1gfb2YII7iUui.jpg",
+  "url": "https://www.themoviedb.org/movie/5916",
+  "studio_release": false
+ },
+ "the long riders|": {
+  "title": "The Long Riders",
+  "year": 1980,
+  "overview": "The origins, exploits and the ultimate fate of the James gang is told in a sympathetic portrayal of the bank robbers made up of brothers who begin their legendary bank raids because of revenge.",
+  "runtime": 100,
+  "poster_path": "/1Dk9dieSkZeiEVarZFsPJdF9Qel.jpg",
+  "backdrop_path": "/hFidONuvMRoWdpgsysBRknXU74J.jpg",
+  "url": "https://www.themoviedb.org/movie/14729",
+  "studio_release": false
+ },
+ "the warriors|": {
+  "title": "The Warriors",
+  "year": 1979,
+  "overview": "Prominent gang leader Cyrus calls a meeting of New York's gangs to set aside their turf wars and take over the city. At the meeting, a rival leader kills Cyrus, but a Coney Island gang called the Warriors is wrongly blamed for Cyrus' death. Before you know it, the cops and every gangbanger in town is hot on the Warriors' trail.",
+  "runtime": 94,
+  "poster_path": "/d6YZpBq4BhQr1K985J3CuL1cA8J.jpg",
+  "backdrop_path": "/7GDAldgmycOxNfEcycEX9IvVvIk.jpg",
+  "url": "https://www.themoviedb.org/movie/11474",
+  "studio_release": true
+ },
+ "trespass|1992": {
+  "title": "Trespass",
+  "year": 1992,
+  "overview": "Two Arkansas firemen, Vince and Don, get hold of a map that leads to a cache of stolen gold in an abandoned factory in East St. Louis. What they don't know is that the factory is on the turf of a local gang, who come by to execute one of their enemies. Vince sees the shooting, the gang spots Vince, and extended mayhem ensues. As Vince and Don try to escape, gang leader King James argues with his subordinate Savon about how to get rid of the trespassers.",
+  "runtime": 101,
+  "poster_path": "/GSeicpK571uoM2ZCRb1YyW2YMG.jpg",
+  "backdrop_path": "/9eYY8elmuv69MOVTeZFPibeJELO.jpg",
+  "url": "https://www.themoviedb.org/movie/22004",
+  "studio_release": true
  }
 }
