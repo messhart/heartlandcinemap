@@ -14567,7 +14567,7 @@
  },
  "the desk set|1957": {
   "miss": true,
-  "checked": "2026-11-09"
+  "checked": "2026-12-10"
  },
  "to kill a mockingbird|1962": {
   "title": "To Kill a Mockingbird",
@@ -14599,7 +14599,7 @@
  },
  "the short films of yuri norstein|": {
   "miss": true,
-  "checked": "2026-11-09"
+  "checked": "2026-12-10"
  },
  "drinking and driving|2026": {
   "title": "Drinking and Driving",
@@ -18215,5 +18215,35 @@
   "backdrop_path": "/9eYY8elmuv69MOVTeZFPibeJELO.jpg",
   "url": "https://www.themoviedb.org/movie/22004",
   "studio_release": true
+ },
+ "48 hrs.|": {
+  "title": "48 Hrs.",
+  "year": 1982,
+  "overview": "A hard-nosed cop reluctantly teams up with a wise-cracking criminal temporarily paroled to him, in order to track down a killer.",
+  "runtime": 96,
+  "poster_path": "/rvvjXHzEDBIvIVDBHNOwHS7hVPu.jpg",
+  "backdrop_path": "/xQTSGz5dvIAYFssPWhD160AcR7Z.jpg",
+  "url": "https://www.themoviedb.org/movie/150",
+  "studio_release": true
+ },
+ "pumping iron|1977": {
+  "title": "Pumping Iron",
+  "year": 1977,
+  "overview": "Amateur and professional bodybuilders prepare for the 1975 Mr. Olympia and Mr. Universe contests as five-time champion Arnold Schwarzenegger defends his Mr. Olympia title against Serge Nubret and the shy young Lou Ferrigno.",
+  "runtime": 86,
+  "poster_path": "/x0zmAcHKzvfjd6nBwUF6T659JjT.jpg",
+  "backdrop_path": "/pqpOzayMENfhXNE9wzXdRGwUSho.jpg",
+  "url": "https://www.themoviedb.org/movie/5205",
+  "studio_release": false
+ },
+ "the devil queen|1974": {
+  "title": "The Devil Queen",
+  "year": 1974,
+  "overview": "Rio's criminal underworld is run by an unexpected boss: a femme Queen with a taste for power and violence. But heavy lies the crown: what Queen can trust her subjects, however fabulous? When she sets up a stoolie to take the fall for her boy, a plot against Her Majesty arises!",
+  "runtime": 100,
+  "poster_path": "/fpF8Nak1E8rkKvOEbE5OexXj3X0.jpg",
+  "backdrop_path": "/r8hrSaIC5bus777pHvEPxyFeBBo.jpg",
+  "url": "https://www.themoviedb.org/movie/259881",
+  "studio_release": false
  }
 }
