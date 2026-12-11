@@ -18245,5 +18245,133 @@
   "backdrop_path": "/r8hrSaIC5bus777pHvEPxyFeBBo.jpg",
   "url": "https://www.themoviedb.org/movie/259881",
   "studio_release": false
+ },
+ "amélie|": {
+  "title": "Amélie",
+  "year": 2001,
+  "overview": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
+  "runtime": 122,
+  "poster_path": "/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+  "backdrop_path": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+  "url": "https://www.themoviedb.org/movie/194",
+  "studio_release": false
+ },
+ "cyborg|1989": {
+  "title": "Cyborg",
+  "year": 1989,
+  "overview": "A martial artist hunts a killer in a plague-infested urban dump of the future.",
+  "runtime": 86,
+  "poster_path": "/nOspcG8HP6KPdMvzezavRbzYCEw.jpg",
+  "backdrop_path": "/lUHhwf9VRcdnP5gQjnqa337L33M.jpg",
+  "url": "https://www.themoviedb.org/movie/10134",
+  "studio_release": false
+ },
+ "guns|1990": {
+  "title": "Guns",
+  "year": 1990,
+  "overview": "A South American gunrunner uses an island in Hawaii as his base of operations. A squad of beautiful government agents is sent to put him out of business.",
+  "runtime": 96,
+  "poster_path": "/eF7FycBB2UKhBtzFfkjsSu9cPaN.jpg",
+  "backdrop_path": "/9B4K7jdC6mpBzdcW8hM4ickGEh5.jpg",
+  "url": "https://www.themoviedb.org/movie/46360",
+  "studio_release": false
+ },
+ "noroi: the curse|": {
+  "title": "Noroi: The Curse",
+  "year": 2005,
+  "overview": "A documentary filmmaker explores seemingly unrelated paranormal incidents connected by the legend of an ancient demon.",
+  "runtime": 115,
+  "poster_path": "/vA7uZSMx8VL6LIuNFPnymwkRPBV.jpg",
+  "backdrop_path": "/9gF8o7nNCWtzYiiAkvPNGw4yxsg.jpg",
+  "url": "https://www.themoviedb.org/movie/21506",
+  "studio_release": false
+ },
+ "pee-wee's big adventure|1985": {
+  "title": "Pee-wee's Big Adventure",
+  "year": 1985,
+  "overview": "The eccentric and childish Pee-wee Herman embarks on a big adventure when his beloved bicycle is stolen. Armed with information from a fortune-teller and a relentless obsession with his prized possession, Pee-wee encounters a host of odd characters and bizarre situations as he treks across the country to recover his bike.",
+  "runtime": 91,
+  "poster_path": "/414IUXc54mrhX88ZUQiRDLXn01i.jpg",
+  "backdrop_path": "/8qob0r37GT8YV3lA7pIfcnp0FBQ.jpg",
+  "url": "https://www.themoviedb.org/movie/5683",
+  "studio_release": true
+ },
+ "rocco and his brothers|1960": {
+  "title": "Rocco and His Brothers",
+  "year": 1960,
+  "overview": "When a impoverished widow’s family moves to the big city, two of her five sons become romantic rivals with deadly results.",
+  "runtime": 178,
+  "poster_path": "/pngL8AraChIDOiWnKF2o3S9kJzJ.jpg",
+  "backdrop_path": "/26LKQHOk5v7XjUFxm4Pv05nYgln.jpg",
+  "url": "https://www.themoviedb.org/movie/8422",
+  "studio_release": false
+ },
+ "samurai rebellion|1967": {
+  "title": "Samurai Rebellion",
+  "year": 1967,
+  "overview": "The mother of a feudal lord's only heir is kidnapped by the lord. Her husband and his samurai father must decide whether to accept the unjust decision, or risk death to rescue her.",
+  "runtime": 121,
+  "poster_path": "/bKySGFUTgsZyn5i7s5htMVy4Xd2.jpg",
+  "backdrop_path": "/eE6ysigsKowJfJHgoaSR4GOYJw6.jpg",
+  "url": "https://www.themoviedb.org/movie/27031",
+  "studio_release": false
+ },
+ "selena|": {
+  "title": "Selena",
+  "year": 1997,
+  "overview": "In this biographical drama, Selena Quintanilla is born into a musical Mexican-American family in Texas. Her father, Abraham, realizes that his young daughter is talented and begins performing with her at small venues. She finds success and falls for her guitarist, Chris Perez, who draws the ire of her father. Seeking mainstream stardom, Selena begins recording an English-language album which, tragically, she would never complete.",
+  "runtime": 127,
+  "poster_path": "/j8xX3yBAFOayfSaImgLZPnAcdWz.jpg",
+  "backdrop_path": "/kcBlY5FasH8ti150aYExULw53ui.jpg",
+  "url": "https://www.themoviedb.org/movie/16052",
+  "studio_release": true
+ },
+ "small town gay bar + continental|2006": {
+  "miss": true,
+  "checked": "2026-12-11"
+ },
+ "spring in a small town|1948": {
+  "title": "Spring in a Small Town",
+  "year": 1948,
+  "overview": "A married couple living in a desolate small town in post-WWII China are paid a surprise visit by an old friend of the husband's.",
+  "runtime": 94,
+  "poster_path": "/kRiHwa1p7FDkPBxjjFNMY8pjc1f.jpg",
+  "backdrop_path": "/cr5fnofjFTKoUwgbyHzeZdkYMz4.jpg",
+  "url": "https://www.themoviedb.org/movie/21058",
+  "studio_release": false
+ },
+ "the misanthrope|2026": {
+  "miss": true,
+  "checked": "2026-12-11"
+ },
+ "the philadelphia story|1940": {
+  "title": "The Philadelphia Story",
+  "year": 1940,
+  "overview": "When a rich woman's ex-husband and a tabloid-type reporter turn up just before her planned remarriage, she begins to learn the truth about herself.",
+  "runtime": 113,
+  "poster_path": "/dKUubjvxO78XDts6VP1Ggcp4R9O.jpg",
+  "backdrop_path": "/xQcZeezcuaQ59yLJn6pBTRhOqFG.jpg",
+  "url": "https://www.themoviedb.org/movie/981",
+  "studio_release": true
+ },
+ "the red shoes|1948": {
+  "title": "The Red Shoes",
+  "year": 1948,
+  "overview": "A fledgling ballerina falls in love with a brilliant composer, but the jealous head of the ballet company plots to drive them apart.",
+  "runtime": 133,
+  "poster_path": "/vPvpBWFWDvEXuQBkoYgA6A89GVp.jpg",
+  "backdrop_path": "/Aa1jUhkenqspgGQlqbsXFax6iW.jpg",
+  "url": "https://www.themoviedb.org/movie/19542",
+  "studio_release": false
+ },
+ "the sword of doom|1966": {
+  "title": "The Sword of Doom",
+  "year": 1966,
+  "overview": "Ryunosuke, a gifted swordsman plying his trade during the turbulent final days of Shogunate rule, has no moral code and kills without remorse. It’s a way of life that leads to madness.",
+  "runtime": 122,
+  "poster_path": "/yjHbIihqpuAXlZVoPbWdqaukllB.jpg",
+  "backdrop_path": "/4qEw9OXqagoJDW0vpzLL5Fe1Mt0.jpg",
+  "url": "https://www.themoviedb.org/movie/19884",
+  "studio_release": false
  }
 }
