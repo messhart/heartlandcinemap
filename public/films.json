@@ -18409,5 +18409,35 @@
  "cameron winter at carnegie hall presented in 35mm|": {
   "miss": true,
   "checked": "2026-12-12"
+ },
+ "dog of god|": {
+  "title": "Dog of God",
+  "year": 2025,
+  "overview": "In a 17th century Swedish Livonian village, constant rain and drunkenness prevail. When a stolen relic sparks witchcraft accusations, an 80-year-old self-proclaimed werewolf named the Dog of God arrives with a mysterious gift: The Devil’s Balls.",
+  "runtime": 95,
+  "poster_path": "/pBL4KrMAFk8iKo5T2yXvLMEe3ag.jpg",
+  "backdrop_path": "/9xIRKwWE3LKx8syUKL742B1qsem.jpg",
+  "url": "https://www.themoviedb.org/movie/1282280",
+  "studio_release": false
+ },
+ "fiddler on the roof|1971": {
+  "title": "Fiddler on the Roof",
+  "year": 1971,
+  "overview": "In a pre-revolutionary Russia, a poor Jewish milkman struggles with the challenges of a changing world as his daughters fall in love and antisemitism grows.",
+  "runtime": 181,
+  "poster_path": "/qXIv5P7hUroBgn5lLkRcXYe7W4n.jpg",
+  "backdrop_path": "/n1pItGYLcgAh7c0ewjWeXKTjXFT.jpg",
+  "url": "https://www.themoviedb.org/movie/14811",
+  "studio_release": false
+ },
+ "killer's kiss|1955": {
+  "title": "Killer's Kiss",
+  "year": 1955,
+  "overview": "Davey Gordon, a New York City boxer at the end of his career, falls for dancer Gloria Price. However, their budding relationship is interrupted by Gloria's violent boss, Vincent Rapallo, who has eyes for Gloria. The two decide to skip town, but before they can, Vincent and his thugs abduct Gloria, and Davey is forced to search for her among the most squalid corners of the city, with his enemy hiding in the shadows.",
+  "runtime": 68,
+  "poster_path": "/tS5jUpIGmvJV7BSHMjYN62TsXNs.jpg",
+  "backdrop_path": "/ydPQhVoCqm0iOcBFpbjrMoVduCg.jpg",
+  "url": "https://www.themoviedb.org/movie/10056",
+  "studio_release": false
  }
 }
