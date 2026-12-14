@@ -18439,5 +18439,55 @@
   "backdrop_path": "/ydPQhVoCqm0iOcBFpbjrMoVduCg.jpg",
   "url": "https://www.themoviedb.org/movie/10056",
   "studio_release": false
+ },
+ "l’innocente – 50th anniversary|1976": {
+  "title": "The Innocent",
+  "year": 1976,
+  "overview": "Tullio Hermil is a chauvinist aristocrat who flaunts his mistress to his wife, but when he believes she has been unfaithful he becomes enamored of her again.",
+  "runtime": 130,
+  "poster_path": "/90WVQLoRRW0n4GObgtlYcr9xRp0.jpg",
+  "backdrop_path": "/j1R4wGpgfgY219Z7cDDZQJOM6TI.jpg",
+  "url": "https://www.themoviedb.org/movie/4286",
+  "studio_release": false
+ },
+ "the jungle book|1967": {
+  "title": "The Jungle Book",
+  "year": 1967,
+  "overview": "The boy Mowgli makes his way to the man-village with Bagheera, the wise panther. Along the way he meets jazzy King Louie, the hypnotic snake Kaa and the lovable, happy-go-lucky bear Baloo, who teaches Mowgli \"The Bare Necessities\" of life and the true meaning of friendship.",
+  "runtime": 78,
+  "poster_path": "/yN1kuupnPTLUprgfvC5WapgrxG4.jpg",
+  "backdrop_path": "/3sbmRuIpYEH5dMvec4z4JxKQHoj.jpg",
+  "url": "https://www.themoviedb.org/movie/9325",
+  "studio_release": false
+ },
+ "the pink panther|1963": {
+  "title": "The Pink Panther",
+  "year": 1963,
+  "overview": "The trademark of The Phantom, a renowned jewel thief, is a glove left at the scene of the crime. Inspector Clouseau, an expert on The Phantom's exploits, feels sure that he knows where The Phantom will strike next and leaves Paris for the Tyrolean Alps, where the famous Lugashi jewel 'The Pink Panther' is going to be. However, he does not know who The Phantom really is, or for that matter who anyone else really is...",
+  "runtime": 115,
+  "poster_path": "/azIoCxiH9wIPCCGnqaDW8DJwCLl.jpg",
+  "backdrop_path": "/eVHH8peqVMN9VcEZvn9yTG6SDed.jpg",
+  "url": "https://www.themoviedb.org/movie/936",
+  "studio_release": false
+ },
+ "the shining (35mm)|1980": {
+  "title": "The Shining",
+  "year": 1980,
+  "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+  "runtime": 144,
+  "poster_path": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+  "backdrop_path": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+  "url": "https://www.themoviedb.org/movie/694",
+  "studio_release": true
+ },
+ "zulu|1964": {
+  "title": "Zulu",
+  "year": 1964,
+  "overview": "In 1879, during the Anglo-Zulu War, man-of-the-people Lt. Chard and snooty Lt. Bromhead are in charge of defending the isolated and vastly outnumbered Natal outpost of Rorke's Drift from tribal hordes.",
+  "runtime": 138,
+  "poster_path": "/9V7tl1kIb67ZPRRNlUdy3JvqEiA.jpg",
+  "backdrop_path": "/41ZWAGMttCr74dq7sAeh44QSJTQ.jpg",
+  "url": "https://www.themoviedb.org/movie/14433",
+  "studio_release": false
  }
 }
