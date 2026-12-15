@@ -11725,8 +11725,15 @@
   "url": "https://www.themoviedb.org/movie/1304530"
  },
  "tender loving care|": {
-  "miss": true,
-  "checked": "2026-12-03"
+  "title": "Tender Loving Care",
+  "year": 2026,
+  "overview": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
+  "runtime": 108,
+  "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+  "backdrop_path": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+  "url": "https://www.themoviedb.org/movie/1370191",
+  "studio_release": false,
+  "via": "tender loving care|2026"
  },
  "the beloved|": {
   "miss": true,
@@ -18644,6 +18651,150 @@
   "poster_path": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
   "backdrop_path": "/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
   "url": "https://www.themoviedb.org/movie/891621",
+  "studio_release": false
+ },
+ "alfie|1966": {
+  "title": "Alfie",
+  "year": 1966,
+  "overview": "A young man leads a promiscuous lifestyle until several life reversals make him rethink his purposes and goals in life.",
+  "runtime": 114,
+  "poster_path": "/tPUqgfGMkZazRZ1UO41j2Fiib5C.jpg",
+  "backdrop_path": "/7zge4CKItulYjbdxNPUpk6OKX2.jpg",
+  "url": "https://www.themoviedb.org/movie/15598",
+  "studio_release": false
+ },
+ "artificial|": {
+  "miss": true,
+  "checked": "2026-12-15"
+ },
+ "castration movie chapter iii. junior ghosts–premorphic drift; a fragmentary passage|": {
+  "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+  "year": 2026,
+  "overview": "Izzy does everything in her power to stop her partner from transitioning.",
+  "runtime": 127,
+  "poster_path": "/yrtTSMW3qP84MEMQiYI8GJkTOAE.jpg",
+  "backdrop_path": "/3n1YILG3Dlz8RkwrpntCfHDvHwM.jpg",
+  "url": "https://www.themoviedb.org/movie/1636410",
+  "studio_release": false
+ },
+ "castration movie ⅗ year of the hyaena|": {
+  "title": "Castration Movie ⅗ Year of the Hyaena",
+  "year": 2026,
+  "overview": "Michaela tries to be a good person.",
+  "runtime": 311,
+  "poster_path": "/eK37SoEOj1P2RRSBifoHPueUcuh.jpg",
+  "backdrop_path": "/pvXrADDDY0kGzLHdVKmHWwkLOUD.jpg",
+  "url": "https://www.themoviedb.org/movie/1528721",
+  "studio_release": false
+ },
+ "dreams are colder than death|2013": {
+  "title": "Dreams Are Colder Than Death",
+  "year": 2014,
+  "overview": "Fifty years after Martin Luther King delivered his “I Have a Dream” speech, a collective of African American filmmakers, artists, and intellectuals reflect on the goals and ambitions of the civil rights movement and where things stand today.",
+  "runtime": 53,
+  "poster_path": "/iNKf5warA1McvKLXqbSx4GSlfqC.jpg",
+  "backdrop_path": "/ojoqi1EC6LO2SDF1vNJ64cKRUT1.jpg",
+  "url": "https://www.themoviedb.org/movie/285258",
+  "studio_release": false
+ },
+ "gattaca|": {
+  "title": "Gattaca",
+  "year": 1997,
+  "overview": "Vincent is an all-too-human man who dares to defy a system obsessed with genetic perfection. He is an \"In-Valid\" who assumes the identity of a member of the genetic elite to pursue his goal of traveling into space with the Gattaca Aerospace Corporation.",
+  "runtime": 107,
+  "poster_path": "/eSKr5Fl1MEC7zpAXaLWBWSBjgJq.jpg",
+  "backdrop_path": "/hPsCR1ny6GnctJkWqeJwihTDD7T.jpg",
+  "url": "https://www.themoviedb.org/movie/782",
+  "studio_release": true
+ },
+ "harriet the spy|1996": {
+  "title": "Harriet the Spy",
+  "year": 1996,
+  "overview": "Harriet may only be in the sixth grade, but she's already found her calling: to be a spy. In a private journal she takes everywhere, Harriet records suspicious activity and keeps a running list of observations on virtually everyone she knows. It seems harmless enough until, one day, someone finds the journal and exposes Harriet's critical thoughts about her classmates. Suddenly, even her best friends are against her, and Harriet resolves to take revenge.",
+  "runtime": 101,
+  "poster_path": "/spTUUMgIVm4gOdWL35IoYWEuZQl.jpg",
+  "backdrop_path": "/cTDoeA4zEJMP0it4VYe0ACFaJ4N.jpg",
+  "url": "https://www.themoviedb.org/movie/38223",
+  "studio_release": true
+ },
+ "henry fool|": {
+  "title": "Henry Fool",
+  "year": 1998,
+  "overview": "An egocentric bum transforms the lives of a shy New Jersey garbageman and his sister.",
+  "runtime": 137,
+  "poster_path": "/1Uun13GJi5U0gs303e7BnER6SpG.jpg",
+  "backdrop_path": "/bP1ry1gWi9BOIVpbgvkqgOYppTA.jpg",
+  "url": "https://www.themoviedb.org/movie/37410",
+  "studio_release": false
+ },
+ "invasion of the body snatchers|1978": {
+  "title": "Invasion of the Body Snatchers",
+  "year": 1978,
+  "overview": "The residents of San Francisco are becoming drone-like shadows of their former selves, and as the phenomenon spreads, two Department of Health workers uncover the horrifying truth.",
+  "runtime": 116,
+  "poster_path": "/dIjwNLwbs3ySlBNmNf6EE0cFIY8.jpg",
+  "backdrop_path": "/lyHnFsWafILUlizalpCSikJT7Ui.jpg",
+  "url": "https://www.themoviedb.org/movie/11850",
+  "studio_release": false
+ },
+ "just mercy|": {
+  "title": "Just Mercy",
+  "year": 2019,
+  "overview": "The powerful true story of Harvard-educated lawyer Bryan Stevenson, who goes to Alabama to defend the disenfranchised and wrongly condemned — including Walter McMillian, a man sentenced to death despite evidence proving his innocence. Bryan fights tirelessly for Walter with the system stacked against them.",
+  "runtime": 137,
+  "poster_path": "/2bDZl3PzFLFWe4gaFUQnnaslqT3.jpg",
+  "backdrop_path": "/wfabrzHzfYTdCj3iSCY7OEQbND0.jpg",
+  "url": "https://www.themoviedb.org/movie/522212",
+  "studio_release": true
+ },
+ "movie party: clue|": {
+  "title": "Clue",
+  "year": 1985,
+  "overview": "Clue finds six colorful dinner guests gathered at the mansion of their host, Mr. Boddy -- who turns up dead after his secret is exposed: He was blackmailing all of them. With the killer among them, the guests and Boddy's chatty butler must suss out the culprit before the body count rises.",
+  "runtime": 94,
+  "poster_path": "/aRxbYOYHS8T73nzR8hsLousoplR.jpg",
+  "backdrop_path": "/rsclb1vtH6IkxmVBuCC37biEBT.jpg",
+  "url": "https://www.themoviedb.org/movie/15196",
+  "studio_release": true
+ },
+ "tender loving care|2026": {
+  "title": "Tender Loving Care",
+  "year": 2026,
+  "overview": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis.",
+  "runtime": 108,
+  "poster_path": "/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+  "backdrop_path": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+  "url": "https://www.themoviedb.org/movie/1370191",
+  "studio_release": false
+ },
+ "the last of the mohicans (35mm)|1992": {
+  "title": "The Last of the Mohicans",
+  "year": 1992,
+  "overview": "In war-torn colonial America, in the midst of a bloody battle between British, the French and Native American allies, the aristocratic daughter of a British Colonel and her party are captured by a group of Huron warriors. Fortunately, a group of three Mohican trappers comes to their rescue.",
+  "runtime": 112,
+  "poster_path": "/qzJMPWRtZveBkxXOv3ucWhoJuyj.jpg",
+  "backdrop_path": "/mhpDSuNyHPMsccI7zISEaskTgOQ.jpg",
+  "url": "https://www.themoviedb.org/movie/9361",
+  "studio_release": false
+ },
+ "tutu|2026": {
+  "title": "Tutu",
+  "year": 2026,
+  "overview": "Through never-before-seen archival footage and first-hand accounts of those who knew him best, the film traces Archbishop Desmond Tutu’s rise as the voice of the oppressed, guided by faith, hope and an understanding of the power of forgiveness.",
+  "runtime": 101,
+  "poster_path": "/tAKSVQcntHHEpwoE1hsmuQxelQe.jpg",
+  "backdrop_path": "/m3fuB1xdVG6mhRjAABJhHxyD1NP.jpg",
+  "url": "https://www.themoviedb.org/movie/1616135",
+  "studio_release": false
+ },
+ "waves|2019": {
+  "title": "Waves",
+  "year": 2019,
+  "overview": "A controlling father’s attempts to ensure that his two children succeed in high school backfire after his son experiences a career-ending sports injury. Their familial bonds are eventually placed under severe strain by an unexpected tragedy.",
+  "runtime": 136,
+  "poster_path": "/3xbjL0z8iH8e8L3USyeKGQrBfuZ.jpg",
+  "backdrop_path": "/jQ06O9JAFN0VfDS4ezE09pfoj2h.jpg",
+  "url": "https://www.themoviedb.org/movie/533444",
   "studio_release": false
  }
 }
