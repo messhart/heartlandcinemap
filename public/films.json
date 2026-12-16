@@ -14920,7 +14920,7 @@
  },
  "it’s a wonderful life 80th anniversary!|1946": {
   "miss": true,
-  "checked": "2026-11-15"
+  "checked": "2026-12-16"
  },
  "krampus|2015": {
   "title": "Krampus",
@@ -18795,6 +18795,146 @@
   "poster_path": "/3xbjL0z8iH8e8L3USyeKGQrBfuZ.jpg",
   "backdrop_path": "/jQ06O9JAFN0VfDS4ezE09pfoj2h.jpg",
   "url": "https://www.themoviedb.org/movie/533444",
+  "studio_release": false
+ },
+ "anna karenina|2012": {
+  "title": "Anna Karenina",
+  "year": 2012,
+  "overview": "In Imperial Russia, Anna, wife of the officer Karenin, goes to Moscow to visit her brother. On the way, she meets charming cavalry officer Vronsky, to whom she's immediately attracted. But in St. Petersburg’s high society, a relationship like this could destroy a woman’s reputation.",
+  "runtime": 129,
+  "poster_path": "/b9mvt1kKqDuveD1AJuGSkBEuagU.jpg",
+  "backdrop_path": "/8gJiN2chb3JY2K0gjE5M2Mwi8ZG.jpg",
+  "url": "https://www.themoviedb.org/movie/96724",
+  "studio_release": false
+ },
+ "bad channels shorts program|": {
+  "miss": true,
+  "checked": "2026-12-16"
+ },
+ "being john malkovich|": {
+  "title": "Being John Malkovich",
+  "year": 1999,
+  "overview": "One day at work, unsuccessful puppeteer Craig finds a portal into the head of actor John Malkovich. The portal soon becomes a passion for anybody who enters its mad and controlling world of overtaking another human body.",
+  "runtime": 113,
+  "poster_path": "/31FGQu3OnwdmS4COquENe0vMZc0.jpg",
+  "backdrop_path": "/1Nyjb7aeRKynWgmOl8he5ZcvWLm.jpg",
+  "url": "https://www.themoviedb.org/movie/492",
+  "studio_release": false
+ },
+ "boys go to jupiter|2024": {
+  "title": "Boys Go to Jupiter",
+  "year": 2025,
+  "overview": "A teenager in suburban Florida desperately hustles to make $5,000 in this dreamy and surreal animated coming-of-age story.",
+  "runtime": 87,
+  "poster_path": "/3dTnNYq0TZYkTLqRXgHz3OBxcFA.jpg",
+  "backdrop_path": "/re3E4engyt0RqXT188NLBzHPZwO.jpg",
+  "url": "https://www.themoviedb.org/movie/1235137",
+  "studio_release": false
+ },
+ "chicago|": {
+  "title": "Chicago",
+  "year": 2002,
+  "overview": "Murderesses Velma Kelly and Roxie Hart find themselves on death row together and fight for the fame that will keep them from the gallows in 1920s Chicago.",
+  "runtime": 113,
+  "poster_path": "/3ED8cWCXY9zkx77Sd0N5qMbsdDP.jpg",
+  "backdrop_path": "/urzdsMoUGkyu033YV3IP1i8dl5k.jpg",
+  "url": "https://www.themoviedb.org/movie/1574",
+  "studio_release": false
+ },
+ "eve's bayou|": {
+  "title": "Eve's Bayou",
+  "year": 1997,
+  "overview": "Summer heats up in rural Louisiana beside Eve’s Bayou, 1962, as the Batiste family tries to survive the secrets they’ve kept and the betrayals they’ve endured.",
+  "runtime": 108,
+  "poster_path": "/33yTPcGSv7eo3FVlb7XKACHl1M8.jpg",
+  "backdrop_path": "/dzoLlCiMhraAfCjQuudyVLcl8Le.jpg",
+  "url": "https://www.themoviedb.org/movie/45153",
+  "studio_release": false
+ },
+ "full moon rising: the charles band story|": {
+  "title": "Full Moon Rising: The Charles Band Story",
+  "year": 2027,
+  "overview": "A brand new feature documentary about the incredible life and career of prolific film producer and director Charles Band.",
+  "runtime": 97,
+  "poster_path": "/dVsbuaSjtUMzSrq8qz0g5Gvg5ns.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1560850",
+  "studio_release": false
+ },
+ "get carter|1971": {
+  "title": "Get Carter",
+  "year": 1971,
+  "overview": "Jack Carter is a small-time hood working in London. When word reaches him of his brother's death, he travels to Newcastle to attend the funeral. Refusing to accept the police report of suicide, Carter seeks out his brother’s friends and acquaintances to learn who murdered his sibling and why.",
+  "runtime": 112,
+  "poster_path": "/suvNK1hd7LnVhsumteyflDGlrgL.jpg",
+  "backdrop_path": "/irBqi30Y3F5oWc6hJFrWFKpNHof.jpg",
+  "url": "https://www.themoviedb.org/movie/1485",
+  "studio_release": false
+ },
+ "nirvanna the band the show s1e1-4|2017": {
+  "miss": true,
+  "checked": "2026-12-16"
+ },
+ "nirvanna the band the show s1e5-8|2017": {
+  "miss": true,
+  "checked": "2026-12-16"
+ },
+ "nirvanna the band the show s2e1-4|2017": {
+  "miss": true,
+  "checked": "2026-12-16"
+ },
+ "nirvanna the band the show s2e5-8|2017": {
+  "miss": true,
+  "checked": "2026-12-16"
+ },
+ "ong-bak: the thai warrior|": {
+  "title": "Ong-Bak",
+  "year": 2003,
+  "overview": "When the head of a statue sacred to a village is stolen, a young martial artist goes to the big city and finds himself taking on the underworld to retrieve it.",
+  "runtime": 105,
+  "poster_path": "/oagqAwp48dMPoCT94yDJUDOCVPi.jpg",
+  "backdrop_path": "/A7WpMBH6N1T0pPIEXsq9w4tu0oB.jpg",
+  "url": "https://www.themoviedb.org/movie/9316",
+  "studio_release": false
+ },
+ "the day he arrives|2011": {
+  "title": "The Day He Arrives",
+  "year": 2011,
+  "overview": "A film director who no longer makes films arrives in Seoul to meet a close friend. When the friend doesn't show up, he wanders the city aimlessly for three days, grabbing drinks and meeting women, with each day playing out like a version of the last.",
+  "runtime": 79,
+  "poster_path": "/nYgTNFSFKJMDQF4mq9vt3ieJ7eQ.jpg",
+  "backdrop_path": "/6KmUwyVzHTaq30Q3LWfNeFj2lcT.jpg",
+  "url": "https://www.themoviedb.org/movie/85525",
+  "studio_release": false
+ },
+ "the day she returns|": {
+  "title": "The Day She Returns",
+  "year": 2026,
+  "overview": "​Having stepped back from acting after marriage and a subsequent divorce, actress Bae Jeongsu returns to the profession with a role in an independent film. As the film’s release approaches, she takes part in a series of press interviews, only to discover later, when asked to revisit those moments in her acting class, that she cannot clearly recall what was said.",
+  "runtime": 85,
+  "poster_path": "/18Ba4BbB9AgDVBTAPw0DNXSJXTr.jpg",
+  "backdrop_path": "/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
+  "url": "https://www.themoviedb.org/movie/1498915",
+  "studio_release": false
+ },
+ "the drug in our pocket|": {
+  "title": "The Drug in Our Pocket",
+  "year": 2026,
+  "overview": "Examines how smartphones, designed to connect us, have radically reshaped childhood, adolescence and mental health. Through intimate conversations with young people, parents, and leading experts, the film reveals a generation that is thoughtful, articulate, and increasingly aware of how digital environments shape their attention, emotions, and sense of self.",
+  "runtime": 77,
+  "poster_path": "/a45Poc6tIFAmNTr4V2sC0jtBpOo.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1747260",
+  "studio_release": false
+ },
+ "the triplets of belleville|2003": {
+  "title": "The Triplets of Belleville",
+  "year": 2003,
+  "overview": "When her grandson is kidnapped during the Tour de France, Madame Souza and her beloved pooch Bruno team up with the Belleville Sisters—an aged song-and-dance team from the days of Fred Astaire—to rescue him.",
+  "runtime": 80,
+  "poster_path": "/enw6C4fDw88g0nOQgIJXjgH3NHi.jpg",
+  "backdrop_path": "/yciM9fhJ3er1eBXj4U32bjKb5R3.jpg",
+  "url": "https://www.themoviedb.org/movie/9662",
   "studio_release": false
  }
 }
