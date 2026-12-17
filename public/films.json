@@ -18970,5 +18970,19 @@
   "backdrop_path": "/2qYDyTf4tC6dWscniDHcnWd9hpS.jpg",
   "url": "https://www.themoviedb.org/movie/1620477",
   "studio_release": false
+ },
+ "loafers|": {
+  "miss": true,
+  "checked": "2026-12-17"
+ },
+ "pee-wee’s big adventure|1985": {
+  "title": "Pee-wee's Big Adventure",
+  "year": 1985,
+  "overview": "The eccentric and childish Pee-wee Herman embarks on a big adventure when his beloved bicycle is stolen. Armed with information from a fortune-teller and a relentless obsession with his prized possession, Pee-wee encounters a host of odd characters and bizarre situations as he treks across the country to recover his bike.",
+  "runtime": 91,
+  "poster_path": "/414IUXc54mrhX88ZUQiRDLXn01i.jpg",
+  "backdrop_path": "/8qob0r37GT8YV3lA7pIfcnp0FBQ.jpg",
+  "url": "https://www.themoviedb.org/movie/5683",
+  "studio_release": true
  }
 }
