@@ -18664,8 +18664,15 @@
   "studio_release": false
  },
  "artificial|": {
-  "miss": true,
-  "checked": "2026-12-15"
+  "title": "Artificial",
+  "year": 2026,
+  "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+  "runtime": 141,
+  "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+  "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+  "url": "https://www.themoviedb.org/movie/1492198",
+  "studio_release": false,
+  "via": "artificial|2026"
  },
  "castration movie chapter iii. junior ghosts–premorphic drift; a fragmentary passage|": {
   "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
@@ -18992,5 +18999,15 @@
  "the hedonist|": {
   "miss": true,
   "checked": "2026-12-17"
+ },
+ "artificial|2026": {
+  "title": "Artificial",
+  "year": 2026,
+  "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+  "runtime": 141,
+  "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+  "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+  "url": "https://www.themoviedb.org/movie/1492198",
+  "studio_release": false
  }
 }
