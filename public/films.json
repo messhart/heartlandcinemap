@@ -19009,5 +19009,25 @@
   "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
   "url": "https://www.themoviedb.org/movie/1492198",
   "studio_release": false
+ },
+ "rollercoaster|1977": {
+  "title": "Rollercoaster",
+  "year": 1977,
+  "overview": "A young terrorist kills and injures patrons of a Norfolk amusement park by placing homemade explosives on the track of one of its roller coasters. After staging a similar incident in Pittsburgh, he sends a tape to a meeting of major amusement park executives in Chicago, demanding $1 million to make him stop.",
+  "runtime": 119,
+  "poster_path": "/dy23SSGZDp3dftzhDvHXOEM6OaN.jpg",
+  "backdrop_path": "/pXUs9wl6jyTdarMLVcQ00pPhEPt.jpg",
+  "url": "https://www.themoviedb.org/movie/10670",
+  "studio_release": true
+ },
+ "woman on the run|1950": {
+  "title": "Woman on the Run",
+  "year": 1950,
+  "overview": "Frank Johnson, a sole witness to a gangland murder, goes into hiding and is trailed by Police Inspector Ferris, on the theory that Frank is trying to escape from possible retaliation. Frank's wife, Eleanor, suspects he is actually running away from their unsuccessful marriage. Aided by a newspaperman, Danny Leggett, Eleanor sets out to locate her husband. The killer is also looking for him, and keeps close tabs on Eleanor.",
+  "runtime": 77,
+  "poster_path": "/6wp0FpyQvYVphtUSvANiCarawop.jpg",
+  "backdrop_path": "/4vRFZeIcstzgRKLdhwxpbjD2ZHC.jpg",
+  "url": "https://www.themoviedb.org/movie/28663",
+  "studio_release": false
  }
 }
