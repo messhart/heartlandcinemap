@@ -15142,7 +15142,7 @@
  },
  "alien (director's cut)|1979": {
   "miss": true,
-  "checked": "2026-11-19"
+  "checked": "2026-12-20"
  },
  "batman returns|1992": {
   "title": "Batman Returns",
@@ -19039,5 +19039,15 @@
   "backdrop_path": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
   "url": "https://www.themoviedb.org/movie/1370191",
   "studio_release": false
+ },
+ "boogie nights (30th anniversary)|1997": {
+  "title": "Boogie Nights",
+  "year": 1997,
+  "overview": "In 1977, an idealistic porn producer and his promising protege try to catch up with the end of an era before their never-ending party collides with cold, hard reality.",
+  "runtime": 156,
+  "poster_path": "/wnE24UPCPQsQnbBOu4zVE2qaDNm.jpg",
+  "backdrop_path": "/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg",
+  "url": "https://www.themoviedb.org/movie/4995",
+  "studio_release": true
  }
 }
