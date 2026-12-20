@@ -19049,5 +19049,25 @@
   "backdrop_path": "/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg",
   "url": "https://www.themoviedb.org/movie/4995",
   "studio_release": true
+ },
+ "mary and max|2009": {
+  "title": "Mary and Max",
+  "year": 2009,
+  "overview": "A tale of friendship between two unlikely pen pals: Mary, a lonely, eight-year-old girl living in the suburbs of Melbourne, and Max, a forty-four-year old, severely obese man living in New York.",
+  "runtime": 92,
+  "poster_path": "/ebmsM382m9IClLUzKYY2U5biFwM.jpg",
+  "backdrop_path": "/8UxYHvKBNFnoyfHjgjMwzj4zOuy.jpg",
+  "url": "https://www.themoviedb.org/movie/24238",
+  "studio_release": false
+ },
+ "the killing|1956": {
+  "title": "The Killing",
+  "year": 1956,
+  "overview": "Career criminal Johnny Clay recruits a sharpshooter, a crooked police officer, a bartender and a betting teller named George, among others, for one last job before he goes straight and gets married. But when George tells his restless wife about the scheme to steal millions from the racetrack where he works, she hatches a plot of her own.",
+  "runtime": 85,
+  "poster_path": "/A6VzUPcADZGYdGHlVdWvpMNDF5d.jpg",
+  "backdrop_path": "/2EltoldCMsYmP2BXJVGiuNalEWv.jpg",
+  "url": "https://www.themoviedb.org/movie/247",
+  "studio_release": false
  }
 }
