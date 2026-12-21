@@ -19070,5 +19070,15 @@
   "backdrop_path": "/2EltoldCMsYmP2BXJVGiuNalEWv.jpg",
   "url": "https://www.themoviedb.org/movie/247",
   "studio_release": false
+ },
+ "frankenstein|2025": {
+  "title": "Frankenstein",
+  "year": 2025,
+  "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+  "runtime": 150,
+  "poster_path": "/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+  "backdrop_path": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+  "url": "https://www.themoviedb.org/movie/1062722",
+  "studio_release": true
  }
 }
