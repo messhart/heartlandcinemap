@@ -10718,7 +10718,8 @@
   "runtime": 121,
   "poster_path": "/ueYawr1nldKchzyP8Q9KJpn31SK.jpg",
   "backdrop_path": "/uamyuT0gNRXbS5fgsnLVbydifk7.jpg",
-  "url": "https://www.themoviedb.org/movie/1021848"
+  "url": "https://www.themoviedb.org/movie/1021848",
+  "studio_release": false
  },
  "the hitch-hiker|1953": {
   "title": "The Hitch-Hiker",
