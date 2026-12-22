@@ -19118,5 +19118,19 @@
  "werewulf|": {
   "miss": true,
   "checked": "2026-12-22"
+ },
+ "mystery voyage|": {
+  "miss": true,
+  "checked": "2026-12-22"
+ },
+ "tangles|": {
+  "title": "Tangles",
+  "year": 2026,
+  "overview": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+  "runtime": 102,
+  "poster_path": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+  "backdrop_path": "/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
+  "url": "https://www.themoviedb.org/movie/1316999",
+  "studio_release": false
  }
 }
