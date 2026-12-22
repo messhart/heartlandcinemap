@@ -19080,5 +19080,43 @@
   "backdrop_path": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
   "url": "https://www.themoviedb.org/movie/1062722",
   "studio_release": true
+ },
+ "afrofuturism double feature: the last angel of history + odds and ends|1997": {
+  "miss": true,
+  "checked": "2026-12-22"
+ },
+ "american dollhouse|": {
+  "title": "American Dollhouse",
+  "year": 2027,
+  "overview": "Caught between a grotesque Christmas fantasy and her own childhood trauma, a woman's search for a fresh start in her hometown is violently interrupted by a psychopathic neighbor.",
+  "runtime": 87,
+  "poster_path": "/5xxVZDvVPZs4If01S7r9aTCgx5k.jpg",
+  "backdrop_path": "/sUx48sTDqaQdzsb8aVoziN59re0.jpg",
+  "url": "https://www.themoviedb.org/movie/1616344",
+  "studio_release": false
+ },
+ "rocky|": {
+  "title": "Rocky",
+  "year": 1976,
+  "overview": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!",
+  "runtime": 119,
+  "poster_path": "/raayaQ9WTUGolsYHPWc2bGonu58.jpg",
+  "backdrop_path": "/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+  "url": "https://www.themoviedb.org/movie/1366",
+  "studio_release": false
+ },
+ "ugly cry|": {
+  "title": "Ugly Cry",
+  "year": 2027,
+  "overview": "When Delaney's boyfriend leaves town to shoot a splashy zombie movie, she becomes obsessed with a character she’s auditioning for after she learns the producers think she has an \"ugly cry.\" But when she tries to make her cry prettier, her performance suffers. Can she contort herself, and her face, to have the perfect cry? Her attempts to change herself cause Young Delaney to haunt her, catapulting present day Delaney deeper down the rabbit hole. She isolates herself and grows increasingly delusional, and interested in physical fixes to her acting problem. How can she make the world see her as she sees herself? How can she become and become and become? She will become famous. Or die trying.",
+  "runtime": 94,
+  "poster_path": "/byW94YVuob0xT96XIXRT1zfddZZ.jpg",
+  "backdrop_path": "/iKGn9xB7S6sSp3bmsEe824g8iPE.jpg",
+  "url": "https://www.themoviedb.org/movie/1500774",
+  "studio_release": false
+ },
+ "werewulf|": {
+  "miss": true,
+  "checked": "2026-12-22"
  }
 }
