@@ -19132,5 +19132,15 @@
   "backdrop_path": "/aPhUs8mUaqyVwgYUI5Pk4kLch9k.jpg",
   "url": "https://www.themoviedb.org/movie/1316999",
   "studio_release": false
+ },
+ "they like the dark|": {
+  "title": "They Like the Dark",
+  "year": null,
+  "overview": "A half-blind bomb tech wakes chained in a warehouse with no memory of his arrival and must rely only on his instincts and his loyal service dog to survive the horrors that hunt him in the dark.",
+  "runtime": null,
+  "poster_path": null,
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1689611",
+  "studio_release": false
  }
 }
