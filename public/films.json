@@ -19207,5 +19207,89 @@
   "backdrop_path": "/mcqhCBe3EiBwUEh80CWO1peJPza.jpg",
   "url": "https://www.themoviedb.org/movie/1827061",
   "studio_release": false
+ },
+ "alien|1979": {
+  "title": "Alien",
+  "year": 1979,
+  "overview": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed.",
+  "runtime": 117,
+  "poster_path": "/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+  "backdrop_path": "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+  "url": "https://www.themoviedb.org/movie/348",
+  "studio_release": false
+ },
+ "allowed to birth: the journey of a global midwife|": {
+  "title": "Allowed to Birth: The Journey of a Global Midwife",
+  "year": 2026,
+  "overview": "Across cultures and continents, birth has become shaped by systems of control and intervention. A documentary on the maternal health crisis.",
+  "runtime": null,
+  "poster_path": "/ne0kHuPOxab67ihtEwMRYdTHtx3.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1773656",
+  "studio_release": false
+ },
+ "dirty rotten scoundrels|1988": {
+  "title": "Dirty Rotten Scoundrels",
+  "year": 1988,
+  "overview": "Con artist Lawrence Jamieson is a longtime resident of a luxurious coastal resort, where he enjoys the lavish fruits of his deceptions -- that is, until a competitor, Freddy Benson, shows up. When the new guy's lowbrow tactics impinge on his own sophisticated work and believing him to be the infamous conman 'The Jackal', Lawrence resolves to get rid of him. Confident of his own duplicitous talents, he challenges Freddy to a winner-takes-all competition: whoever swindles their latest mark, American heiress Janet Colgate, out of $50,000 first can stay, while the other must leave town.",
+  "runtime": 110,
+  "poster_path": "/3176xH21fSetstKpEtAD1giHbyT.jpg",
+  "backdrop_path": "/cDDH3WzL2qqpGB45NNolZhRJRBA.jpg",
+  "url": "https://www.themoviedb.org/movie/10141",
+  "studio_release": false
+ },
+ "drums along the mohawk|1939": {
+  "title": "Drums Along the Mohawk",
+  "year": 1939,
+  "overview": "Albany, New York, 1776. After marrying, Gil and Lana travel north to settle on a small farm in the Mohawk River Valley, but soon their growing prosperity and happiness are threatened by the sinister sound of drums that announce dark times of revolution and war.",
+  "runtime": 100,
+  "poster_path": "/xEBKiwxXByk5Co9ZwSwoQVLNT8e.jpg",
+  "backdrop_path": "/7WAIVDbISW49JZapha2Do88v8mr.jpg",
+  "url": "https://www.themoviedb.org/movie/73194",
+  "studio_release": false
+ },
+ "iron boy|2026": {
+  "title": "Iron Boy",
+  "year": 2026,
+  "overview": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief.",
+  "runtime": 90,
+  "poster_path": "/ltn7a7pfb7bXTEg1YEwVeAHs9GY.jpg",
+  "backdrop_path": "/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+  "url": "https://www.themoviedb.org/movie/947493",
+  "studio_release": false
+ },
+ "that's entertainment!|1974": {
+  "title": "That's Entertainment!",
+  "year": 1974,
+  "overview": "Various MGM stars from yesterday present their favorite musical moments from the studio's 50 year history.",
+  "runtime": 135,
+  "poster_path": "/uao9fRNFxBXC6mqA8WyO01RU4dJ.jpg",
+  "backdrop_path": "/2Y2fa6toXK1NJrhE9jBCOaJvred.jpg",
+  "url": "https://www.themoviedb.org/movie/33740",
+  "studio_release": true
+ },
+ "the ipcress file (35mm)|1965": {
+  "title": "The Ipcress File",
+  "year": 1965,
+  "overview": "Sly and dry intelligence agent Harry Palmer is tasked with investigating British Intelligence security, and is soon enmeshed in a world of double-dealing, kidnap and murder when he finds a traitor operating at the heart of the secret service.",
+  "runtime": 109,
+  "poster_path": "/iCNRK7NVhBvNpiyMRmCpTBFNoLO.jpg",
+  "backdrop_path": "/w9j0ec619bykL0i9ED1LZXiUy9.jpg",
+  "url": "https://www.themoviedb.org/movie/15247",
+  "studio_release": false
+ },
+ "the italian job|1969": {
+  "title": "The Italian Job",
+  "year": 1969,
+  "overview": "Charlie, a Cockney criminal just out of prison, learns that his friend died while attempting a high-risk heist in Turin, Italy. Charlie takes over the 'job', which involves stealing a fortune in gold right under the nose of the Italian mafia.",
+  "runtime": 100,
+  "poster_path": "/8NOw3HPHkcBndJW2K6ofbcSb7WD.jpg",
+  "backdrop_path": "/wdjp8KsyE47GUOXm8KDIyQtXL1N.jpg",
+  "url": "https://www.themoviedb.org/movie/10536",
+  "studio_release": false
+ },
+ "tranny jackass with director q&a|2027": {
+  "miss": true,
+  "checked": "2026-12-23"
  }
 }
