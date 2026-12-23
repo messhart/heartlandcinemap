@@ -18980,8 +18980,15 @@
   "studio_release": false
  },
  "loafers|": {
-  "miss": true,
-  "checked": "2026-12-17"
+  "title": "Loafers",
+  "year": 2026,
+  "overview": "Best friends Isaac and Cameron face life after college as they navigate love triangles, complicated friendships and the deeper question of whether their friend group can survive adulthood.",
+  "runtime": 87,
+  "poster_path": "/cPxBTZtAT2l7UnHeJE2fdEAaHSQ.jpg",
+  "backdrop_path": "/pwjcw9TOxOeZ7VBoJVNhgk8UD5x.jpg",
+  "url": "https://www.themoviedb.org/movie/1453623",
+  "studio_release": false,
+  "via": "loafers|2027"
  },
  "pee-wee’s big adventure|1985": {
   "title": "Pee-wee's Big Adventure",
@@ -19141,6 +19148,64 @@
   "poster_path": null,
   "backdrop_path": null,
   "url": "https://www.themoviedb.org/movie/1689611",
+  "studio_release": false
+ },
+ "avengers: doomsday (spanish dubbed)|": {
+  "title": "The Avengers",
+  "year": 2012,
+  "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+  "runtime": 143,
+  "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+  "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+  "url": "https://www.themoviedb.org/movie/24428",
+  "studio_release": true
+ },
+ "die hard dracula|1998": {
+  "title": "Die Hard Dracula",
+  "year": 1998,
+  "overview": "We find Steven, a good-looking American hero devastated by the death of his girlfriend, wandering through Europe and looking for happiness. A car accident leads him to a small town sitting literally in the shadow of Dracula's castle. The frightened villagers have been preyed upon for generations. Steven is stunned to discover Carla, the innkeeper's daughter looks identical to his dead girlfriend. When she begs for his assistance against the vampire, he agrees to help them. Together with Dr. Van Helsing, he attacks Dracula using a variety of ingenious weapons against the supernatural. Dracula shows unusual powers that defeat them at every turn, including fireballs and lightning from his fingertips. He is constantly on a search for blood to satisfy his centuries-old bickering brides. When Dracula kidnaps Carla right out of her bed, Steven and Van Helsing desperately try to kill him before it is too late.",
+  "runtime": 88,
+  "poster_path": "/2Qvc0z01kA60aZ8xkMwMvSIdyz3.jpg",
+  "backdrop_path": "/vKpDBXEwRzuIWj4b5y9CoEmletQ.jpg",
+  "url": "https://www.themoviedb.org/movie/31260",
+  "studio_release": false
+ },
+ "dune: part three (spanish dubbed)|": {
+  "miss": true,
+  "checked": "2026-12-23"
+ },
+ "frogman + frogman returns|": {
+  "miss": true,
+  "checked": "2026-12-23"
+ },
+ "loafers|2027": {
+  "title": "Loafers",
+  "year": 2026,
+  "overview": "Best friends Isaac and Cameron face life after college as they navigate love triangles, complicated friendships and the deeper question of whether their friend group can survive adulthood.",
+  "runtime": 87,
+  "poster_path": "/cPxBTZtAT2l7UnHeJE2fdEAaHSQ.jpg",
+  "backdrop_path": "/pwjcw9TOxOeZ7VBoJVNhgk8UD5x.jpg",
+  "url": "https://www.themoviedb.org/movie/1453623",
+  "studio_release": false
+ },
+ "terrifier 3|": {
+  "title": "Terrifier 3",
+  "year": 2024,
+  "overview": "Five years after surviving Art the Clown's Halloween massacre, Sienna and Jonathan are still struggling to rebuild their shattered lives. As the holiday season approaches, they try to embrace the Christmas spirit and leave the horrors of the past behind. But just when they think they're safe, Art returns, determined to turn their holiday cheer into a new nightmare. The festive season quickly unravels as Art unleashes his twisted brand of terror, proving that no holiday is safe.",
+  "runtime": 125,
+  "poster_path": "/ju10W5gl3PPK3b7TjEmVOZap51I.jpg",
+  "backdrop_path": "/18TSJF1WLA4CkymvVUcKDBwUJ9F.jpg",
+  "url": "https://www.themoviedb.org/movie/1034541",
+  "studio_release": false
+ },
+ "tranny jackass|2027": {
+  "title": "Tranny Jackass",
+  "year": 2026,
+  "overview": "An all-trans group of friends engaging in some of the signature Jackass antics, putting their bodies through a series of physical stunts, gags and pranks.",
+  "runtime": 56,
+  "poster_path": "/ohec6u1sykzo5MPJkfOGCMteMkL.jpg",
+  "backdrop_path": "/mcqhCBe3EiBwUEh80CWO1peJPza.jpg",
+  "url": "https://www.themoviedb.org/movie/1827061",
   "studio_release": false
  }
 }
