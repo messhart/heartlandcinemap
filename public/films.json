@@ -19291,5 +19291,15 @@
  "tranny jackass with director q&a|2027": {
   "miss": true,
   "checked": "2026-12-23"
+ },
+ "winged migration|2001": {
+  "title": "Winged Migration",
+  "year": 2001,
+  "overview": "This documentary follows various migratory bird species on their long journeys from their summer homes to the equator and back, covering thousands of miles and navigating by the stars. These arduous treks are crucial for survival, seeking hospitable climates and food sources. Birds face numerous challenges, including crossing oceans and evading predators, illness, and injury. Although migrations are undertaken as a community, birds disperse into family units once they reach their destinations, and every continent is affected by these migrations, hosting migratory bird species at least part of the year.",
+  "runtime": 89,
+  "poster_path": "/qjv7cYLSufwf03So0SuRFU7sRxB.jpg",
+  "backdrop_path": "/c8lCUmgvyxfM3oJzbD9bQf8bV02.jpg",
+  "url": "https://www.themoviedb.org/movie/11516",
+  "studio_release": false
  }
 }
