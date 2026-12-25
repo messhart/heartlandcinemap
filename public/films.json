@@ -19301,5 +19301,25 @@
   "backdrop_path": "/c8lCUmgvyxfM3oJzbD9bQf8bV02.jpg",
   "url": "https://www.themoviedb.org/movie/11516",
   "studio_release": false
+ },
+ "little women|1994": {
+  "title": "Little Women",
+  "year": 1994,
+  "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
+  "runtime": 115,
+  "poster_path": "/1ZzH1XMcKAe5NdrKL5MfcqZHHsZ.jpg",
+  "backdrop_path": "/lmMVUuu2hHX6qrpcusiuSGU8HaC.jpg",
+  "url": "https://www.themoviedb.org/movie/9587",
+  "studio_release": true
+ },
+ "my brilliant career|1979": {
+  "title": "My Brilliant Career",
+  "year": 1979,
+  "overview": "A young woman who is determined to maintain her independence finds herself at odds with her family who wants her to tame her wild side and get married.",
+  "runtime": 100,
+  "poster_path": "/s89ZolmE0tD5stOJhy6Jh4V3txZ.jpg",
+  "backdrop_path": "/kewdBa1MYOZwUhcbOHxxXLIquBI.jpg",
+  "url": "https://www.themoviedb.org/movie/16659",
+  "studio_release": false
  }
 }
