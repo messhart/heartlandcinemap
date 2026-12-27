@@ -19329,5 +19329,19 @@
  "dune: part one|": {
   "miss": true,
   "checked": "2026-12-26"
+ },
+ "golden boy|2026": {
+  "miss": true,
+  "checked": "2026-12-27"
+ },
+ "paths of glory|1957": {
+  "title": "Paths of Glory",
+  "year": 1957,
+  "overview": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.",
+  "runtime": 88,
+  "poster_path": "/hGg1UCQSHlXfv2HI9bDHT2OQBam.jpg",
+  "backdrop_path": "/nbMY2UcNnaAr3jrrowzN0NaxQyr.jpg",
+  "url": "https://www.themoviedb.org/movie/975",
+  "studio_release": false
  }
 }
