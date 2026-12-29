@@ -19385,5 +19385,19 @@
   "backdrop_path": "/dpV41xRMMwhSkjrDP8zLHAxutPd.jpg",
   "url": "https://www.themoviedb.org/movie/106954",
   "studio_release": false
+ },
+ "pendulum|": {
+  "miss": true,
+  "checked": "2026-12-29"
+ },
+ "the metropolitan opera: lincoln in the bardo|2026": {
+  "title": "The Metropolitan Opera: Lincoln in the Bardo",
+  "year": 2026,
+  "overview": "The supernatural story takes place in the “bardo,” a transitional plane between the end of this life and the beginning of the next, populated by those who resist all the powers of light and darkness and refuse to accept their fates. The action revolves around 11-year-old Willie, recently deceased son of Abraham Lincoln, whose grief-stricken visits to Willie’s tomb prevent his son’s spirit from moving on.",
+  "runtime": 180,
+  "poster_path": "/dNDAuh0IOsSZHxpAdIZjwzxwxFU.jpg",
+  "backdrop_path": "/AkYYTKYxepUzMGLan9eXtmWsUVS.jpg",
+  "url": "https://www.themoviedb.org/movie/1826107",
+  "studio_release": false
  }
 }
