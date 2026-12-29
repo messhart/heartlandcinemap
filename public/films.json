@@ -19347,5 +19347,33 @@
  "metropolis 4k restoration - 100th anniversary|1927": {
   "miss": true,
   "checked": "2026-12-28"
+ },
+ "a fistful of dollars|1964": {
+  "title": "A Fistful of Dollars",
+  "year": 1964,
+  "overview": "The Man With No Name enters the Mexican village of San Miguel in the midst of a power struggle among the three Rojo brothers and sheriff John Baxter. When a regiment of Mexican soldiers bearing gold intended to pay for new weapons is waylaid by the Rojo brothers, the stranger inserts himself into the middle of the long-simmering battle, selling false information to both sides for his own benefit.",
+  "runtime": 99,
+  "poster_path": "/lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg",
+  "backdrop_path": "/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+  "url": "https://www.themoviedb.org/movie/391",
+  "studio_release": false
+ },
+ "buena vista social club presented with des moines performing arts|1999": {
+  "miss": true,
+  "checked": "2026-12-29"
+ },
+ "ichi the killer|": {
+  "title": "Ichi the Killer",
+  "year": 2001,
+  "overview": "As sadomasochistic yakuza enforcer Kakihara searches for his missing boss he comes across Ichi, a repressed and psychotic killer who may be able to inflict levels of pain that Kakihara has only dreamed of.",
+  "runtime": 129,
+  "poster_path": "/k8j4YLZlda98dqp9ErymKzjYowG.jpg",
+  "backdrop_path": "/j3P5wkyiigZW8aeogoZoiNIZySL.jpg",
+  "url": "https://www.themoviedb.org/movie/9696",
+  "studio_release": false
+ },
+ "monty python's life of brian|": {
+  "miss": true,
+  "checked": "2026-12-29"
  }
 }
