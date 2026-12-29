@@ -19375,5 +19375,15 @@
  "monty python's life of brian|": {
   "miss": true,
   "checked": "2026-12-29"
+ },
+ "thrilling bloody sword|1981": {
+  "title": "Thrilling Bloody Sword",
+  "year": 1981,
+  "overview": "The daughter of a queen and a comet is abandoned by her family. One day, she comes across a prince fighting a multi-headed dragon and falls in love with him. However, some wizards try everything to keep them apart.",
+  "runtime": 90,
+  "poster_path": "/g7rId2KbEDwr0sVX0WZQRQsqC4o.jpg",
+  "backdrop_path": "/dpV41xRMMwhSkjrDP8zLHAxutPd.jpg",
+  "url": "https://www.themoviedb.org/movie/106954",
+  "studio_release": false
  }
 }
