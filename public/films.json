@@ -1764,7 +1764,8 @@
   "runtime": 106,
   "poster_path": "/nLsFnXifieSTqSeWxjXSS8RvaUZ.jpg",
   "url": "https://www.themoviedb.org/movie/1240889",
-  "backdrop_path": "/d1n2ySWSanU34eEsluRjfrjRq52.jpg"
+  "backdrop_path": "/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
+  "studio_release": false
  },
  "the mastermind|2025": {
   "title": "The Mastermind",
@@ -19399,5 +19400,649 @@
   "backdrop_path": "/AkYYTKYxepUzMGLan9eXtmWsUVS.jpg",
   "url": "https://www.themoviedb.org/movie/1826107",
   "studio_release": false
+ },
+ "a woman’s revenge|2012": {
+  "title": "A Woman's Revenge",
+  "year": 2012,
+  "overview": "Roberto is one of those men to whom simulation has become the greatest art. He is an unmoved, inscrutable, mysterious man. But the truth is that Robert feels an intimate, deep tedium. The boredom of those who have already exhausted all the pleasures of life. The only thing still surprising him is the fact that nothing surprises him anymore. One evening he has an overwhelming encounter with a woman. For his own bewilderment, he discovers the sublime horrors in which the woman has sank.",
+  "runtime": 105,
+  "poster_path": "/sUbDnm94V8Axc9OlYutkQkBjYmY.jpg",
+  "backdrop_path": "/iSNdiry2kJaRi4OXfai39HMrttW.jpg",
+  "url": "https://www.themoviedb.org/movie/89451",
+  "studio_release": false
+ },
+ "arnulf rainer / the flicker / film feedback / unsere afrikareise (1960 / 1966 / 1974 / 1966)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "artists and models|1955": {
+  "title": "Artists and Models",
+  "year": 1955,
+  "overview": "Struggling painter Rick Todd begins taking inspiration from the dreams of his friend and roommate, aspiring children's author and comic book fan Eugene Fullstack, who narrates an adventure story while he sleeps, but unbeknownst to the latter, Abigail Parker, the artist of his favorite superheroine, lives in the same building as they do with Bessie Sparrowbush, the model for her drawings.",
+  "runtime": 110,
+  "poster_path": "/hKP3lBDj320ruxQ9JepgyEglNad.jpg",
+  "backdrop_path": "/aOv5il3ZjsuC8hYiojsmtAH0txD.jpg",
+  "url": "https://www.themoviedb.org/movie/43317",
+  "studio_release": true
+ },
+ "asako i+ii|2018": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "awakenings|1990": {
+  "title": "Awakenings",
+  "year": 1990,
+  "overview": "Dr. Malcolm Sayer, a shy research physician, uses an experimental drug to \"awaken\" the catatonic victims of a rare disease. Leonard is the first patient to receive the controversial treatment. His awakening, filled with awe and enthusiasm, proves a rebirth for Sayer too, as the exuberant patient reveals life's simple but unutterably sweet pleasures to the introverted doctor.",
+  "runtime": 120,
+  "poster_path": "/9gztZXuHLG6AJ0fgqGd7Q43cWRI.jpg",
+  "backdrop_path": "/tRKTlMoTsAhYpuq19V8Wk3RFY4O.jpg",
+  "url": "https://www.themoviedb.org/movie/11005",
+  "studio_release": false
+ },
+ "blonde cobra / little stabs at happiness / soft rain (1963 / 1963 / 1968)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "branded to kill|1967": {
+  "title": "Branded to Kill",
+  "year": 1967,
+  "overview": "After botching his latest assignment, a third-ranked Japanese hit man becomes the target of another assassin.",
+  "runtime": 91,
+  "poster_path": "/asiSCq1SFrCV4gy7PJzw8c3m0yL.jpg",
+  "backdrop_path": "/eBX1etPQLrvOeJb9YQodwQzVKUf.jpg",
+  "url": "https://www.themoviedb.org/movie/17905",
+  "studio_release": false
+ },
+ "bright star|2009": {
+  "title": "Bright Star",
+  "year": 2009,
+  "overview": "In 1818, high-spirited young Fanny Brawne finds herself increasingly intrigued by the handsome but aloof poet John Keats, who lives next door to her family friends the Dilkes. After reading a book of his poetry, she finds herself even more drawn to the taciturn Keats. Although he agrees to teach her about poetry, Keats cannot act on his reciprocated feelings for Fanny, since as a struggling poet he has no money to support a wife.",
+  "runtime": 119,
+  "poster_path": "/csN6y4nq2kaBiegHaGw0DGp4plf.jpg",
+  "backdrop_path": "/nnyaQslEbd2ST1FAhuDyF4228mb.jpg",
+  "url": "https://www.themoviedb.org/movie/29963",
+  "studio_release": false
+ },
+ "broken embraces|2009": {
+  "title": "Broken Embraces",
+  "year": 2009,
+  "overview": "Harry Caine, a blind writer, reaches this moment in time when he has to heal his wounds from 14 years back. He was then still known by his real name, Mateo Blanco, and directing his last movie.",
+  "runtime": 127,
+  "poster_path": "/uPTOKnc9bzPp1emH3TyuKOGIylQ.jpg",
+  "backdrop_path": "/shrpF5ZivObmV3hnCK8sSS0DP5z.jpg",
+  "url": "https://www.themoviedb.org/movie/8088",
+  "studio_release": false
+ },
+ "buena vista social club|1999": {
+  "title": "Buena Vista Social Club",
+  "year": 1999,
+  "overview": "In this fascinating Oscar-nominated documentary, American guitarist Ry Cooder brings together a group of legendary Cuban folk musicians (some in their 90s) to record a Grammy-winning CD in their native city of Havana. The result is a spectacular compilation of concert footage from the group's gigs in Amsterdam and New York City's famed Carnegie Hall, with director Wim Wenders capturing not only the music -- but also the musicians' life stories.",
+  "runtime": 105,
+  "poster_path": "/b8psTDXSelHiab1I7L8rFdYs0IC.jpg",
+  "backdrop_path": "/y5Y12Pds6Z4ipLg482Azhp4xb9x.jpg",
+  "url": "https://www.themoviedb.org/movie/11779",
+  "studio_release": false
+ },
+ "but i’m a cheerleader|1999": {
+  "title": "But I'm a Cheerleader",
+  "year": 2000,
+  "overview": "Megan is an all-American girl. A cheerleader. She has a boyfriend. But Megan doesn't like kissing her boyfriend very much. And she's pretty touchy with her cheerleader friends. Her conservative parents worry that she must be a lesbian and send her off to \"sexual redirection\" school, where she must, with other lesbians and gays learn how to be straight.",
+  "runtime": 85,
+  "poster_path": "/88hFUrbqSdcSx7P1nDXVRXpkMoh.jpg",
+  "backdrop_path": "/f4ZgIaMpOWd6rewhCfoIIMqWquh.jpg",
+  "url": "https://www.themoviedb.org/movie/20770",
+  "studio_release": false
+ },
+ "butch cassidy and the sundance kid|1969": {
+  "title": "Butch Cassidy and the Sundance Kid",
+  "year": 1969,
+  "overview": "As the west rapidly becomes civilized, a pair of outlaws in 1890s Wyoming find themselves pursued by a posse and decide to flee to South America in hopes of evading the law.",
+  "runtime": 111,
+  "poster_path": "/gFmmykF1Ym3OGzENo50nZQaD1dx.jpg",
+  "backdrop_path": "/C6jcUqld8M6hZQmzBxgwHuQ4qT.jpg",
+  "url": "https://www.themoviedb.org/movie/642",
+  "studio_release": false
+ },
+ "chasing butterflies|1992": {
+  "title": "Chasing Butterflies",
+  "year": 1992,
+  "overview": "Two old ladies live in a French chateau. When one of them dies, her sister, who lives in Moscow, inherits the property, which soon ends up in the hands of Japanese businessmen.",
+  "runtime": 117,
+  "poster_path": "/sFKxVj4EfNMwRzYah02CmpVyAS9.jpg",
+  "backdrop_path": "/15v1OMI6okMgpoguwDbLUpA7vcN.jpg",
+  "url": "https://www.themoviedb.org/movie/69287",
+  "studio_release": false
+ },
+ "city lights|1931": {
+  "title": "City Lights",
+  "year": 1931,
+  "overview": "A tramp falls in love with a beautiful blind flower girl. His on-and-off friendship with a wealthy man allows him to be the girl's benefactor and suitor.",
+  "runtime": 87,
+  "poster_path": "/bXNvzjULc9jrOVhGfjcc64uKZmZ.jpg",
+  "backdrop_path": "/Ma7mQsldFCaQpsZbm8zolgLfmV.jpg",
+  "url": "https://www.themoviedb.org/movie/901",
+  "studio_release": false
+ },
+ "crazed fruit|1956": {
+  "title": "Crazed Fruit",
+  "year": 1956,
+  "overview": "Two brothers compete for the amorous favors of a young woman during a seaside summer of gambling, boating, and drinking.",
+  "runtime": 86,
+  "poster_path": "/tQIuAQe0E09L8WfVa5hqjMQ7nIU.jpg",
+  "backdrop_path": "/zz7InT2UIrk4barylhP0gmHVBpW.jpg",
+  "url": "https://www.themoviedb.org/movie/86664",
+  "studio_release": false
+ },
+ "daughter of the nile|1987": {
+  "title": "Daughter of the Nile",
+  "year": 1987,
+  "overview": "Lin Hsiao-yang tries to keep her family together while working as a waitress at Kentucky Fried Chicken and going to night school. With no mother and her father currently working out of town, it is up to Lin Hsiao-yang to take care of her younger siblings, who are slipping into a life of crime.",
+  "runtime": 92,
+  "poster_path": "/1yyyOWllCPAHhi7PJnigJYmhTb5.jpg",
+  "backdrop_path": "/6WWJKsT5qHyyEBS6jmmHVz4K93J.jpg",
+  "url": "https://www.themoviedb.org/movie/99599",
+  "studio_release": false
+ },
+ "dave chappelle’s block party|2005": {
+  "title": "Dave Chappelle's Block Party",
+  "year": 2005,
+  "overview": "The American comedian/actor delivers a story about the alternative Hip Hop scene. A small town Ohio mans moves to Brooklyn, New York, to throw an unprecedented block party.",
+  "runtime": 100,
+  "poster_path": "/lGS9iKGGRjM049ZGK4J8TvQeBHg.jpg",
+  "backdrop_path": "/ccygoEpryrDHueiUnc2oGfPF1ut.jpg",
+  "url": "https://www.themoviedb.org/movie/292",
+  "studio_release": false
+ },
+ "desk set|1957": {
+  "title": "Desk Set",
+  "year": 1957,
+  "overview": "A computer expert tries to prove his electronic brain can replace a television network's research staff.",
+  "runtime": 103,
+  "poster_path": "/9gFerTRUGkIFn41mb3B1wb8ohtj.jpg",
+  "backdrop_path": "/yjMq644i4zTEchKsnQbD6lDV2dy.jpg",
+  "url": "https://www.themoviedb.org/movie/24203",
+  "studio_release": false
+ },
+ "diary of a shinjuku thief|1969": {
+  "title": "Diary of a Shinjuku Thief",
+  "year": 1969,
+  "overview": "In Tokyo's Shinjuku district, the lives of a young man prone to theft, a young woman he meets at a bookstore, and a kabuki actor intersect.",
+  "runtime": 96,
+  "poster_path": "/pL81JaRXHS2f34Gy2ueQSuQRPSG.jpg",
+  "backdrop_path": "/6MQL756ncBpIvCG0S3LXyWbotNA.jpg",
+  "url": "https://www.themoviedb.org/movie/104744",
+  "studio_release": false
+ },
+ "dinner with friends|2025": {
+  "title": "Dinner with Friends",
+  "year": 2025,
+  "overview": "Shot in 9 days on a budget of $100k, Dinner with Friends follows eight friends trying to hold on to their group as they get older and life gets complicated. Over a series of dinners, the group deals with loyalty, loss, and an uncertain future as relationships shift and secrets are unraveled, with each dinner bringing its own dynamic-shifting announcement of reconciliation, unexpected relationships, and betrayal. The city is crumbling, the climate is changing, and worries about the future of the world are making it hard for this group of friends to stay together. But they’ll come to realize everything would be much harder if they don’t.",
+  "runtime": 96,
+  "poster_path": "/mBgDWWNoz5RiRmMUdh7RmIMzpCF.jpg",
+  "backdrop_path": "/mVJlVgq2C1MKQM3gTcFT4tG0UcK.jpg",
+  "url": "https://www.themoviedb.org/movie/1517862",
+  "studio_release": false
+ },
+ "disorient express / keaton’s cop / airshaft / perfect film (1995 / 1991 / 1967 / 1986)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "eros + massacre|1969": {
+  "title": "Eros + Massacre",
+  "year": 1969,
+  "overview": "Two interwoven stories. The first is a biography of anarchist Sakae Osugi which follows his relationship with three women in the 1920s. The second centers around two 1960s students researching Osugi's theories.",
+  "runtime": 217,
+  "poster_path": "/v8n58R9xGy6LXEV9LGuiRpTBe97.jpg",
+  "backdrop_path": "/zEPVHPVN72OMOAbngjDjkkPKQdJ.jpg",
+  "url": "https://www.themoviedb.org/movie/78117",
+  "studio_release": false
+ },
+ "falling leaves|1966": {
+  "title": "Falling Leaves",
+  "year": 1966,
+  "overview": "A young worker takes a job at a local state run winery only to discover and become disillusioned by the corruption of the Soviet State.",
+  "runtime": 91,
+  "poster_path": "/1NnGicKl9Dpz7MWNrnFoIiWoAOg.jpg",
+  "backdrop_path": "/5XnrnSVK1pPNmZKEQ2CfGXsDJ41.jpg",
+  "url": "https://www.themoviedb.org/movie/128412",
+  "studio_release": false
+ },
+ "favorites of the moon|1984": {
+  "title": "Favorites of the Moon",
+  "year": 1985,
+  "overview": "A porcelain table service and a painting from the 19th century pass from hand to hand and deteriorate over time, sealing the fate of different characters who cross paths in Paris.",
+  "runtime": 105,
+  "poster_path": "/fOMkUa1XiAtldmfRwoeh130fB4H.jpg",
+  "backdrop_path": "/2Lzijgezeht3k1LeIcmOBuhuehZ.jpg",
+  "url": "https://www.themoviedb.org/movie/47450",
+  "studio_release": false
+ },
+ "fog line / barn rushes / harmonica / blues (1970 / 1969 / 1971 / 1971)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "fragile as the world|2001": {
+  "title": "Fragile as the World",
+  "year": 2001,
+  "overview": "An impossible love. Two young people who love each other. Vera and João can’t find in this life the space, time, or identity to resolve their love story.",
+  "runtime": 91,
+  "poster_path": "/ljuUGPHfOpyS2P3YENnbXwk0XLp.jpg",
+  "backdrop_path": "/vI7FnTaucsNMrGLOcRQaAgcTGAs.jpg",
+  "url": "https://www.themoviedb.org/movie/382594",
+  "studio_release": false
+ },
+ "funeral parade of roses|1969": {
+  "title": "Funeral Parade of Roses",
+  "year": 1969,
+  "overview": "In 1960s Tokyo, Gonda owns a bar in which the gay, cross-dresser, and trans scenes meet. Gonda is in a relationship with the madam of the bar, Leda. As the younger Eddie starts a passionate affair with Gonda, she ignites the jealousy of Leda, unaware of another kind of history between them.",
+  "runtime": 105,
+  "poster_path": "/csxO1enboFvKxeoxeHoOOOyxtKz.jpg",
+  "backdrop_path": "/wRBjG7wFxb4ewOWKWAarfbKARtK.jpg",
+  "url": "https://www.themoviedb.org/movie/1556",
+  "studio_release": false
+ },
+ "funny face|1957": {
+  "title": "Funny Face",
+  "year": 1957,
+  "overview": "A shy Greenwich Village book clerk is discovered by a fashion photographer and whisked off to Paris where she becomes a reluctant model.",
+  "runtime": 103,
+  "poster_path": "/tzTjalpIz6NyFrWPPlOBFoBjb7z.jpg",
+  "backdrop_path": "/9VJh0YPms8QM8GYDvt5wtmRsCU5.jpg",
+  "url": "https://www.themoviedb.org/movie/13320",
+  "studio_release": true
+ },
+ "happy together|1997": {
+  "title": "Happy Together",
+  "year": 1997,
+  "overview": "A couple travels from Hong Kong to Argentina to revive their relationship but experience turbulence when both men's lives drift in separate directions.",
+  "runtime": 96,
+  "poster_path": "/kO4KjUkQOfWSBw06Bdl7m6AlEP7.jpg",
+  "backdrop_path": "/2Xkd3WeAx11cHxb4Lr3wnSNDWcd.jpg",
+  "url": "https://www.themoviedb.org/movie/18329",
+  "studio_release": false
+ },
+ "i married a witch|1942": {
+  "title": "I Married a Witch",
+  "year": 1942,
+  "overview": "A 17th-century witch returns to wreak havoc in the life of a descendant of the Puritan witch hunter who burned her, but runs afoul of her father when she discovers that her mischief might have found her true love.",
+  "runtime": 77,
+  "poster_path": "/pOtHcQfo0wCesRfeDPacrS2bD3W.jpg",
+  "backdrop_path": "/xrb2llOfcqX5dL5JLca4ZiTdwyu.jpg",
+  "url": "https://www.themoviedb.org/movie/25970",
+  "studio_release": true
+ },
+ "instrument|1999": {
+  "title": "Instrument",
+  "year": 1999,
+  "overview": "The band Fugazi is documented over a period of more than ten years (1987-1998) through performance footage and interviews with the band and their fans.  Director Jem Cohen's relationship with band member Ian MacKaye extends back to the 1970s when the two met in high school in Washington, D.C.. The film takes its title from the Fugazi song of the same name, from their 1993 album, In on the Kill Taker.  Editing of the film was done by both Cohen and the members of the band over the course of five years. It was shot from 1987 through 1998 on super 8, 16mm and video and is composed mainly of footage of concerts, interviews with the band members, practices, tours and time spent in the studio recording their 1995 album, Red Medicine.  The film also includes portraits of fans as well as interviews with them at various Fugazi shows around the United States throughout the years.",
+  "runtime": 115,
+  "poster_path": "/5f3gPdJeYyTIrFPKT08Yhe2vYTg.jpg",
+  "backdrop_path": "/loBoMl5j8gxiuOvMB2EJRoIIJDa.jpg",
+  "url": "https://www.themoviedb.org/movie/34380",
+  "studio_release": false
+ },
+ "it’s a wonderful life|1946": {
+  "title": "It's a Wonderful Life",
+  "year": 1946,
+  "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
+  "runtime": 131,
+  "poster_path": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+  "backdrop_path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+  "url": "https://www.themoviedb.org/movie/1585",
+  "studio_release": false
+ },
+ "joyland|2022": {
+  "title": "Joyland",
+  "year": 2022,
+  "overview": "As a patriarchal family yearns for the birth of a son to continue their family line, their youngest son secretly joins an erotic dance theatre and falls for its transgender starlet.",
+  "runtime": 127,
+  "poster_path": "/5gtlAmmuKfApkXIIvH9XlNCPHnD.jpg",
+  "backdrop_path": "/aO4DsNW3YwldPl9CyChkWFLbFV8.jpg",
+  "url": "https://www.themoviedb.org/movie/962571",
+  "studio_release": false
+ },
+ "kicking and screaming|2005": {
+  "title": "Kicking & Screaming",
+  "year": 2005,
+  "overview": "Phil Weston has been unathletic his entire life. In college he failed at every sport that he tried out for. It looks like his 10-year old son, Sam, is following in his footsteps. But when Phil's hyper-competitive dad benches Sam, Phil decides to transfer his son to a new team which needs a coach. Phil steps in to be the temporary coach and immediately begins to butt heads with his dad over this new competition in their lives.",
+  "runtime": 95,
+  "poster_path": "/4erPZ5V0yzNXRB2IcypOACMEgOA.jpg",
+  "backdrop_path": "/ryWBhLFJGaebx5G2AM872Q3MX3.jpg",
+  "url": "https://www.themoviedb.org/movie/9981",
+  "studio_release": false
+ },
+ "lou reed’s berlin|2007": {
+  "title": "Lou Reed's Berlin",
+  "year": 2007,
+  "overview": "Lou Reed recorded the album Berlin in 1973. It was a commercial failure. Over the next 33 years, he never performed the album live. For five nights in December 2006 at St. Ann's Warehouse Brooklyn, Lou Reed performed his masterwork about love's dark sisters: jealousy, rage and loss.",
+  "runtime": 81,
+  "poster_path": "/hxlGPd24svIi1izZNj2qhAHgqBo.jpg",
+  "backdrop_path": "/h80Ea2ccxg1tFOetC4qJ70aNmPm.jpg",
+  "url": "https://www.themoviedb.org/movie/72303",
+  "studio_release": false
+ },
+ "magellan|2025": {
+  "title": "Magellan",
+  "year": 2025,
+  "overview": "At the dawn of the modern era, Portuguese explorer Ferdinand Magellan leads an expedition under the Spanish crown in search of the first westward route to the Spice Islands. He embarks on a perilous journey across the uncharted Pacific, where his fleet faces starvation, mutiny, and the psychological toll of endless seas. Upon reaching the shores of Cebu, Magellan is pulled into a fatal conflict with the natives by his drive to spread Catholicism, culminating in his tragic doom.",
+  "runtime": 160,
+  "poster_path": "/pmFeUueU7BWLVnHrYI1FD7VnxtH.jpg",
+  "backdrop_path": "/8nv5MUtEBMX4DDkrFkDhkppRxuD.jpg",
+  "url": "https://www.themoviedb.org/movie/975335",
+  "studio_release": false
+ },
+ "obsession|2025": {
+  "title": "Obsession",
+  "year": 2025,
+  "overview": "Daisy is perfect. Ramona is not perfect. Therefore, Daisy must watch Ramona. Daisy must follow Ramona. Daisy must perfect Ramona.",
+  "runtime": 18,
+  "poster_path": null,
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1436161",
+  "studio_release": false
+ },
+ "pale flower|1964": {
+  "title": "Pale Flower",
+  "year": 1964,
+  "overview": "A recently released gangster has to cope with the recent shifts of power between gangs, while taking care of a thrill-seeking young woman, who got in bad company while gambling.",
+  "runtime": 96,
+  "poster_path": "/xEB48waFBIx4WEySuOpk1vOFZ6E.jpg",
+  "backdrop_path": "/zchaaZhN2wcIB6O6YLDBehRRBJK.jpg",
+  "url": "https://www.themoviedb.org/movie/61475",
+  "studio_release": false
+ },
+ "pastorale|1975": {
+  "title": "Pastorale",
+  "year": 1975,
+  "overview": "In the mountain village comes a group of young musicians in Tbilisi. Here they are going to relax and rehearse. Sad story about the final rupture occurred, the peasants do not sing beautiful old songs, the musicians play music incomprehensible to them ... Far from the idyllic image of rural life.",
+  "runtime": 98,
+  "poster_path": "/qFBxKSIXzqAbDeJTOaxAN0CzXx.jpg",
+  "backdrop_path": "/iawc08VOMQ9v3SgmGaDQgYsqDtt.jpg",
+  "url": "https://www.themoviedb.org/movie/168179",
+  "studio_release": false
+ },
+ "rafiki|2018": {
+  "title": "Rafiki",
+  "year": 2018,
+  "overview": "Kena and Ziki long for something more. Despite the political rivalry between their families, the girls resist and remain close friends, supporting each other to pursue their dreams in a conservative society. When love blossoms between them, the two girls will be forced to choose between happiness and safety.",
+  "runtime": 82,
+  "poster_path": "/letzgJyVmYYahcYNCYhzn75TyyE.jpg",
+  "backdrop_path": "/zMiQpwUGpdnC6goSl5ulL7kmkMg.jpg",
+  "url": "https://www.themoviedb.org/movie/517987",
+  "studio_release": false
+ },
+ "rear window|1954": {
+  "title": "Rear Window",
+  "year": 1954,
+  "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+  "runtime": 113,
+  "poster_path": "/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+  "backdrop_path": "/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+  "url": "https://www.themoviedb.org/movie/567",
+  "studio_release": false
+ },
+ "samson and delilah|1949": {
+  "title": "Samson and Delilah",
+  "year": 1949,
+  "overview": "When strongman Samson rejects the love of the beautiful Philistine woman Delilah, she seeks vengeance that brings horrible consequences they both regret.",
+  "runtime": 134,
+  "poster_path": "/d2AHCe6WzvshD7ucKuUWgugExjc.jpg",
+  "backdrop_path": "/2ak3COMEe5g7JN8WvJhpoBxBqcp.jpg",
+  "url": "https://www.themoviedb.org/movie/29993",
+  "studio_release": true
+ },
+ "serene velocity / history / side/walk/shuttle (1970 / 1970 / 1991)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "she done him wrong|1933": {
+  "title": "She Done Him Wrong",
+  "year": 1933,
+  "overview": "New York singer and nightclub owner Lady Lou has more male friends than can be imagined. One is a vicious escaped criminal on the way to see 'his' girl, unaware she hasn't exactly been faithful in his absence. Help is at hand in the form of young Captain Cummings, a local temperance league leader.",
+  "runtime": 65,
+  "poster_path": "/kwxAUj8tf9kO2ESAriD8foYN28q.jpg",
+  "backdrop_path": "/mzSpJ0ne8YiGLYd3UIssneTV9mJ.jpg",
+  "url": "https://www.themoviedb.org/movie/43595",
+  "studio_release": true
+ },
+ "sketch films #1–5 / market street / tokyo-ebisu / shibuya-tokyo / ten mornings ten evenings and one horizon / amusement ride (2005-07 / 2005 / 2010 / 2010 / 2016 / 2019)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "sunrise: a song of two humans|1927": {
+  "title": "Sunrise: A Song of Two Humans",
+  "year": 1927,
+  "overview": "A married farmer falls under the spell of a slatternly woman from the city, who tries to convince him to drown his wife.",
+  "runtime": 94,
+  "poster_path": "/5V9jDm4u2QemGHbqjUyP5HmFmzf.jpg",
+  "backdrop_path": "/hKrrCigPFmhv1bg5IJl9nzjEaN4.jpg",
+  "url": "https://www.themoviedb.org/movie/631",
+  "studio_release": false
+ },
+ "swingers|1996": {
+  "title": "Swingers",
+  "year": 1996,
+  "overview": "After 6 years together, Mike's girlfriend leaves him, so he travels to LA to be a star. Six months on, he's still not doing very well— so a few of his friends try to reconnect him to the social scene and hopefully help him forget his failed relationship.",
+  "runtime": 96,
+  "poster_path": "/rRjWk68kU3a2so4lgr3TKB7Y5vA.jpg",
+  "backdrop_path": "/urQRrvRzsBztqjOt7yuxX9gpqw1.jpg",
+  "url": "https://www.themoviedb.org/movie/10218",
+  "studio_release": false
+ },
+ "the blues accordin’ to lightnin’ hopkins / a well spent life (1968 / 1971)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "the decline of western civilization part ii: the metal years|1988": {
+  "title": "The Decline of Western Civilization Part II: The Metal Years",
+  "year": 1988,
+  "overview": "An exploration of the heavy metal scene in Los Angeles, with particular emphasis on glam metal. It features concert footage and interviews of legendary heavy metal and hard rock bands and artists such as Aerosmith, Alice Cooper, Kiss, Megadeth, Motörhead, Ozzy Osbourne and W.A.S.P..",
+  "runtime": 93,
+  "poster_path": "/obJGzd7ExOdc9Y7PFskra36nKpI.jpg",
+  "backdrop_path": "/AlpslskDPx4RuAXdRcdRakzRn7U.jpg",
+  "url": "https://www.themoviedb.org/movie/36724",
+  "studio_release": false
+ },
+ "the decline of western civilization: part iii|1998": {
+  "title": "The Decline of Western Civilization Part III",
+  "year": 1998,
+  "overview": "A musical study of Los Angeles in the late 90s, where homeless teens roam the streets and profess to live a punk lifestyle of music, drugs, and flouting authority.",
+  "runtime": 86,
+  "poster_path": "/4ZFYFv4YOFZGzbAHUVJFBFI2AUa.jpg",
+  "backdrop_path": "/uFjlM9ePr9Hgb9kAml7pEjlSnWJ.jpg",
+  "url": "https://www.themoviedb.org/movie/44848",
+  "studio_release": false
+ },
+ "the departed|2006": {
+  "title": "The Departed",
+  "year": 2006,
+  "overview": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them.",
+  "runtime": 151,
+  "poster_path": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg",
+  "backdrop_path": "/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+  "url": "https://www.themoviedb.org/movie/1422",
+  "studio_release": true
+ },
+ "the fast and the furious|2001": {
+  "title": "The Fast and the Furious",
+  "year": 2001,
+  "overview": "Dominic Toretto is a Los Angeles street racer suspected of masterminding a series of big-rig hijackings. When undercover cop Brian O'Conner infiltrates Toretto's iconoclastic crew, he falls for Toretto's sister and must choose a side: the gang or the LAPD.",
+  "runtime": 106,
+  "poster_path": "/gqY0ITBgT7A82poL9jv851qdnIb.jpg",
+  "backdrop_path": "/jY9ef5nqY4xIIMu3yzW3qamUCoi.jpg",
+  "url": "https://www.themoviedb.org/movie/9799",
+  "studio_release": true
+ },
+ "the heiress|1949": {
+  "title": "The Heiress",
+  "year": 1949,
+  "overview": "In 1840s New York, the uneventful and boring days of the daughter of a wealthy doctor come to an end when she meets a dashing poorer man — who may or may not be after her inheritance.",
+  "runtime": 115,
+  "poster_path": "/1oN0zsjw3iS1HaOLoZbmptzrD1W.jpg",
+  "backdrop_path": "/56eHAxXfZTz5pGiVDCFnuiHw2fp.jpg",
+  "url": "https://www.themoviedb.org/movie/28571",
+  "studio_release": true
+ },
+ "the kegelstatt trio|2022": {
+  "title": "The Kegelstatt Trio",
+  "year": 2022,
+  "overview": "Paul and Adèle were once lovers and separated but are still good friends, one year after everything seems to take them away from each other. The key of E-flat may be the key of true friendship, but it is Mozart that pushes them apart...",
+  "runtime": 126,
+  "poster_path": "/7HdULwqjYkdTm05FVllz0BjxDVn.jpg",
+  "backdrop_path": "/unf5wp5DHxcE4Fr0o5OZAPYwkOg.jpg",
+  "url": "https://www.themoviedb.org/movie/925383",
+  "studio_release": false
+ },
+ "the naked island|1960": {
+  "title": "The Naked Island",
+  "year": 1960,
+  "overview": "A family of four are the sole inhabitants of a small island, where they struggle each day to irrigate their crops.",
+  "runtime": 97,
+  "poster_path": "/rHpQyPBuFyofx5D5UC95ec2sFgV.jpg",
+  "backdrop_path": "/rBsAgCTXB6LtjTdtXG7mnSRwcse.jpg",
+  "url": "https://www.themoviedb.org/movie/3764",
+  "studio_release": false
+ },
+ "the passenger|1975": {
+  "title": "The Passenger",
+  "year": 1975,
+  "overview": "David Locke is a world-weary American journalist who has been sent to cover a conflict in northern Africa, but he makes little progress with the story. When he discovers the body of a stranger who looks similar to him, Locke assumes the dead man's identity. However, he soon finds out that the man was an arms dealer, leading Locke into dangerous situations. Aided by a beautiful woman, Locke attempts to avoid both the police and criminals out to get him.",
+  "runtime": 126,
+  "poster_path": "/A8jYH43plz70dNmHy82zAHGTqxN.jpg",
+  "backdrop_path": "/9H64mSSezN1T9CQKgbgV06BCZM4.jpg",
+  "url": "https://www.themoviedb.org/movie/9652",
+  "studio_release": true
+ },
+ "the portuguese woman|2018": {
+  "title": "The Portuguese Woman",
+  "year": 2019,
+  "overview": "North of Italy, the von Kettens dispute the forces of the Episcopate of Trent. Herr Ketten seeks marriage in a distant country, Portugal. After their honeymoon journey back home, Ketten leaves again for the war. Eleven years elapsed… Rumours are running about the presence of that 'foreigner' in the castle. Some say she's a heretic. Until one day, the Bishop of Trento ends up dying and, with the signature of peace, falls the background of von Ketten's life. Will the Portuguese win, where death seems to be moving in?",
+  "runtime": 136,
+  "poster_path": "/lWXB9ylHHPrAmnEHmxC4HpVPbSi.jpg",
+  "backdrop_path": "/x3OkmsuxpFaiGskphHNv1c2Yc4Z.jpg",
+  "url": "https://www.themoviedb.org/movie/507317",
+  "studio_release": false
+ },
+ "the secret garden / nocturne / seasons... / last days in a lonely place (1988 / 1989 / 2002 / 2007)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "the skin i live in|2011": {
+  "title": "The Skin I Live In",
+  "year": 2011,
+  "overview": "A brilliant plastic surgeon creates a synthetic skin that withstands any kind of damage. His guinea pig: a mysterious and volatile woman who holds the key to his obsession.",
+  "runtime": 120,
+  "poster_path": "/xa7uCwGYykrf8MMI8iF5dZvNlrG.jpg",
+  "backdrop_path": "/qLOboFiCtFZXkJJCz0nl5NgXUV1.jpg",
+  "url": "https://www.themoviedb.org/movie/63311",
+  "studio_release": false
+ },
+ "the tree of life|2011": {
+  "title": "The Tree of Life",
+  "year": 2011,
+  "overview": "The impressionistic story of a Texas family in the 1950s. The film follows the life journey of the eldest son, Jack, through the innocence of childhood to his disillusioned adult years as he tries to reconcile a complicated relationship with his father. Jack finds himself a lost soul in the modern world, seeking answers to the origins and meaning of life while questioning the existence of faith.",
+  "runtime": 139,
+  "poster_path": "/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg",
+  "backdrop_path": "/krDjqWqLAewVYiU8fDQLHO7gPmf.jpg",
+  "url": "https://www.themoviedb.org/movie/8967",
+  "studio_release": false
+ },
+ "the warped ones|1960": {
+  "title": "The Warped Ones",
+  "year": 1960,
+  "overview": "A juvenile delinquent gets out of the pen and immediately embarks on a rampage of untethered anger, most of it directed at the girlfriend of the journalist who helped send him up.",
+  "runtime": 76,
+  "poster_path": "/vH8Qm9f4iJT3MACo2vMAnNkWZXQ.jpg",
+  "backdrop_path": "/sOdsLzC0gN8Vcswx8aPCEB1higp.jpg",
+  "url": "https://www.themoviedb.org/movie/95508",
+  "studio_release": false
+ },
+ "the woman in the dunes|1964": {
+  "title": "Woman in the Dunes",
+  "year": 1964,
+  "overview": "A vacationing entomologist suffers extreme physical and psychological trauma after being taken captive by the residents of a poor seaside village and made to live with a woman whose life task is shoveling sand for them.",
+  "runtime": 147,
+  "poster_path": "/rE6vtXBDXy3cjyFmxfsDese0Eo4.jpg",
+  "backdrop_path": "/dxfFh9pTKDaYH2B6PwcR6ohCM1L.jpg",
+  "url": "https://www.themoviedb.org/movie/16672",
+  "studio_release": false
+ },
+ "the world of apu|1959": {
+  "title": "The World of Apu",
+  "year": 1959,
+  "overview": "Apu, now a jobless ex-student dreaming vaguely of a future as a writer, is invited to join an old college friend on a trip up-country to a village wedding.",
+  "runtime": 107,
+  "poster_path": "/6Tz1Q69o2n3Zwb0ZffzPL0nFt2T.jpg",
+  "backdrop_path": "/d3RW7jRsBCHfC9QZaUF9FpzJrh8.jpg",
+  "url": "https://www.themoviedb.org/movie/896",
+  "studio_release": false
+ },
+ "there once was a singing blackbird|1970": {
+  "title": "There Once Was a Singing Blackbird",
+  "year": 1970,
+  "overview": "Gia is a carefree young percussionist who works at a theater in Tbilisi, capital of Georgia. He lives in a small apartment with his mother. Gia spends his days flitting from friend to friend, lover to lover, avoiding any responsibility, and never staying still for five minutes. However, he always manages to arrive at the theater just in time to play the drums at the end of the ballet.",
+  "runtime": 78,
+  "poster_path": "/vw5f9rlJCoFWQPQ4ooKYSTJl4zw.jpg",
+  "backdrop_path": "/3e7gmIqphokqp0lagkKEpDybSFX.jpg",
+  "url": "https://www.themoviedb.org/movie/83235",
+  "studio_release": false
+ },
+ "three colors: blue|1993": {
+  "title": "Three Colors: Blue",
+  "year": 1993,
+  "overview": "The wife of a famous composer survives a car accident that kills her husband and daughter. Now alone, she shakes off her old identity and explores her newfound freedom but finds that she is unbreakably bound to other humans, including her husband’s mistress, whose existence she never suspected.",
+  "runtime": 98,
+  "poster_path": "/33wsWxzsNstI8N7dvuwzFmj1qBd.jpg",
+  "backdrop_path": "/pXvYw0QOPbHJVvwGbZfrSNY2vnB.jpg",
+  "url": "https://www.themoviedb.org/movie/108",
+  "studio_release": false
+ },
+ "tom waits: big time|1988": {
+  "title": "Tom Waits: Big Time",
+  "year": 1988,
+  "overview": "Bringing his unique sense of humor to this bizarre and original piece of moviemaking, Tom Waits takes the audience through a musical journey with his jazzy, quirky, bluesy tunes presented as you would never, ever, ever expect.",
+  "runtime": 87,
+  "poster_path": "/qPYWVf2wJWFgfsU63CbR4Q7KjNv.jpg",
+  "backdrop_path": "/eAl8xHaiPehBjBSqoP0HBbMBQP5.jpg",
+  "url": "https://www.themoviedb.org/movie/44694",
+  "studio_release": false
+ },
+ "umberto d.|1952": {
+  "title": "Umberto D.",
+  "year": 1952,
+  "overview": "When elderly pensioner Umberto Domenico Ferrari returns to his boarding house from a protest calling for a hike in old-age pensions, his landlady demands her 15,000-lire rent by the end of the month or he and his small dog will be turned out onto the street. Unable to get the money in time, Umberto fakes illness to get sent to a hospital, giving his beloved dog to the landlady's pregnant and abandoned maid for temporary safekeeping.",
+  "runtime": 91,
+  "poster_path": "/5I7SYsNQmZRZpQ2MAarIQYU9vaX.jpg",
+  "backdrop_path": "/dop0CEPeeW3BXDUGL1oDt9ywgK.jpg",
+  "url": "https://www.themoviedb.org/movie/833",
+  "studio_release": false
+ },
+ "urban peasants / light, noise, smoke and light, noise, smoke (1975 / 2023)|": {
+  "miss": true,
+  "checked": "2026-12-30"
+ },
+ "wheel of fortune and fantasy|2021": {
+  "title": "Wheel of Fortune and Fantasy",
+  "year": 2021,
+  "overview": "An unexpected love triangle, a seduction trap, and a random encounter are the three episodes, told in three movements to depict three female characters and trace the trajectories between their choices and regrets.",
+  "runtime": 121,
+  "poster_path": "/z3xqVWOsetW6pSEgx1uiqXfzRet.jpg",
+  "backdrop_path": "/mTOUk5M0LXIATbJDZkeH4xzA2hV.jpg",
+  "url": "https://www.themoviedb.org/movie/795811",
+  "studio_release": false
+ },
+ "women on the verge of a nervous breakdown|1988": {
+  "title": "Women on the Verge of a Nervous Breakdown",
+  "year": 1988,
+  "overview": "After being dumped by her lover, Pepa finds her life and the lives of those around her spiraling out of control in a deliciously chaotic series of events.",
+  "runtime": 88,
+  "poster_path": "/lOehCiqghODNrNBpI1JS76zl6Lx.jpg",
+  "backdrop_path": "/mR96bAZpoyaez87HWGgZqH4A8VQ.jpg",
+  "url": "https://www.themoviedb.org/movie/4203",
+  "studio_release": false
+ },
+ "you / time’s wake / world in focus / interieur interiors: to a.k. (1990 / 1978 / 1976 / 1978)|": {
+  "miss": true,
+  "checked": "2026-12-30"
  }
 }
