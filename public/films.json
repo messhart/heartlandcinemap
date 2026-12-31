@@ -13289,7 +13289,8 @@
   "runtime": 100,
   "poster_path": "/rfH6BJ9ZRw31awgUtQhN6Cug5yu.jpg",
   "backdrop_path": "/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
-  "url": "https://www.themoviedb.org/movie/1591675"
+  "url": "https://www.themoviedb.org/movie/1591675",
+  "studio_release": false
  },
  "matt singer: funny business|": {
   "miss": true,
@@ -20088,5 +20089,29 @@
   "backdrop_path": "/iydSAnElj8xZusCiLrgZYZ0GOrZ.jpg",
   "url": "https://www.themoviedb.org/movie/58644",
   "studio_release": false
+ },
+ "movie bar trivia|": {
+  "miss": true,
+  "checked": "2026-12-31"
+ },
+ "pinocchio (35mm)|1940": {
+  "title": "Pinocchio",
+  "year": 1940,
+  "overview": "When the gentle woodcarver Geppetto builds a marionette to be his substitute son, a benevolent fairy brings the toy to life. The puppet, named Pinocchio, is not yet a human boy. He must earn the right to be real by proving that he is brave, truthful, and unselfish.",
+  "runtime": 88,
+  "poster_path": "/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
+  "backdrop_path": "/ikpwuaK0yzNhXO24OeB7cKulhZE.jpg",
+  "url": "https://www.themoviedb.org/movie/10895",
+  "studio_release": false
+ },
+ "the man who would be king|1975": {
+  "title": "The Man Who Would Be King",
+  "year": 1975,
+  "overview": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+  "runtime": 129,
+  "poster_path": "/1FCpHiZSez9iaLpDmvyrNt9lBua.jpg",
+  "backdrop_path": "/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
+  "url": "https://www.themoviedb.org/movie/983",
+  "studio_release": true
  }
 }
