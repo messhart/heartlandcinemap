@@ -20048,5 +20048,45 @@
  "cimatheque cairo: new restorations|": {
   "miss": true,
   "checked": "2026-12-30"
+ },
+ "boardinghouse|1982": {
+  "title": "Boardinghouse",
+  "year": 1982,
+  "overview": "A boarding house is reopened years after gruesome murders were committed there. Suddenly, the body count begins once more!",
+  "runtime": 88,
+  "poster_path": "/6woHuKAZ1IS4M6CT5legrNm4WqW.jpg",
+  "backdrop_path": "/w8GHleOA3AX5xG4eYJNIOPSQ056.jpg",
+  "url": "https://www.themoviedb.org/movie/40464",
+  "studio_release": false
+ },
+ "elvira notari: beyond silence|": {
+  "title": "Elvira Notari: Beyond Silence",
+  "year": 2025,
+  "overview": "Despite directing hundreds of silent films that captivated audiences from Naples to New York, Elvira Notari was relegated to the margins of film history for half a century. A pioneer of Neapolitan cinema, she created over sixty features blending popular culture and unvarnished realism. Silenced by Fascist censorship and the advent of sound, her work slipped into obscurity. Elvira Notari: Beyond Silence traces her legacy and the artists now bringing her vision back to life.",
+  "runtime": 90,
+  "poster_path": "/uwUsYRGoPOe6WmPHnonS8tqRYH5.jpg",
+  "backdrop_path": "/mA5otjyZy6XUChtKSPKj9Y1MuFD.jpg",
+  "url": "https://www.themoviedb.org/movie/1517059",
+  "studio_release": false
+ },
+ "malibu express|1985": {
+  "title": "Malibu Express",
+  "year": 1985,
+  "overview": "In this erotic spy tale private eye Cody Abilene teams up with the Contessa Luciana and policewoman Beverly McAfee to infiltrate a mansion and discover who is sending computer secrets to the Russians.",
+  "runtime": 101,
+  "poster_path": "/6ssdfTlmT3ORRoJNnLBYiOhDlf7.jpg",
+  "backdrop_path": "/mHJ3u9eSRo6EdbnELxggV6diMX4.jpg",
+  "url": "https://www.themoviedb.org/movie/64494",
+  "studio_release": false
+ },
+ "mardi gras massacre|1978": {
+  "title": "Mardi Gras Massacre",
+  "year": 1978,
+  "overview": "Police try to capture someone who is commiting ritual murders of women during Mardi Gras in New Orleans.",
+  "runtime": 97,
+  "poster_path": "/p8dXisOBFbff2dkMpAERjnix0As.jpg",
+  "backdrop_path": "/iydSAnElj8xZusCiLrgZYZ0GOrZ.jpg",
+  "url": "https://www.themoviedb.org/movie/58644",
+  "studio_release": false
  }
 }
