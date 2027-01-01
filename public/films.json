@@ -3745,7 +3745,8 @@
   "runtime": 87,
   "poster_path": "/5faOcuKhkIHZ9bNimlByZYrOvaG.jpg",
   "url": "https://www.themoviedb.org/movie/1618196",
-  "backdrop_path": null
+  "backdrop_path": null,
+  "studio_release": false
  },
  "adventureland|2009": {
   "title": "Adventureland",
@@ -15995,7 +15996,7 @@
  },
  "nirvanna the band the show: season 1 episode 1-4|2017": {
   "miss": true,
-  "checked": "2026-12-01"
+  "checked": "2027-01-01"
  },
  "parents' night out: while you were sleeping|1995": {
   "title": "While You Were Sleeping",
@@ -20113,5 +20114,197 @@
   "backdrop_path": "/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
   "url": "https://www.themoviedb.org/movie/983",
   "studio_release": true
+ },
+ "big shark|2023": {
+  "title": "Big Shark",
+  "year": 2023,
+  "overview": "Three firefighters must save New Orleans from a gigantic shark.",
+  "runtime": 105,
+  "poster_path": "/bLRQvT1INcmeAiFScI6XIs8CnkD.jpg",
+  "backdrop_path": "/uiMkCOlHk9K3wmqySUA2lPpglXn.jpg",
+  "url": "https://www.themoviedb.org/movie/580428",
+  "studio_release": false
+ },
+ "black girl - w/ borom sarret|1966": {
+  "title": "Black Girl",
+  "year": 1966,
+  "overview": "Eager to find a better life abroad, a Senegalese woman becomes a mere governess to a family in southern France, suffering from discrimination and marginalization.",
+  "runtime": 65,
+  "poster_path": "/hYYAk9I9KkscSr8DC30KyDjzsVu.jpg",
+  "backdrop_path": "/3NcTGBFQnGpUUvfloymFiTaejZA.jpg",
+  "url": "https://www.themoviedb.org/movie/95597",
+  "studio_release": false
+ },
+ "cameron winter at carnegie hall (2026) presented in 35mm|": {
+  "miss": true,
+  "checked": "2027-01-01"
+ },
+ "children of blood and bone|2027": {
+  "title": "Children of Blood and Bone",
+  "year": 2027,
+  "overview": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+  "runtime": 146,
+  "poster_path": "/2Sh2uCJNwlaMxYqBO0Yu8Yd5DeE.jpg",
+  "backdrop_path": "/IaYrR6ZYJ0sjrQO4plGYv4yk1B.jpg",
+  "url": "https://www.themoviedb.org/movie/621304",
+  "studio_release": true
+ },
+ "claudine|1974": {
+  "title": "Claudine",
+  "year": 1974,
+  "overview": "Claudine is a single mother in New York City who endures an exhausting commute to the suburbs where she works as a maid for wealthy families. In one carefully tended white community, she meets Roop, a charismatic but irresponsible garbage collector. Romance quickly ensues, but Claudine doubts that their relationship is good for her six children, and Rupert, despite his good nature, is reluctant to take on fatherhood.",
+  "runtime": 92,
+  "poster_path": "/9mLM4Vx0L5kjaHPFXSe3ZgBEBCx.jpg",
+  "backdrop_path": "/uLggMgKTs7t786MDSdHYGW7enrB.jpg",
+  "url": "https://www.themoviedb.org/movie/55909",
+  "studio_release": false
+ },
+ "doc meets world|": {
+  "title": "Doc Meets World",
+  "year": 2026,
+  "overview": "Thirty years after Boy Meets World made them teen idols, Danielle Fishel, Will Friedle, and Rider Strong reunite for a wildly popular rewatch podcast and national tour.",
+  "runtime": 84,
+  "poster_path": "/vxRDOUOzECYGe9flXMy2qy1i0F8.jpg",
+  "backdrop_path": null,
+  "url": "https://www.themoviedb.org/movie/1674167",
+  "studio_release": false
+ },
+ "dungeon cocktail experience|": {
+  "miss": true,
+  "checked": "2027-01-01"
+ },
+ "eraserhead|1977": {
+  "title": "Eraserhead",
+  "year": 1977,
+  "overview": "First-time father Henry Spencer tries to survive his industrial environment, his angry girlfriend, and the unbearable screams of his newly born mutant child.",
+  "runtime": 89,
+  "poster_path": "/mxveW3mGVc0DzLdOmtkZsgd7c3B.jpg",
+  "backdrop_path": "/ApB0mF2d5Oqioi3yxjuogiotSLI.jpg",
+  "url": "https://www.themoviedb.org/movie/985",
+  "studio_release": false
+ },
+ "fantastic planet|1973": {
+  "title": "Fantastic Planet",
+  "year": 1973,
+  "overview": "On the planet Ygam, the Draags, extremely technologically and spiritually advanced blue humanoids, consider the tiny Oms, human beings descendants of Terra's inhabitants, as ignorant animals. Those who live in slavery are treated as simple pets and used to entertain Draag children; those who live hidden in the hostile wilderness of the planet are periodically hunted and ruthlessly slaughtered as if they were vermin.",
+  "runtime": 72,
+  "poster_path": "/prq0j1S0K07UjwLZLF6oMGflRUI.jpg",
+  "backdrop_path": "/AwrqoanoZVYoc0MRyE0RiHEKm71.jpg",
+  "url": "https://www.themoviedb.org/movie/16306",
+  "studio_release": false
+ },
+ "frisk|1995": {
+  "title": "Frisk",
+  "year": 1996,
+  "overview": "A first person narrative of the exploits of a gay serial killer in deeply disturbing, controversial drama about violence, sexuality, and the imagination. Dennis, the main character, whose lead we follow on this path between what is real and what we can only hope is surreal. His friends attempt to determine if he's truly a psychopath.",
+  "runtime": 88,
+  "poster_path": "/2BsmfL2wr4sAjrsBFePewmslnXO.jpg",
+  "backdrop_path": "/3cTGzSMt0bTifoCBRWV3yG3IQ3m.jpg",
+  "url": "https://www.themoviedb.org/movie/40926",
+  "studio_release": false
+ },
+ "mccabe & mrs. miller|1971": {
+  "title": "McCabe & Mrs. Miller",
+  "year": 1971,
+  "overview": "A gambler and a prostitute become thriving business partners in a remote Old West mining town until a large corporation arrives on the scene.",
+  "runtime": 120,
+  "poster_path": "/oR839yRsFAiQHwJ78hdKZYjEBg8.jpg",
+  "backdrop_path": "/zaZVjkAwPsaBTsoyJMPWqnsPOM5.jpg",
+  "url": "https://www.themoviedb.org/movie/29005",
+  "studio_release": true
+ },
+ "muscle|1989": {
+  "title": "Muscle",
+  "year": 1989,
+  "overview": "Ryuzaki, an editor of Muscle Magazine, which features photographs of men with sculpted bodies, becomes involved with a man named Kitami; their affair soon becomes dominated by sadomasochistic games, with a horrid result. Jump ahead one year, Ryuzaki is released from jail and goes in search of Kitami, perhaps to make amends.",
+  "runtime": 58,
+  "poster_path": "/qGsIptsuk6US30W5k5W91JG6k2i.jpg",
+  "backdrop_path": "/eUtwDqmWlO8rBtjj8ujONsuRrGt.jpg",
+  "url": "https://www.themoviedb.org/movie/49593",
+  "studio_release": false
+ },
+ "night school|2027": {
+  "miss": true,
+  "checked": "2027-01-01"
+ },
+ "nirvanna the band the show: season 1 episode 5 - 8|2017": {
+  "miss": true,
+  "checked": "2027-01-01"
+ },
+ "nirvanna the band the show: season 2 episode 1 - 4|2018": {
+  "miss": true,
+  "checked": "2027-01-01"
+ },
+ "nirvanna the band the show: season 2 episode 5 - 8|2018": {
+  "miss": true,
+  "checked": "2027-01-01"
+ },
+ "the assassin(s)|2026": {
+  "title": "The Assassin(s)",
+  "year": 2026,
+  "overview": "In 1974, a shooting shocks South Korea. Detective Cheol-gu, who witnesses the attack, Jae-hwan, the city desk editor whose coverage is suppressed, and Young-il, a rookie reporter, begin to dig beneath the cover-up. As their pursuit of the truth deepens, they come to confront forces meant to remain unseen.",
+  "runtime": 131,
+  "poster_path": "/vxLkqJHsFmrnOg78KoTvwxXDTKo.jpg",
+  "backdrop_path": "/mCUZLymzVjfYJXEON4wg8ilx2H8.jpg",
+  "url": "https://www.themoviedb.org/movie/1418428",
+  "studio_release": false
+ },
+ "the garfield movie|2024": {
+  "title": "The Garfield Movie",
+  "year": 2024,
+  "overview": "Garfield, the world-famous, Monday-hating, lasagna-loving indoor cat, is about to have a wild outdoor adventure! After an unexpected reunion with his long-lost father – scruffy street cat Vic – Garfield and his canine friend Odie are forced from their perfectly pampered life into joining Vic in a hilarious, high-stakes heist.",
+  "runtime": 101,
+  "poster_path": "/xYduFGuch9OwbCOEUiamml18ZoB.jpg",
+  "backdrop_path": "/P82NAcEsLIYgQtrtn36tYsj41m.jpg",
+  "url": "https://www.themoviedb.org/movie/748783",
+  "studio_release": false
+ },
+ "the king's warden|2026": {
+  "title": "The King's Warden",
+  "year": 2026,
+  "overview": "In a remote mountain village of 15th-century Joseon, humble headman Heung-do hears a rumor that any village hosting an exiled nobleman will be blessed with abundance and fortune. Hoping to bring prosperity to his impoverished community, he eagerly submits a petition to host one—unaware that his guest is none other than the fallen monarch, deposed boy-king Danjong.",
+  "runtime": 117,
+  "poster_path": "/3CnVA1jAA64Q3qNVAW8DekCu19b.jpg",
+  "backdrop_path": "/bapUcUy7pkQSwpeXeTtmu6CAkb3.jpg",
+  "url": "https://www.themoviedb.org/movie/1321179",
+  "studio_release": false
+ },
+ "the mad fox|1967": {
+  "miss": true,
+  "checked": "2027-01-01"
+ },
+ "the shining|1980": {
+  "title": "The Shining",
+  "year": 1980,
+  "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+  "runtime": 144,
+  "poster_path": "/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+  "backdrop_path": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+  "url": "https://www.themoviedb.org/movie/694",
+  "studio_release": true
+ },
+ "the virgin suicides|2000": {
+  "title": "The Virgin Suicides",
+  "year": 2000,
+  "overview": "A group of male friends become obsessed with five mysterious sisters who are sheltered by their strict, religious parents.",
+  "runtime": 97,
+  "poster_path": "/1NCQtXPQnaHRjOZVmktA9BSM35F.jpg",
+  "backdrop_path": "/6b6UpsOXmjO8mJKYsGTG9HW49CN.jpg",
+  "url": "https://www.themoviedb.org/movie/1443",
+  "studio_release": false
+ },
+ "tokyo drifter|1966": {
+  "title": "Tokyo Drifter",
+  "year": 1966,
+  "overview": "After yakuza boss Kurata dissolves his own criminal empire, a rival kingpin offers a position to Kurata's top operative, Tetsuya \"Phoenix Tetsu\" Hondo. When the fiercely loyal Tetsu declines, Otsuka taps unstoppable Tatsuzo the \"Viper\", a ruthless gun-for-hire, to assassinate him. As the Viper trails his target through the countryside, the agile Phoenix Tetsu grows concerned that one of his former associates has betrayed him.",
+  "runtime": 83,
+  "poster_path": "/dkscSldTB6FGUMMLnInUfKYLfPR.jpg",
+  "backdrop_path": "/xrsqHuS402Msz8yhWbwre2QQYWd.jpg",
+  "url": "https://www.themoviedb.org/movie/45706",
+  "studio_release": false
+ },
+ "what’s in the box?!|": {
+  "miss": true,
+  "checked": "2027-01-01"
  }
 }
